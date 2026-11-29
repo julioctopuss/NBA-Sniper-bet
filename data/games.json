@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T02:24:20.095858+00:00",
+  "updated_at": "2026-11-29T03:17:10.938117+00:00",
   "games": [
     {
       "id": "1ef1f5b9c8c88c584772f64a0d9a9435",
@@ -9,10 +9,10 @@
       "time_et": "9:11 PM ET",
       "live": {
         "state": "in",
-        "period": 3,
-        "clock": "7:41",
-        "home_score": "57",
-        "away_score": "66"
+        "period": 4,
+        "clock": "1:42",
+        "home_score": "104",
+        "away_score": "105"
       },
       "home_stats": {
         "conference": "Este",
@@ -101,13 +101,6 @@
           "status": "Out",
           "pra": 0.0,
           "weight": 3
-        },
-        {
-          "player": "Jalen Slawson",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
         }
       ],
       "injuries": [
@@ -159,41 +152,34 @@
           "status": "Out",
           "pra": 0.0,
           "weight": 3
-        },
-        {
-          "player": "Jalen Slawson",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
         }
       ],
       "alerta": true,
       "alerta_msg": "Josh Giddey Out | Norman Powell Out | Caleb Wilson Out | Johnny Furphy Out | Tyrese Haliburton Out | Quenton Jackson Out | Ben Sheppard Out",
       "odds": {
-        "home_ml": 320,
-        "away_ml": -286,
-        "spread_home": 7.5,
-        "total_ou": 220.5,
-        "best_book": "FanDuel",
+        "home_ml": 110,
+        "away_ml": 104,
+        "spread_home": -1.5,
+        "total_ou": 222.5,
+        "best_book": "MyBookie.ag",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
+        "pick": "Chicago Bulls",
+        "tipo": "ML Bulls",
+        "confianza": "alta",
+        "ev": 35.3,
         "prob_modelo": 64.5,
-        "prob_mercado": 24.3,
-        "notas": "Diferencia modelo/mercado excesiva (40%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 64.5% | Mercado: 24.3%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 47.2,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +1.4 | Línea: +7.5 | Prob cubrir local: 77.1%",
+        "prob_mercado": 49.3,
+        "notas": "Modelo: 64.5% | Mercado: 49.3% | Edge: +15.2%",
+        "spread_lado": null,
+        "spread_ev": null,
+        "spread_conf": "—",
+        "spread_notas": "Margen proyectado: +1.4 | Línea: -1.5 | Sin EV en spread (local: -5.2%, visit: -3.9%)",
         "ou_pick": "OVER",
-        "ou_ev": 77.6,
+        "ou_ev": 71.8,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 235.3 vs línea 220.5 (+14.8) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 235.3 vs línea 222.5 (+12.8) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -206,10 +192,10 @@
       "time_et": "9:11 PM ET",
       "live": {
         "state": "in",
-        "period": 3,
-        "clock": "8:32",
-        "home_score": "66",
-        "away_score": "69"
+        "period": 4,
+        "clock": "24.0",
+        "home_score": "117",
+        "away_score": "108"
       },
       "home_stats": {
         "conference": "Este",
@@ -275,6 +261,13 @@
           "status": "Out",
           "pra": 0.0,
           "weight": 3
+        },
+        {
+          "player": "Myles Turner",
+          "position": "C",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
         }
       ],
       "away_injuries": [
@@ -358,6 +351,13 @@
           "weight": 3
         },
         {
+          "player": "Myles Turner",
+          "position": "C",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
+        },
+        {
           "player": "Chet Holmgren",
           "position": "C",
           "status": "Out",
@@ -410,9 +410,9 @@
       "alerta": true,
       "alerta_msg": "Tyler Herro Out | Kasparas Jakucionis Out | Jaime Jaquez Jr. Out | Kyle Kuzma Out | Chet Holmgren Out | Aday Mara Out | Thomas Sorber Out | Nikola Topic Out | Cason Wallace Out | Jalen Williams Out | Jaylin Williams Out",
       "odds": {
-        "home_ml": 825,
-        "away_ml": -650,
-        "spread_home": 10.5,
+        "home_ml": -1000,
+        "away_ml": 750,
+        "spread_home": -9.5,
         "total_ou": 227.5,
         "best_book": "MyBookie.ag",
         "num_books": 6
@@ -423,12 +423,12 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 9.6,
-        "prob_mercado": 11.1,
-        "notas": "Sin EV suficiente. Mejor: 4.3% (umbral 5%) | Modelo local: 9.6% | Mercado: 11.1%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 7.1,
-        "spread_conf": "baja",
-        "spread_notas": "Margen proyectado: +-8.7 | Línea: +10.5 | Prob cubrir local: 56.1%",
+        "prob_mercado": 88.5,
+        "notas": "Diferencia modelo/mercado excesiva (79%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 9.6% | Mercado: 88.5%",
+        "spread_lado": "VISITANTE",
+        "spread_ev": 78.5,
+        "spread_conf": "media",
+        "spread_notas": "Margen proyectado: +-8.7 | Línea: -9.5 | Prob cubrir visitante: 93.5%",
         "ou_pick": null,
         "ou_ev": null,
         "ou_confianza": "—",
@@ -445,10 +445,10 @@
       "time_et": "9:41 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "3:39",
-        "home_score": "52",
-        "away_score": "43"
+        "period": 3,
+        "clock": "0.1",
+        "home_score": "93",
+        "away_score": "75"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -593,29 +593,29 @@
       "alerta": true,
       "alerta_msg": "Steven Adams Out | Dominick Barlow Out | Jaylen Brown Out | Joel Embiid Out | Ariel Hukporti Out | LeBron James Out | Dean Wade Out",
       "odds": {
-        "home_ml": -1000,
-        "away_ml": 1100,
-        "spread_home": -13.5,
-        "total_ou": 222.5,
-        "best_book": "MyBookie.ag",
+        "home_ml": -10000,
+        "away_ml": 3300,
+        "spread_home": -18.5,
+        "total_ou": 220.5,
+        "best_book": "BetMGM",
         "num_books": 6
       },
       "recomendacion": {
         "pick": "Philadelphia 76ers",
         "tipo": "ML 76ers",
         "confianza": "alta",
-        "ev": 216.8,
+        "ev": 797.6,
         "prob_modelo": 73.6,
-        "prob_mercado": 91.6,
-        "notas": "Modelo: 26.4% | Mercado: 8.4% | Edge: +18.0%",
+        "prob_mercado": 97.1,
+        "notas": "Modelo: 26.4% | Mercado: 2.9% | Edge: +23.5%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 55.8,
+        "spread_ev": 73.0,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +2.7 | Línea: -13.5 | Prob cubrir visitante: 81.6%",
+        "spread_notas": "Margen proyectado: +2.7 | Línea: -18.5 | Prob cubrir visitante: 90.6%",
         "ou_pick": "OVER",
-        "ou_ev": 39.2,
+        "ou_ev": 51.0,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 228.6 vs línea 222.5 (+6.1) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 228.6 vs línea 220.5 (+8.1) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
