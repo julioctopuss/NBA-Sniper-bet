@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:50:15.636974+00:00",
+  "updated_at": "2026-11-30T11:12:13.997107+00:00",
   "games": [
     {
       "id": "162f2ba4faa79fcb40684730850ad756",
@@ -44,11 +44,11 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -146,
+        "home_ml": -145,
         "away_ml": 130,
         "spread_home": -3.5,
         "total_ou": 214.5,
-        "best_book": "LowVig.ag",
+        "best_book": "Bovada",
         "num_books": 9
       },
       "recomendacion": {
@@ -57,8 +57,8 @@
         "confianza": "alta",
         "ev": 15.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 57.7,
-        "notas": "Modelo: 50.0% | Mercado: 42.3% | Edge: +7.7%",
+        "prob_mercado": 57.6,
+        "notas": "Modelo: 50.0% | Mercado: 42.4% | Edge: +7.6%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -283,21 +283,21 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 275,
-        "away_ml": -300,
+        "home_ml": 274,
+        "away_ml": -320,
         "spread_home": 8.5,
-        "total_ou": 224.5,
-        "best_book": "FanDuel",
+        "total_ou": 225.5,
+        "best_book": "LowVig.ag",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Brooklyn Nets",
         "tipo": "ML Nets",
         "confianza": "alta",
-        "ev": 87.5,
+        "ev": 87.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 26.2,
-        "notas": "Modelo: 50.0% | Mercado: 26.2% | Edge: +23.8%",
+        "prob_mercado": 26.0,
+        "notas": "Modelo: 50.0% | Mercado: 26.0% | Edge: +24.0%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -360,8 +360,8 @@
       "alerta_msg": "",
       "odds": {
         "home_ml": -232,
-        "away_ml": 210,
-        "spread_home": -7.5,
+        "away_ml": 205,
+        "spread_home": -6.5,
         "total_ou": 221.5,
         "best_book": "LowVig.ag",
         "num_books": 9
@@ -372,8 +372,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 39.8,
-        "prob_mercado": 68.4,
-        "notas": "Diferencia modelo/mercado excesiva (29%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 39.8% | Mercado: 68.4%",
+        "prob_mercado": 68.1,
+        "notas": "Diferencia modelo/mercado excesiva (28%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 39.8% | Mercado: 68.1%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -558,9 +558,9 @@
       "alerta_msg": "Tobias Harris Out | Jayden Quaintance Out",
       "odds": {
         "home_ml": 530,
-        "away_ml": -664,
-        "spread_home": 12.5,
-        "total_ou": 223.5,
+        "away_ml": -679,
+        "spread_home": 13.5,
+        "total_ou": 224.5,
         "best_book": "FanDuel",
         "num_books": 8
       },
@@ -571,7 +571,7 @@
         "ev": 11.9,
         "prob_modelo": 17.8,
         "prob_mercado": 15.4,
-        "notas": "Modelo: 17.8% | Mercado: 15.4% | Edge: +2.3%",
+        "notas": "Modelo: 17.8% | Mercado: 15.4% | Edge: +2.4%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
