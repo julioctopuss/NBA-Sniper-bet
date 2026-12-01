@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T10:02:47.563590+00:00",
+  "updated_at": "2026-12-01T11:12:29.497145+00:00",
   "games": [
     {
       "id": "968478b41b6e76e76d67c222a52b2506",
@@ -45,7 +45,7 @@
       "alerta_msg": "",
       "odds": {
         "home_ml": -145,
-        "away_ml": 143,
+        "away_ml": 132,
         "spread_home": -3.5,
         "total_ou": 237.5,
         "best_book": "BetUS",
@@ -55,10 +55,10 @@
         "pick": "Indiana Pacers",
         "tipo": "ML Pacers",
         "confianza": "alta",
-        "ev": 21.5,
+        "ev": 16.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 59.0,
-        "notas": "Modelo: 50.0% | Mercado: 41.0% | Edge: +9.0%",
+        "prob_mercado": 57.9,
+        "notas": "Modelo: 50.0% | Mercado: 42.1% | Edge: +7.9%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -254,21 +254,21 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 285,
+        "home_ml": 271,
         "away_ml": -310,
         "spread_home": 7.5,
         "total_ou": 220.5,
-        "best_book": "BetRivers",
+        "best_book": "LowVig.ag",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Chicago Bulls",
         "tipo": "ML Bulls",
         "confianza": "alta",
-        "ev": 92.5,
+        "ev": 85.5,
         "prob_modelo": 50.0,
-        "prob_mercado": 25.6,
-        "notas": "Modelo: 50.0% | Mercado: 25.6% | Edge: +24.4%",
+        "prob_mercado": 26.3,
+        "notas": "Modelo: 50.0% | Mercado: 26.3% | Edge: +23.7%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -346,7 +346,7 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -202,
+        "home_ml": -214,
         "away_ml": 195,
         "spread_home": -6.5,
         "total_ou": 217.5,
@@ -357,10 +357,10 @@
         "pick": "Houston Rockets",
         "tipo": "ML Rockets",
         "confianza": "media",
-        "ev": 11.3,
+        "ev": 9.2,
         "prob_modelo": 74.5,
-        "prob_mercado": 66.4,
-        "notas": "Modelo: 74.5% | Mercado: 66.4% | Edge: +8.1%",
+        "prob_mercado": 66.8,
+        "notas": "Modelo: 74.5% | Mercado: 66.8% | Edge: +7.7%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -420,7 +420,7 @@
         "away_ml": 210,
         "spread_home": -6.5,
         "total_ou": 221.5,
-        "best_book": "BetRivers",
+        "best_book": "BetUS",
         "num_books": 9
       },
       "recomendacion": {
