@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:25:11.599543+00:00",
+  "updated_at": "2026-12-01T18:47:09.905350+00:00",
   "games": [
     {
       "id": "968478b41b6e76e76d67c222a52b2506",
@@ -143,11 +143,11 @@
       "alerta": true,
       "alerta_msg": "Evan Mobley Out | Nae'Qwan Tomlin Out | Johnny Furphy Out | Tyrese Haliburton Out | Ben Sheppard Out",
       "odds": {
-        "home_ml": -153,
-        "away_ml": 135,
+        "home_ml": -154,
+        "away_ml": 136,
         "spread_home": -3.5,
         "total_ou": 238.5,
-        "best_book": "LowVig.ag",
+        "best_book": "FanDuel",
         "num_books": 9
       },
       "recomendacion": {
@@ -156,8 +156,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 90.5,
-        "prob_mercado": 58.7,
-        "notas": "Diferencia modelo/mercado excesiva (32%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 90.5% | Mercado: 58.7%",
+        "prob_mercado": 58.9,
+        "notas": "Diferencia modelo/mercado excesiva (32%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 90.5% | Mercado: 58.9%",
         "spread_lado": "LOCAL",
         "spread_ev": 11.5,
         "spread_conf": "media",
@@ -382,8 +382,8 @@
       "alerta": true,
       "alerta_msg": "Jaylen Brown Out | Ariel Hukporti Out | Dean Wade Out | Cameron Boozer Out | Zach Edey Out | Jerami Grant Out | GG Jackson Out | Scotty Pippen Jr. Out | Richie Saunders Out",
       "odds": {
-        "home_ml": -180,
-        "away_ml": 162,
+        "home_ml": -170,
+        "away_ml": 154,
         "spread_home": -4.5,
         "total_ou": 226.5,
         "best_book": "Bovada",
@@ -393,10 +393,10 @@
         "pick": "Philadelphia 76ers",
         "tipo": "ML 76ers",
         "confianza": "alta",
-        "ev": 17.6,
+        "ev": 20.1,
         "prob_modelo": 75.6,
-        "prob_mercado": 62.7,
-        "notas": "Modelo: 75.6% | Mercado: 62.7% | Edge: +12.9%",
+        "prob_mercado": 61.5,
+        "notas": "Modelo: 75.6% | Mercado: 61.5% | Edge: +14.1%",
         "spread_lado": "VISITANTE",
         "spread_ev": 5.6,
         "spread_conf": "baja",
@@ -476,6 +476,13 @@
       ],
       "away_injuries": [
         {
+          "player": "Nickeil Alexander-Walker",
+          "position": "G",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
+        },
+        {
           "player": "Mouhamed Gueye",
           "position": "F",
           "status": "Out",
@@ -527,6 +534,13 @@
           "weight": 1
         },
         {
+          "player": "Nickeil Alexander-Walker",
+          "position": "G",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
+        },
+        {
           "player": "Mouhamed Gueye",
           "position": "F",
           "status": "Out",
@@ -565,29 +579,29 @@
       "alerta": true,
       "alerta_msg": "Mouhamed Gueye Out | Jock Landale Out | CJ McCollum Out | Asa Newell Out | Henri Veesaar Out",
       "odds": {
-        "home_ml": -115,
-        "away_ml": 102,
-        "spread_home": -1.5,
-        "total_ou": 234.5,
+        "home_ml": -157,
+        "away_ml": 146,
+        "spread_home": -3.5,
+        "total_ou": 235.5,
         "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
+        "pick": "Atlanta Hawks",
+        "tipo": "ML Hawks",
+        "confianza": "alta",
+        "ev": 19.5,
         "prob_modelo": 51.4,
-        "prob_mercado": 51.9,
-        "notas": "Sin EV suficiente. Mejor: -1.9% (umbral 5%) | Modelo local: 51.4% | Mercado: 51.9%",
+        "prob_mercado": 60.0,
+        "notas": "Modelo: 48.6% | Mercado: 40.0% | Edge: +8.6%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 5.3,
-        "spread_conf": "baja",
-        "spread_notas": "Margen proyectado: +-0.0 | Línea: -1.5 | Prob cubrir visitante: 55.1%",
+        "spread_ev": 17.7,
+        "spread_conf": "media",
+        "spread_notas": "Margen proyectado: +-0.0 | Línea: -3.5 | Prob cubrir visitante: 61.6%",
         "ou_pick": "OVER",
-        "ou_ev": 13.6,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 236.9 vs línea 234.5 (+2.4) | Penalty bajas: 0.0 pts",
+        "ou_ev": 6.1,
+        "ou_confianza": "baja",
+        "ou_notas": "Proyección 236.9 vs línea 235.5 (+1.4) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0,
         "away_pra_out": 0.0
       }
@@ -643,13 +657,6 @@
       },
       "home_injuries": [
         {
-          "player": "Josh Giddey",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "Leonard Miller",
           "position": "F",
           "status": "Day-To-Day",
@@ -675,9 +682,9 @@
         {
           "player": "Jordan Clarkson",
           "position": "G",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         },
         {
           "player": "Andre Drummond",
@@ -689,19 +696,12 @@
         {
           "player": "Josh Hart",
           "position": "G",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         }
       ],
       "injuries": [
-        {
-          "player": "Josh Giddey",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
         {
           "player": "Leonard Miller",
           "position": "F",
@@ -726,9 +726,9 @@
         {
           "player": "Jordan Clarkson",
           "position": "G",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         },
         {
           "player": "Andre Drummond",
@@ -740,37 +740,37 @@
         {
           "player": "Josh Hart",
           "position": "G",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         }
       ],
       "alerta": true,
-      "alerta_msg": "Norman Powell Out | Caleb Wilson Out | Andre Drummond Out",
+      "alerta_msg": "Norman Powell Out | Caleb Wilson Out | Jordan Clarkson Out | Andre Drummond Out | Josh Hart Out",
       "odds": {
-        "home_ml": 267,
-        "away_ml": -310,
+        "home_ml": 270,
+        "away_ml": -315,
         "spread_home": 7.5,
-        "total_ou": 222.5,
-        "best_book": "LowVig.ag",
+        "total_ou": 221.5,
+        "best_book": "Bovada",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "New York Knicks",
         "tipo": "ML Knicks",
         "confianza": "alta",
-        "ev": 16.3,
+        "ev": 15.9,
         "prob_modelo": 12.0,
-        "prob_mercado": 26.5,
-        "notas": "Modelo: 88.0% | Mercado: 73.5% | Edge: +14.5%",
+        "prob_mercado": 26.3,
+        "notas": "Modelo: 88.0% | Mercado: 73.7% | Edge: +14.2%",
         "spread_lado": "LOCAL",
         "spread_ev": 6.2,
         "spread_conf": "baja",
         "spread_notas": "Margen proyectado: +-5.8 | Línea: +7.5 | Prob cubrir local: 55.6%",
         "ou_pick": "OVER",
-        "ou_ev": 59.2,
+        "ou_ev": 63.7,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 232.2 vs línea 222.5 (+9.7) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 232.2 vs línea 221.5 (+10.7) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -906,7 +906,7 @@
         "home_ml": -209,
         "away_ml": 185,
         "spread_home": -6.5,
-        "total_ou": 215.5,
+        "total_ou": 213.5,
         "best_book": "LowVig.ag",
         "num_books": 9
       },
@@ -923,9 +923,9 @@
         "spread_conf": "media",
         "spread_notas": "Margen proyectado: +1.2 | Línea: -6.5 | Prob cubrir visitante: 67.1%",
         "ou_pick": "OVER",
-        "ou_ev": 62.0,
+        "ou_ev": 70.0,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 225.8 vs línea 215.5 (+10.3) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 225.8 vs línea 213.5 (+12.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0,
         "away_pra_out": 0.0
       }
@@ -999,7 +999,7 @@
         "away_ml": 210,
         "spread_home": -6.5,
         "total_ou": 222.5,
-        "best_book": "DraftKings",
+        "best_book": "BetUS",
         "num_books": 9
       },
       "recomendacion": {
