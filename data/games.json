@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T21:51:34.213331+00:00",
+  "updated_at": "2026-12-02T23:58:13.801357+00:00",
   "games": [
     {
       "id": "553f927b33101f213f02080af0b0aa8f",
@@ -82,9 +82,9 @@
         {
           "player": "LeBron James",
           "position": "F",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         },
         {
           "player": "Dean Wade",
@@ -95,13 +95,6 @@
         }
       ],
       "away_injuries": [
-        {
-          "player": "Christian Braun",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
         {
           "player": "Spencer Jones",
           "position": "F",
@@ -142,9 +135,9 @@
         {
           "player": "LeBron James",
           "position": "F",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         },
         {
           "player": "Dean Wade",
@@ -152,13 +145,6 @@
           "status": "Out",
           "pra": 0.0,
           "weight": 3
-        },
-        {
-          "player": "Christian Braun",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
         },
         {
           "player": "Spencer Jones",
@@ -169,13 +155,13 @@
         }
       ],
       "alerta": true,
-      "alerta_msg": "Dominick Barlow Out | Jaylen Brown Out | Joel Embiid Out | Ariel Hukporti Out | Dean Wade Out | Spencer Jones Out",
+      "alerta_msg": "Dominick Barlow Out | Jaylen Brown Out | Joel Embiid Out | Ariel Hukporti Out | LeBron James Out | Dean Wade Out | Spencer Jones Out",
       "odds": {
-        "home_ml": 245,
-        "away_ml": -285,
-        "spread_home": 7.5,
+        "home_ml": 255,
+        "away_ml": -275,
+        "spread_home": 8.5,
         "total_ou": 227.5,
-        "best_book": "FanDuel",
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
@@ -184,12 +170,12 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 26.9,
-        "prob_mercado": 28.1,
-        "notas": "Sin EV suficiente. Mejor: -1.2% (umbral 5%) | Modelo local: 26.9% | Mercado: 28.1%",
+        "prob_mercado": 27.8,
+        "notas": "Sin EV suficiente. Mejor: -0.3% (umbral 5%) | Modelo local: 26.9% | Mercado: 27.8%",
         "spread_lado": "LOCAL",
-        "spread_ev": 25.1,
+        "spread_ev": 30.9,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-2.7 | Línea: +7.5 | Prob cubrir local: 65.5%",
+        "spread_notas": "Margen proyectado: +-2.7 | Línea: +8.5 | Prob cubrir local: 68.6%",
         "ou_pick": "OVER",
         "ou_ev": 50.5,
         "ou_confianza": "media",
@@ -263,13 +249,6 @@
           "weight": 3
         },
         {
-          "player": "Kevin Huerter",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "Ebuka Okorie",
           "position": "G",
           "status": "Out",
@@ -282,13 +261,6 @@
           "status": "Out",
           "pra": 0.0,
           "weight": 3
-        },
-        {
-          "player": "Paul Reed",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
         }
       ],
       "away_injuries": [
@@ -344,13 +316,6 @@
           "weight": 3
         },
         {
-          "player": "Kevin Huerter",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "Ebuka Okorie",
           "position": "G",
           "status": "Out",
@@ -363,13 +328,6 @@
           "status": "Out",
           "pra": 0.0,
           "weight": 3
-        },
-        {
-          "player": "Paul Reed",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
         },
         {
           "player": "Cameron Boozer",
@@ -410,11 +368,11 @@
       "alerta": true,
       "alerta_msg": "Cade Cunningham Out | Jalen Duren Out | Ebuka Okorie Out | Taurean Prince Out | Cameron Boozer Out | Jerami Grant Out | GG Jackson Out | Scotty Pippen Jr. Out | Richie Saunders Out",
       "odds": {
-        "home_ml": -155,
-        "away_ml": 155,
-        "spread_home": -4.5,
+        "home_ml": -154,
+        "away_ml": 146,
+        "spread_home": -3.5,
         "total_ou": 214.5,
-        "best_book": "LowVig.ag",
+        "best_book": "FanDuel",
         "num_books": 9
       },
       "recomendacion": {
@@ -423,12 +381,12 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 91.3,
-        "prob_mercado": 60.8,
-        "notas": "Diferencia modelo/mercado excesiva (31%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 91.3% | Mercado: 60.8%",
+        "prob_mercado": 59.9,
+        "notas": "Diferencia modelo/mercado excesiva (31%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 91.3% | Mercado: 59.9%",
         "spread_lado": "LOCAL",
-        "spread_ev": 11.8,
+        "spread_ev": 18.0,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +7.1 | Línea: -4.5 | Prob cubrir local: 58.6%",
+        "spread_notas": "Margen proyectado: +7.1 | Línea: -3.5 | Prob cubrir local: 61.8%",
         "ou_pick": "OVER",
         "ou_ev": 82.2,
         "ou_confianza": "media",
@@ -522,29 +480,29 @@
       "alerta": true,
       "alerta_msg": "Kon Knueppel Out | Dennis Schroder Out",
       "odds": {
-        "home_ml": -581,
-        "away_ml": 475,
+        "home_ml": -585,
+        "away_ml": 480,
         "spread_home": -12.5,
-        "total_ou": 205.5,
-        "best_book": "LowVig.ag",
+        "total_ou": 204.5,
+        "best_book": "Bovada",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Charlotte Hornets",
         "tipo": "ML Hornets",
         "confianza": "alta",
-        "ev": 106.7,
+        "ev": 108.5,
         "prob_modelo": 64.1,
-        "prob_mercado": 83.1,
-        "notas": "Modelo: 35.9% | Mercado: 16.9% | Edge: +19.0%",
+        "prob_mercado": 83.2,
+        "notas": "Modelo: 35.9% | Mercado: 16.8% | Edge: +19.1%",
         "spread_lado": "VISITANTE",
         "spread_ev": 56.8,
         "spread_conf": "media",
         "spread_notas": "Margen proyectado: +1.5 | Línea: -12.5 | Prob cubrir visitante: 82.1%",
         "ou_pick": "OVER",
-        "ou_ev": 85.7,
+        "ou_ev": 86.8,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 224.7 vs línea 205.5 (+19.2) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 224.7 vs línea 204.5 (+20.2) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0,
         "away_pra_out": 0.0
       }
@@ -602,13 +560,6 @@
         {
           "player": "Mouhamed Gueye",
           "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jock Landale",
-          "position": "C",
           "status": "Out",
           "pra": 0.0,
           "weight": 3
@@ -674,13 +625,6 @@
           "weight": 3
         },
         {
-          "player": "Jock Landale",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
           "player": "CJ McCollum",
           "position": "G",
           "status": "Out",
@@ -731,27 +675,27 @@
         }
       ],
       "alerta": true,
-      "alerta_msg": "Mouhamed Gueye Out | Jock Landale Out | CJ McCollum Out | Asa Newell Out | Henri Veesaar Out | Johnny Furphy Out | Tyrese Haliburton Out | T.J. McConnell Out | Ben Sheppard Out",
+      "alerta_msg": "Mouhamed Gueye Out | CJ McCollum Out | Asa Newell Out | Henri Veesaar Out | Johnny Furphy Out | Tyrese Haliburton Out | T.J. McConnell Out | Ben Sheppard Out",
       "odds": {
-        "home_ml": -230,
-        "away_ml": 200,
-        "spread_home": -5.5,
+        "home_ml": -232,
+        "away_ml": 203,
+        "spread_home": -6.5,
         "total_ou": 227.5,
-        "best_book": "FanDuel",
+        "best_book": "MyBookie.ag",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Atlanta Hawks",
         "tipo": "ML Hawks",
         "confianza": "alta",
-        "ev": 25.0,
+        "ev": 24.7,
         "prob_modelo": 87.1,
-        "prob_mercado": 67.6,
-        "notas": "Modelo: 87.1% | Mercado: 67.6% | Edge: +19.5%",
+        "prob_mercado": 67.9,
+        "notas": "Modelo: 87.1% | Mercado: 67.9% | Edge: +19.2%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
-        "spread_notas": "Margen proyectado: +5.2 | Línea: -5.5 | Sin EV en spread (local: -6.1%, visit: -3.0%)",
+        "spread_notas": "Margen proyectado: +5.2 | Línea: -6.5 | Sin EV en spread (local: -12.5%, visit: 3.4%)",
         "ou_pick": "OVER",
         "ou_ev": 39.8,
         "ou_confianza": "media",
@@ -916,21 +860,21 @@
       "alerta": true,
       "alerta_msg": "Chet Holmgren Out | Thomas Sorber Out | Cason Wallace Out | Jalen Williams Out | Jaylin Williams Out | Nolan Traore Out | Moritz Wagner Out",
       "odds": {
-        "home_ml": -550,
+        "home_ml": -525,
         "away_ml": 443,
         "spread_home": -11.5,
         "total_ou": 223.5,
-        "best_book": "BetMGM",
+        "best_book": "Bovada",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Oklahoma City Thunder",
         "tipo": "ML Thunder",
         "confianza": "media",
-        "ev": 9.2,
+        "ev": 10.0,
         "prob_modelo": 92.4,
-        "prob_mercado": 82.1,
-        "notas": "Modelo: 92.4% | Mercado: 82.1% | Edge: +10.2%",
+        "prob_mercado": 82.0,
+        "notas": "Modelo: 92.4% | Mercado: 82.0% | Edge: +10.3%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -1024,9 +968,9 @@
         {
           "player": "Caleb Martin",
           "position": "F",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         },
         {
           "player": "Marcus Sasser",
@@ -1098,9 +1042,9 @@
         {
           "player": "Caleb Martin",
           "position": "F",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         },
         {
           "player": "Marcus Sasser",
@@ -1139,10 +1083,10 @@
         }
       ],
       "alerta": true,
-      "alerta_msg": "Tarik Biberovic Out | Sergio de Larrea Out | Tobi Lawal Out | Dereck Lively II Out | Marcus Sasser Out | Paolo Banchero Out | Jonathan Isaac Out | Izaiyah Nelson Out | Noah Penda Out",
+      "alerta_msg": "Tarik Biberovic Out | Sergio de Larrea Out | Tobi Lawal Out | Dereck Lively II Out | Caleb Martin Out | Marcus Sasser Out | Paolo Banchero Out | Jonathan Isaac Out | Izaiyah Nelson Out | Noah Penda Out",
       "odds": {
         "home_ml": -108,
-        "away_ml": 102,
+        "away_ml": 100,
         "spread_home": -1.5,
         "total_ou": 218.5,
         "best_book": "LowVig.ag",
@@ -1154,8 +1098,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 25.1,
-        "prob_mercado": 51.2,
-        "notas": "Diferencia modelo/mercado excesiva (26%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 25.1% | Mercado: 51.2%",
+        "prob_mercado": 50.9,
+        "notas": "Diferencia modelo/mercado excesiva (26%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 25.1% | Mercado: 50.9%",
         "spread_lado": "VISITANTE",
         "spread_ev": 23.7,
         "spread_conf": "media",
@@ -1323,11 +1267,11 @@
       "alerta": true,
       "alerta_msg": "Herbert Jones Out | Bennedict Mathurin Out | Dejounte Murray Out",
       "odds": {
-        "home_ml": 274,
+        "home_ml": 280,
         "away_ml": -320,
         "spread_home": 8.5,
         "total_ou": 230.5,
-        "best_book": "LowVig.ag",
+        "best_book": "FanDuel",
         "num_books": 9
       },
       "recomendacion": {
@@ -1336,8 +1280,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 23.9,
-        "prob_mercado": 26.0,
-        "notas": "Sin EV suficiente. Mejor: -0.2% (umbral 5%) | Modelo local: 23.9% | Mercado: 26.0%",
+        "prob_mercado": 25.7,
+        "notas": "Sin EV suficiente. Mejor: -0.2% (umbral 5%) | Modelo local: 23.9% | Mercado: 25.7%",
         "spread_lado": "LOCAL",
         "spread_ev": 28.6,
         "spread_conf": "media",
@@ -1443,13 +1387,6 @@
           "status": "Out",
           "pra": 0.0,
           "weight": 3
-        },
-        {
-          "player": "Josh Hart",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
         }
       ],
       "injuries": [
@@ -1494,41 +1431,34 @@
           "status": "Out",
           "pra": 0.0,
           "weight": 3
-        },
-        {
-          "player": "Josh Hart",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
         }
       ],
       "alerta": true,
       "alerta_msg": "Kasparas Jakucionis Out | Myles Turner Out | Jordan Clarkson Out | Andre Drummond Out",
       "odds": {
         "home_ml": 250,
-        "away_ml": -282,
-        "spread_home": 8.5,
-        "total_ou": 222.5,
-        "best_book": "FanDuel",
+        "away_ml": -204,
+        "spread_home": 5.5,
+        "total_ou": 221.5,
+        "best_book": "MyBookie.ag",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "New York Knicks",
         "tipo": "ML Knicks",
         "confianza": "alta",
-        "ev": 20.1,
+        "ev": 32.1,
         "prob_modelo": 11.3,
-        "prob_mercado": 27.9,
-        "notas": "Modelo: 88.7% | Mercado: 72.1% | Edge: +16.6%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 9.3,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-6.3 | Línea: +8.5 | Prob cubrir local: 57.3%",
+        "prob_mercado": 29.9,
+        "notas": "Modelo: 88.7% | Mercado: 70.1% | Edge: +18.5%",
+        "spread_lado": null,
+        "spread_ev": null,
+        "spread_conf": "—",
+        "spread_notas": "Margen proyectado: +-6.3 | Línea: +5.5 | Sin EV en spread (local: -9.6%, visit: 0.5%)",
         "ou_pick": "OVER",
-        "ou_ev": 28.6,
+        "ou_ev": 35.3,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 227.0 vs línea 222.5 (+4.5) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 227.0 vs línea 221.5 (+5.5) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -1717,29 +1647,29 @@
       "alerta": true,
       "alerta_msg": "Stephon Castle Out | Tobias Harris Out | Jayden Quaintance Out | RJ Barrett Out | Kawhi Leonard Out | Collin Murray-Boyles Out | Immanuel Quickley Out",
       "odds": {
-        "home_ml": -800,
-        "away_ml": 700,
-        "spread_home": -15.5,
-        "total_ou": 214.5,
-        "best_book": "MyBookie.ag",
+        "home_ml": -850,
+        "away_ml": 750,
+        "spread_home": -16.5,
+        "total_ou": 212.5,
+        "best_book": "BetUS",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Toronto Raptors",
         "tipo": "ML Raptors",
         "confianza": "alta",
-        "ev": 113.2,
+        "ev": 126.5,
         "prob_modelo": 73.4,
-        "prob_mercado": 87.7,
-        "notas": "Modelo: 26.7% | Mercado: 12.3% | Edge: +14.3%",
+        "prob_mercado": 88.4,
+        "notas": "Modelo: 26.7% | Mercado: 11.6% | Edge: +15.0%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 63.4,
+        "spread_ev": 66.9,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +2.8 | Línea: -15.5 | Prob cubrir visitante: 85.6%",
+        "spread_notas": "Margen proyectado: +2.8 | Línea: -16.5 | Prob cubrir visitante: 87.4%",
         "ou_pick": "OVER",
-        "ou_ev": 76.3,
+        "ou_ev": 81.1,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 228.8 vs línea 214.5 (+14.3) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 228.8 vs línea 212.5 (+16.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -1858,7 +1788,7 @@
       "alerta": true,
       "alerta_msg": "Mark Williams Out | Zach LaVine Out | Ben Simmons Out",
       "odds": {
-        "home_ml": -340,
+        "home_ml": -330,
         "away_ml": 300,
         "spread_home": -9.5,
         "total_ou": 221.5,
@@ -1869,10 +1799,10 @@
         "pick": "Phoenix Suns",
         "tipo": "ML Suns",
         "confianza": "alta",
-        "ev": 15.2,
+        "ev": 16.0,
         "prob_modelo": 89.0,
-        "prob_mercado": 75.6,
-        "notas": "Modelo: 89.0% | Mercado: 75.6% | Edge: +13.5%",
+        "prob_mercado": 75.4,
+        "notas": "Modelo: 89.0% | Mercado: 75.4% | Edge: +13.6%",
         "spread_lado": "VISITANTE",
         "spread_ev": 18.9,
         "spread_conf": "media",
@@ -2006,11 +1936,11 @@
       "alerta": true,
       "alerta_msg": "LaMelo Ball Out | Jaylen Clark Out | Donte DiVincenzo Out | Anthony Edwards Out",
       "odds": {
-        "home_ml": 175,
-        "away_ml": -180,
+        "home_ml": 160,
+        "away_ml": -175,
         "spread_home": 4.5,
         "total_ou": 216.5,
-        "best_book": "BetRivers",
+        "best_book": "DraftKings",
         "num_books": 9
       },
       "recomendacion": {
@@ -2019,8 +1949,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 33.9,
-        "prob_mercado": 36.1,
-        "notas": "Sin EV suficiente. Mejor: 2.9% (umbral 5%) | Modelo local: 33.9% | Mercado: 36.1%",
+        "prob_mercado": 37.7,
+        "notas": "Sin EV suficiente. Mejor: 4.0% (umbral 5%) | Modelo local: 33.9% | Mercado: 37.7%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
