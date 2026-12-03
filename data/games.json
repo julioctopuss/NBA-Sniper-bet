@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:04:25.876936+00:00",
+  "updated_at": "2026-12-03T21:49:26.016965+00:00",
   "games": [
     {
       "id": "8710b631f69438db26a552b01d05929e",
@@ -115,7 +115,7 @@
       "alerta_msg": "Justin Champagnie Out | Tristan Vukcevic Out | Jamir Watkins Out",
       "odds": {
         "home_ml": -420,
-        "away_ml": 370,
+        "away_ml": 360,
         "spread_home": -10.5,
         "total_ou": 231.5,
         "best_book": "LowVig.ag",
@@ -127,8 +127,8 @@
         "confianza": "media",
         "ev": 12.7,
         "prob_modelo": 91.0,
-        "prob_mercado": 79.1,
-        "notas": "Modelo: 91.0% | Mercado: 79.1% | Edge: +11.9%",
+        "prob_mercado": 78.8,
+        "notas": "Modelo: 91.0% | Mercado: 78.8% | Edge: +12.3%",
         "spread_lado": "VISITANTE",
         "spread_ev": 16.1,
         "spread_conf": "media",
@@ -284,9 +284,9 @@
       "alerta_msg": "Norman Powell Out | Caleb Wilson Out | Evan Mobley Out | Norchad Omier Out | Nae'Qwan Tomlin Out",
       "odds": {
         "home_ml": 154,
-        "away_ml": -172,
+        "away_ml": -170,
         "spread_home": 4.5,
-        "total_ou": 237.5,
+        "total_ou": 235.5,
         "best_book": "LowVig.ag",
         "num_books": 9
       },
@@ -294,10 +294,10 @@
         "pick": "Cleveland Cavaliers",
         "tipo": "ML Cavaliers",
         "confianza": "alta",
-        "ev": 32.6,
+        "ev": 33.2,
         "prob_modelo": 16.1,
-        "prob_mercado": 38.4,
-        "notas": "Modelo: 83.9% | Mercado: 61.6% | Edge: +22.2%",
+        "prob_mercado": 38.5,
+        "notas": "Modelo: 83.9% | Mercado: 61.5% | Edge: +22.3%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -305,7 +305,7 @@
         "ou_pick": null,
         "ou_ev": null,
         "ou_confianza": "—",
-        "ou_notas": "Proyección 236.3 vs línea 237.5 (-1.2) | Penalty bajas: 0.0 pts — sin EV suficiente",
+        "ou_notas": "Proyección 236.3 vs línea 235.5 (+0.8) | Penalty bajas: 0.0 pts — sin EV suficiente",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -391,13 +391,6 @@
         {
           "player": "Robert Williams III",
           "position": "C",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Chris Youngblood",
-          "position": "G",
           "status": "Out",
           "pra": 0.0,
           "weight": 3
@@ -465,13 +458,6 @@
         {
           "player": "Robert Williams III",
           "position": "C",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Chris Youngblood",
-          "position": "G",
           "status": "Out",
           "pra": 0.0,
           "weight": 3
@@ -506,27 +492,27 @@
         }
       ],
       "alerta": true,
-      "alerta_msg": "Yang Hansen Out | Vit Krejci Out | Damian Lillard Out | Shaedon Sharpe Out | Chris Youngblood Out | Josh Green Out | Jaren Jackson Jr. Out | Lauri Markkanen Out | Svi Mykhailiuk Out",
+      "alerta_msg": "Yang Hansen Out | Vit Krejci Out | Damian Lillard Out | Shaedon Sharpe Out | Robert Williams III Out | Josh Green Out | Jaren Jackson Jr. Out | Lauri Markkanen Out | Svi Mykhailiuk Out",
       "odds": {
-        "home_ml": -350,
-        "away_ml": 340,
-        "spread_home": -9.5,
+        "home_ml": -420,
+        "away_ml": 364,
+        "spread_home": -10.5,
         "total_ou": 225.5,
         "best_book": "FanDuel",
         "num_books": 9
       },
       "recomendacion": {
-        "pick": "Portland Trail Blazers",
-        "tipo": "ML Blazers",
-        "confianza": "baja",
-        "ev": 6.1,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 82.5,
-        "prob_mercado": 77.4,
-        "notas": "Modelo: 82.5% | Mercado: 77.4% | Edge: +5.1%",
+        "prob_mercado": 78.9,
+        "notas": "Sin EV suficiente. Mejor: 2.2% (umbral 5%) | Modelo local: 82.5% | Mercado: 78.9%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 28.9,
+        "spread_ev": 34.5,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +4.1 | Línea: -9.5 | Prob cubrir visitante: 67.5%",
+        "spread_notas": "Margen proyectado: +4.1 | Línea: -10.5 | Prob cubrir visitante: 70.5%",
         "ou_pick": "OVER",
         "ou_ev": 68.6,
         "ou_confianza": "media",
