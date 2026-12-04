@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:19:42.246179+00:00",
+  "updated_at": "2026-12-04T02:55:02.006518+00:00",
   "games": [
     {
       "id": "8710b631f69438db26a552b01d05929e",
@@ -9,10 +9,10 @@
       "time_et": "8:41 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "7:25",
-        "home_score": "39",
-        "away_score": "32"
+        "period": 4,
+        "clock": "1:01",
+        "home_score": "117",
+        "away_score": "112"
       },
       "home_stats": {
         "conference": "Este",
@@ -50,7 +50,15 @@
           "P"
         ]
       },
-      "home_injuries": [],
+      "home_injuries": [
+        {
+          "player": "Pelle Larsson",
+          "position": "G",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
+        }
+      ],
       "away_injuries": [
         {
           "player": "Justin Champagnie",
@@ -83,6 +91,13 @@
       ],
       "injuries": [
         {
+          "player": "Pelle Larsson",
+          "position": "G",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
+        },
+        {
           "player": "Justin Champagnie",
           "position": "F",
           "status": "Out",
@@ -114,29 +129,29 @@
       "alerta": true,
       "alerta_msg": "Justin Champagnie Out | Tristan Vukcevic Out | Jamir Watkins Out",
       "odds": {
-        "home_ml": -475,
-        "away_ml": 475,
-        "spread_home": -10.5,
-        "total_ou": 220.5,
-        "best_book": "DraftKings",
+        "home_ml": -833,
+        "away_ml": 2500,
+        "spread_home": -6.5,
+        "total_ou": 236.5,
+        "best_book": "MyBookie.ag",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "Miami Heat",
-        "tipo": "ML Heat",
-        "confianza": "media",
-        "ev": 10.2,
+        "pick": "Washington Wizards",
+        "tipo": "ML Wizards",
+        "confianza": "alta",
+        "ev": 132.7,
         "prob_modelo": 91.0,
-        "prob_mercado": 82.6,
-        "notas": "Modelo: 91.0% | Mercado: 82.6% | Edge: +8.4%",
-        "spread_lado": "VISITANTE",
-        "spread_ev": 16.1,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +7.2 | Línea: -10.5 | Prob cubrir visitante: 60.8%",
+        "prob_mercado": 95.9,
+        "notas": "Modelo: 8.9% | Mercado: 4.1% | Edge: +4.8%",
+        "spread_lado": null,
+        "spread_ev": null,
+        "spread_conf": "—",
+        "spread_notas": "Margen proyectado: +7.2 | Línea: -6.5 | Sin EV en spread (local: -0.1%, visit: -9.0%)",
         "ou_pick": "OVER",
-        "ou_ev": 84.2,
+        "ou_ev": 11.3,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 238.6 vs línea 220.5 (+18.1) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 238.6 vs línea 236.5 (+2.1) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0,
         "away_pra_out": 0.0
       }
@@ -149,10 +164,10 @@
       "time_et": "9:11 PM ET",
       "live": {
         "state": "in",
-        "period": 1,
-        "clock": "6:37",
-        "home_score": "13",
-        "away_score": "13"
+        "period": 3,
+        "clock": "0.0",
+        "home_score": "78",
+        "away_score": "85"
       },
       "home_stats": {
         "conference": "Este",
@@ -269,29 +284,29 @@
       "alerta": true,
       "alerta_msg": "Norman Powell Out | Caleb Wilson Out | Evan Mobley Out | Norchad Omier Out | Nae'Qwan Tomlin Out",
       "odds": {
-        "home_ml": 159,
-        "away_ml": -125,
-        "spread_home": 3.5,
-        "total_ou": 234.5,
-        "best_book": "LowVig.ag",
-        "num_books": 9
+        "home_ml": 675,
+        "away_ml": -500,
+        "spread_home": 7.5,
+        "total_ou": 221.5,
+        "best_book": "MyBookie.ag",
+        "num_books": 6
       },
       "recomendacion": {
-        "pick": "Cleveland Cavaliers",
-        "tipo": "ML Cavaliers",
+        "pick": "Chicago Bulls",
+        "tipo": "ML Bulls",
         "confianza": "alta",
-        "ev": 50.9,
+        "ev": 25.1,
         "prob_modelo": 16.1,
-        "prob_mercado": 41.0,
-        "notas": "Modelo: 83.9% | Mercado: 59.0% | Edge: +24.9%",
-        "spread_lado": null,
-        "spread_ev": null,
-        "spread_conf": "—",
-        "spread_notas": "Margen proyectado: +-4.7 | Línea: +3.5 | Sin EV en spread (local: -11.8%, visit: 2.7%)",
+        "prob_mercado": 13.4,
+        "notas": "Modelo: 16.1% | Mercado: 13.4% | Edge: +2.7%",
+        "spread_lado": "LOCAL",
+        "spread_ev": 13.4,
+        "spread_conf": "media",
+        "spread_notas": "Margen proyectado: +-4.7 | Línea: +7.5 | Prob cubrir local: 59.4%",
         "ou_pick": "OVER",
-        "ou_ev": 9.1,
+        "ou_ev": 77.6,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 236.3 vs línea 234.5 (+1.8) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 236.3 vs línea 221.5 (+14.8) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -480,10 +495,10 @@
       "alerta": true,
       "alerta_msg": "Yang Hansen Out | Vit Krejci Out | Damian Lillard Out | Shaedon Sharpe Out | Robert Williams III Out | Josh Green Out | Jaren Jackson Jr. Out | Lauri Markkanen Out | Svi Mykhailiuk Out",
       "odds": {
-        "home_ml": -420,
-        "away_ml": 346,
+        "home_ml": -400,
+        "away_ml": 336,
         "spread_home": -10.5,
-        "total_ou": 225.5,
+        "total_ou": 226.5,
         "best_book": "FanDuel",
         "num_books": 9
       },
@@ -493,16 +508,16 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 82.5,
-        "prob_mercado": 78.3,
-        "notas": "Sin EV suficiente. Mejor: 2.2% (umbral 5%) | Modelo local: 82.5% | Mercado: 78.3%",
+        "prob_mercado": 77.7,
+        "notas": "Sin EV suficiente. Mejor: 3.1% (umbral 5%) | Modelo local: 82.5% | Mercado: 77.7%",
         "spread_lado": "VISITANTE",
         "spread_ev": 34.5,
         "spread_conf": "media",
         "spread_notas": "Margen proyectado: +4.1 | Línea: -10.5 | Prob cubrir visitante: 70.5%",
         "ou_pick": "OVER",
-        "ou_ev": 68.6,
+        "ou_ev": 64.6,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 237.4 vs línea 225.5 (+11.9) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 237.4 vs línea 226.5 (+10.9) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
