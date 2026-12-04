@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:44:07.420130+00:00",
+  "updated_at": "2026-12-04T11:17:10.317814+00:00",
   "games": [
     {
       "id": "9a5909940102f54ed4492ad19236373b",
@@ -44,11 +44,11 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 108,
+        "home_ml": 105,
         "away_ml": -116,
         "spread_home": 1.5,
         "total_ou": 226.5,
-        "best_book": "BetRivers",
+        "best_book": "Bovada",
         "num_books": 9
       },
       "recomendacion": {
@@ -57,8 +57,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 50.0,
-        "prob_mercado": 47.2,
-        "notas": "Sin EV suficiente. Mejor: 4.0% (umbral 5%) | Modelo local: 50.0% | Mercado: 47.2%",
+        "prob_mercado": 47.6,
+        "notas": "Sin EV suficiente. Mejor: 2.5% (umbral 5%) | Modelo local: 50.0% | Mercado: 47.6%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
