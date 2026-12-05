@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:13:22.825858+00:00",
+  "updated_at": "2026-12-05T10:18:18.725224+00:00",
   "games": [
     {
       "id": "660e53501179ad96e6e960f9b259529e",
@@ -44,21 +44,21 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 155,
-        "away_ml": -173,
-        "spread_home": 4.5,
+        "home_ml": 180,
+        "away_ml": -196,
+        "spread_home": 5.5,
         "total_ou": 206.5,
-        "best_book": "DraftKings",
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Detroit Pistons",
         "tipo": "ML Pistons",
         "confianza": "alta",
-        "ev": 27.5,
+        "ev": 40.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 38.2,
-        "notas": "Modelo: 50.0% | Mercado: 38.2% | Edge: +11.8%",
+        "prob_mercado": 35.0,
+        "notas": "Modelo: 50.0% | Mercado: 35.0% | Edge: +15.0%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -114,11 +114,11 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -162,
+        "home_ml": -165,
         "away_ml": 155,
-        "spread_home": -3.5,
-        "total_ou": 224.5,
-        "best_book": "DraftKings",
+        "spread_home": -4.5,
+        "total_ou": 223.5,
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
@@ -127,8 +127,8 @@
         "confianza": "alta",
         "ev": 27.5,
         "prob_modelo": 50.0,
-        "prob_mercado": 61.2,
-        "notas": "Modelo: 50.0% | Mercado: 38.8% | Edge: +11.2%",
+        "prob_mercado": 61.4,
+        "notas": "Modelo: 50.0% | Mercado: 38.6% | Edge: +11.4%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
