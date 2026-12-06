@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:58:37.414335+00:00",
+  "updated_at": "2026-12-06T09:59:16.947105+00:00",
   "games": [
     {
       "id": "028e5ee425462599c489905e1781f155",
@@ -45,7 +45,7 @@
       "alerta_msg": "",
       "odds": {
         "home_ml": -420,
-        "away_ml": 343,
+        "away_ml": 350,
         "spread_home": -9.5,
         "total_ou": 220.5,
         "best_book": "FanDuel",
@@ -57,8 +57,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 50.0,
-        "prob_mercado": 78.2,
-        "notas": "Diferencia modelo/mercado excesiva (28%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 78.2%",
+        "prob_mercado": 78.4,
+        "notas": "Diferencia modelo/mercado excesiva (28%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 78.4%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -327,7 +327,7 @@
         "home_ml": -295,
         "away_ml": 255,
         "spread_home": -7.5,
-        "total_ou": 219.5,
+        "total_ou": 217.5,
         "best_book": "BetRivers",
         "num_books": 9
       },
@@ -465,7 +465,7 @@
       "alerta_msg": "",
       "odds": {
         "home_ml": -770,
-        "away_ml": 683,
+        "away_ml": 700,
         "spread_home": -13.5,
         "total_ou": 228.5,
         "best_book": "BetRivers",
@@ -477,8 +477,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 50.0,
-        "prob_mercado": 87.4,
-        "notas": "Diferencia modelo/mercado excesiva (37%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 87.4%",
+        "prob_mercado": 87.6,
+        "notas": "Diferencia modelo/mercado excesiva (38%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 87.6%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
