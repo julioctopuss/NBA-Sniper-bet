@@ -1,172 +1,18 @@
 {
-  "updated_at": "2026-12-06T02:31:14.737719+00:00",
+  "updated_at": "2026-12-06T03:29:54.853089+00:00",
   "games": [
-    {
-      "id": "660e53501179ad96e6e960f9b259529e",
-      "home_team": "Detroit Pistons",
-      "away_team": "Boston Celtics",
-      "commence_time": "2026-12-06T00:44:00Z",
-      "time_et": "8:44 PM ET",
-      "live": {
-        "state": "in",
-        "period": 4,
-        "clock": "10:19",
-        "home_score": "84",
-        "away_score": "91"
-      },
-      "home_stats": {
-        "conference": "Este",
-        "record": "60-22",
-        "seed": "1",
-        "ppg": "117.8",
-        "papg": "109.6",
-        "diff": "+8.2",
-        "home_rec": "31-9",
-        "away_rec": "28-13",
-        "streak": "W3",
-        "forma": [
-          "G",
-          "G",
-          "G",
-          "P",
-          "G"
-        ]
-      },
-      "away_stats": {
-        "conference": "Este",
-        "record": "56-26",
-        "seed": "2",
-        "ppg": "114.9",
-        "papg": "107.2",
-        "diff": "+7.7",
-        "home_rec": "30-11",
-        "away_rec": "26-15",
-        "streak": "W2",
-        "forma": [
-          "G",
-          "G",
-          "P",
-          "G",
-          "G"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Cade Cunningham",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jalen Duren",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Javonte Green",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Taurean Prince",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Paul Reed",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        }
-      ],
-      "away_injuries": [],
-      "injuries": [
-        {
-          "player": "Cade Cunningham",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jalen Duren",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Javonte Green",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Taurean Prince",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Paul Reed",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Cade Cunningham Out | Jalen Duren Out | Javonte Green Out | Taurean Prince Out",
-      "odds": {
-        "home_ml": 500,
-        "away_ml": -385,
-        "spread_home": 7.5,
-        "total_ou": 218.5,
-        "best_book": "FanDuel",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 53.6,
-        "prob_mercado": 17.4,
-        "notas": "Diferencia modelo/mercado excesiva (36%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 53.6% | Mercado: 17.4%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 41.4,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +0.2 | Línea: +7.5 | Prob cubrir local: 74.1%",
-        "ou_pick": "OVER",
-        "ou_ev": 40.4,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 224.8 vs línea 218.5 (+6.3) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0
-      }
-    },
     {
       "id": "c831f17ecf92e2899770e70dd077daad",
       "home_team": "Portland Trail Blazers",
       "away_team": "Memphis Grizzlies",
-      "commence_time": "2026-12-06T03:10:00Z",
-      "time_et": "11:10 PM ET",
+      "commence_time": "2026-12-06T03:13:00Z",
+      "time_et": "11:13 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 1,
+        "clock": "1:55",
+        "home_score": "19",
+        "away_score": "15"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -353,29 +199,29 @@
       "alerta": true,
       "alerta_msg": "Yang Hansen Out | Jrue Holiday Out | Vit Krejci Out | Damian Lillard Out | Shaedon Sharpe Out | Cameron Boozer Out | Jerami Grant Out | GG Jackson Out | Scotty Pippen Jr. Out | Richie Saunders Out",
       "odds": {
-        "home_ml": -163,
-        "away_ml": 145,
-        "spread_home": -3.5,
-        "total_ou": 222.5,
-        "best_book": "LowVig.ag",
-        "num_books": 9
+        "home_ml": -200,
+        "away_ml": 180,
+        "spread_home": -5.5,
+        "total_ou": 208.5,
+        "best_book": "MyBookie.ag",
+        "num_books": 6
       },
       "recomendacion": {
         "pick": "Portland Trail Blazers",
         "tipo": "ML Blazers",
-        "confianza": "alta",
-        "ev": 22.7,
+        "confianza": "media",
+        "ev": 14.1,
         "prob_modelo": 76.1,
-        "prob_mercado": 60.3,
-        "notas": "Modelo: 76.1% | Mercado: 60.3% | Edge: +15.8%",
-        "spread_lado": null,
-        "spread_ev": null,
-        "spread_conf": "—",
-        "spread_notas": "Margen proyectado: +2.8 | Línea: -3.5 | Sin EV en spread (local: -8.7%, visit: -0.4%)",
+        "prob_mercado": 65.1,
+        "notas": "Modelo: 76.1% | Mercado: 65.1% | Edge: +10.9%",
+        "spread_lado": "VISITANTE",
+        "spread_ev": 12.1,
+        "spread_conf": "media",
+        "spread_notas": "Margen proyectado: +2.8 | Línea: -5.5 | Prob cubrir visitante: 58.7%",
         "ou_pick": "OVER",
-        "ou_ev": 64.2,
+        "ou_ev": 89.6,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 233.3 vs línea 222.5 (+10.8) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 233.3 vs línea 208.5 (+24.8) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
