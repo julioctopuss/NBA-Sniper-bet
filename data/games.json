@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:46:15.979172+00:00",
+  "updated_at": "2026-12-06T02:31:14.737719+00:00",
   "games": [
     {
       "id": "660e53501179ad96e6e960f9b259529e",
@@ -9,10 +9,10 @@
       "time_et": "8:44 PM ET",
       "live": {
         "state": "in",
-        "period": 1,
-        "clock": "10:28",
-        "home_score": "0",
-        "away_score": "2"
+        "period": 4,
+        "clock": "10:19",
+        "home_score": "84",
+        "away_score": "91"
       },
       "home_stats": {
         "conference": "Este",
@@ -66,11 +66,25 @@
           "weight": 3
         },
         {
+          "player": "Javonte Green",
+          "position": "G",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        },
+        {
           "player": "Taurean Prince",
           "position": "F",
           "status": "Out",
           "pra": 0.0,
           "weight": 3
+        },
+        {
+          "player": "Paul Reed",
+          "position": "F",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
         }
       ],
       "away_injuries": [],
@@ -90,39 +104,53 @@
           "weight": 3
         },
         {
+          "player": "Javonte Green",
+          "position": "G",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        },
+        {
           "player": "Taurean Prince",
           "position": "F",
           "status": "Out",
           "pra": 0.0,
           "weight": 3
+        },
+        {
+          "player": "Paul Reed",
+          "position": "F",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
         }
       ],
       "alerta": true,
-      "alerta_msg": "Cade Cunningham Out | Jalen Duren Out | Taurean Prince Out",
+      "alerta_msg": "Cade Cunningham Out | Jalen Duren Out | Javonte Green Out | Taurean Prince Out",
       "odds": {
-        "home_ml": 210,
-        "away_ml": -175,
+        "home_ml": 500,
+        "away_ml": -385,
         "spread_home": 7.5,
-        "total_ou": 201.5,
-        "best_book": "BetMGM",
-        "num_books": 8
+        "total_ou": 218.5,
+        "best_book": "FanDuel",
+        "num_books": 6
       },
       "recomendacion": {
-        "pick": "Detroit Pistons",
-        "tipo": "ML Pistons",
-        "confianza": "alta",
-        "ev": 66.2,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 53.6,
-        "prob_mercado": 33.6,
-        "notas": "Modelo: 53.6% | Mercado: 33.6% | Edge: +20.0%",
+        "prob_mercado": 17.4,
+        "notas": "Diferencia modelo/mercado excesiva (36%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 53.6% | Mercado: 17.4%",
         "spread_lado": "LOCAL",
         "spread_ev": 41.4,
         "spread_conf": "media",
         "spread_notas": "Margen proyectado: +0.2 | Línea: +7.5 | Prob cubrir local: 74.1%",
         "ou_pick": "OVER",
-        "ou_ev": 89.0,
+        "ou_ev": 40.4,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 224.8 vs línea 201.5 (+23.3) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 224.8 vs línea 218.5 (+6.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0
       }
