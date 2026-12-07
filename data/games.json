@@ -1,154 +1,6 @@
 {
-  "updated_at": "2026-12-07T02:45:05.688332+00:00",
+  "updated_at": "2026-12-07T03:48:08.872803+00:00",
   "games": [
-    {
-      "id": "2f5dbee524f4b57f556d1f8f755f9fb5",
-      "home_team": "Minnesota Timberwolves",
-      "away_team": "Los Angeles Clippers",
-      "commence_time": "2026-12-07T00:12:00Z",
-      "time_et": "8:12 PM ET",
-      "live": {
-        "state": "post",
-        "period": 4,
-        "clock": "0.0",
-        "home_score": "105",
-        "away_score": "104"
-      },
-      "home_stats": {
-        "conference": "Oeste",
-        "record": "49-33",
-        "seed": "6",
-        "ppg": "118.0",
-        "papg": "114.6",
-        "diff": "+3.4",
-        "home_rec": "26-15",
-        "away_rec": "23-18",
-        "streak": "W2",
-        "forma": [
-          "G",
-          "G",
-          "P",
-          "G",
-          "P"
-        ]
-      },
-      "away_stats": {
-        "conference": "—",
-        "record": "—",
-        "seed": "—",
-        "ppg": "—",
-        "papg": "—",
-        "diff": "—",
-        "home_rec": "—",
-        "away_rec": "—",
-        "streak": "—",
-        "forma": []
-      },
-      "home_injuries": [
-        {
-          "player": "LaMelo Ball",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jaylen Clark",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Donte DiVincenzo",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Anthony Edwards",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jaden McDaniels",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [],
-      "injuries": [
-        {
-          "player": "LaMelo Ball",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jaylen Clark",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Donte DiVincenzo",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Anthony Edwards",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jaden McDaniels",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "LaMelo Ball Out | Jaylen Clark Out | Donte DiVincenzo Out | Anthony Edwards Out | Jaden McDaniels Out",
-      "odds": {
-        "home_ml": 215,
-        "away_ml": -142,
-        "spread_home": 1.5,
-        "total_ou": 209.5,
-        "best_book": "BetRivers",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 66.9,
-        "prob_mercado": 35.1,
-        "notas": "Diferencia modelo/mercado excesiva (32%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 66.9% | Mercado: 35.1%",
-        "spread_lado": null,
-        "spread_ev": null,
-        "spread_conf": "—",
-        "spread_notas": "Sin datos para spread.",
-        "ou_pick": null,
-        "ou_ev": null,
-        "ou_confianza": "—",
-        "ou_notas": "Sin datos.",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0
-      }
-    },
     {
       "id": "c7bd9abc529347daa96b4268f0fa8c77",
       "home_team": "Denver Nuggets",
@@ -157,10 +9,10 @@
       "time_et": "10:11 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "8:58",
-        "home_score": "39",
-        "away_score": "24"
+        "period": 4,
+        "clock": "10:39",
+        "home_score": "87",
+        "away_score": "75"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -249,29 +101,29 @@
       "alerta": true,
       "alerta_msg": "Spencer Jones Out | Zach LaVine Out | Ben Simmons Out",
       "odds": {
-        "home_ml": -2500,
-        "away_ml": 2800,
-        "spread_home": -22.5,
-        "total_ou": 224.5,
-        "best_book": "Bovada",
+        "home_ml": -10000,
+        "away_ml": 2500,
+        "spread_home": -14.5,
+        "total_ou": 213.5,
+        "best_book": "FanDuel",
         "num_books": 6
       },
       "recomendacion": {
         "pick": "Sacramento Kings",
         "tipo": "ML Kings",
         "confianza": "alta",
-        "ev": 152.3,
+        "ev": 126.2,
         "prob_modelo": 91.3,
-        "prob_mercado": 96.5,
-        "notas": "Modelo: 8.7% | Mercado: 3.5% | Edge: +5.2%",
+        "prob_mercado": 96.3,
+        "notas": "Modelo: 8.7% | Mercado: 3.7% | Edge: +5.0%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 70.5,
+        "spread_ev": 37.0,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +7.6 | Línea: -22.5 | Prob cubrir visitante: 89.3%",
+        "spread_notas": "Margen proyectado: +7.6 | Línea: -14.5 | Prob cubrir visitante: 71.7%",
         "ou_pick": "OVER",
-        "ou_ev": 65.0,
+        "ou_ev": 88.2,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 235.5 vs línea 224.5 (+11.0) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 235.5 vs línea 213.5 (+22.0) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
