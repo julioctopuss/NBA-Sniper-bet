@@ -1,554 +1,6 @@
 {
-  "updated_at": "2026-12-07T00:58:38.142353+00:00",
+  "updated_at": "2026-12-07T02:45:05.688332+00:00",
   "games": [
-    {
-      "id": "a0f9e8fe2bf16915a30b5f5033b2a519",
-      "home_team": "Cleveland Cavaliers",
-      "away_team": "Orlando Magic",
-      "commence_time": "2026-12-06T23:11:00Z",
-      "time_et": "7:11 PM ET",
-      "live": {
-        "state": "in",
-        "period": 4,
-        "clock": "10:09",
-        "home_score": "75",
-        "away_score": "83"
-      },
-      "home_stats": {
-        "conference": "Este",
-        "record": "52-30",
-        "seed": "4",
-        "ppg": "119.5",
-        "papg": "115.4",
-        "diff": "+4.1",
-        "home_rec": "27-14",
-        "away_rec": "25-16",
-        "streak": "W1",
-        "forma": [
-          "G",
-          "P",
-          "G",
-          "G",
-          "G"
-        ]
-      },
-      "away_stats": {
-        "conference": "Este",
-        "record": "45-37",
-        "seed": "8",
-        "ppg": "115.7",
-        "papg": "115.1",
-        "diff": "+0.6",
-        "home_rec": "25-15",
-        "away_rec": "19-20",
-        "streak": "L1",
-        "forma": [
-          "P",
-          "G",
-          "G",
-          "G",
-          "G"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Evan Mobley",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Norchad Omier",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Meleek Thomas",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Nae'Qwan Tomlin",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Paolo Banchero",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jonathan Isaac",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Izaiyah Nelson",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Noah Penda",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "injuries": [
-        {
-          "player": "Evan Mobley",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Norchad Omier",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Meleek Thomas",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Nae'Qwan Tomlin",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Paolo Banchero",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jonathan Isaac",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Izaiyah Nelson",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Noah Penda",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Evan Mobley Out | Norchad Omier Out | Meleek Thomas Out | Nae'Qwan Tomlin Out | Paolo Banchero Out | Jonathan Isaac Out | Izaiyah Nelson Out | Noah Penda Out",
-      "odds": {
-        "home_ml": 295,
-        "away_ml": -240,
-        "spread_home": 4.5,
-        "total_ou": 204.5,
-        "best_book": "DraftKings",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 65.6,
-        "prob_mercado": 26.4,
-        "notas": "Diferencia modelo/mercado excesiva (39%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 65.6% | Mercado: 26.4%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 33.4,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +1.7 | Línea: +4.5 | Prob cubrir local: 69.9%",
-        "ou_pick": "OVER",
-        "ou_ev": 90.5,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 232.9 vs línea 204.5 (+28.4) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0.0
-      }
-    },
-    {
-      "id": "882987ed4060bb57d0b0e2304d93d5fd",
-      "home_team": "New York Knicks",
-      "away_team": "Washington Wizards",
-      "commence_time": "2026-12-06T23:12:00Z",
-      "time_et": "7:12 PM ET",
-      "live": {
-        "state": "in",
-        "period": 3,
-        "clock": "0.1",
-        "home_score": "83",
-        "away_score": "87"
-      },
-      "home_stats": {
-        "conference": "Este",
-        "record": "53-29",
-        "seed": "3",
-        "ppg": "116.5",
-        "papg": "110.1",
-        "diff": "+6.4",
-        "home_rec": "30-10",
-        "away_rec": "22-19",
-        "streak": "L1",
-        "forma": [
-          "P",
-          "G",
-          "G",
-          "G",
-          "G"
-        ]
-      },
-      "away_stats": {
-        "conference": "Este",
-        "record": "17-65",
-        "seed": "15",
-        "ppg": "112.9",
-        "papg": "124.9",
-        "diff": "-12.0",
-        "home_rec": "11-30",
-        "away_rec": "6-35",
-        "streak": "L10",
-        "forma": [
-          "P",
-          "P",
-          "P",
-          "P",
-          "P"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Jaden Akins",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "OG Anunoby",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jordan Clarkson",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Deandre Ayton",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Justin Champagnie",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Felix Okpara",
-          "position": "F",
-          "status": "Suspension",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Tristan Vukcevic",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jamir Watkins",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "injuries": [
-        {
-          "player": "Jaden Akins",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "OG Anunoby",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jordan Clarkson",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Deandre Ayton",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Justin Champagnie",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Felix Okpara",
-          "position": "F",
-          "status": "Suspension",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Tristan Vukcevic",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jamir Watkins",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "OG Anunoby Out | Jordan Clarkson Out | Deandre Ayton Out | Justin Champagnie Out | Tristan Vukcevic Out | Jamir Watkins Out",
-      "odds": {
-        "home_ml": 105,
-        "away_ml": 106,
-        "spread_home": -1.5,
-        "total_ou": 221.5,
-        "best_book": "MyBookie.ag",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 92.4,
-        "prob_mercado": 50.1,
-        "notas": "Diferencia modelo/mercado excesiva (42%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 92.4% | Mercado: 50.1%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 41.2,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +9.2 | Línea: -1.5 | Prob cubrir local: 73.9%",
-        "ou_pick": "OVER",
-        "ou_ev": 63.7,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 232.2 vs línea 221.5 (+10.7) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0.0
-      }
-    },
-    {
-      "id": "4e4abcf8e47129e452d8e536f709a7bb",
-      "home_team": "Oklahoma City Thunder",
-      "away_team": "Los Angeles Lakers",
-      "commence_time": "2026-12-07T00:11:00Z",
-      "time_et": "8:11 PM ET",
-      "live": {
-        "state": "in",
-        "period": 2,
-        "clock": "1:11",
-        "home_score": "55",
-        "away_score": "55"
-      },
-      "home_stats": {
-        "conference": "Oeste",
-        "record": "64-18",
-        "seed": "1",
-        "ppg": "119.0",
-        "papg": "107.9",
-        "diff": "+11.1",
-        "home_rec": "34-7",
-        "away_rec": "30-10",
-        "streak": "L2",
-        "forma": [
-          "P",
-          "P",
-          "G",
-          "G",
-          "G"
-        ]
-      },
-      "away_stats": {
-        "conference": "Oeste",
-        "record": "53-29",
-        "seed": "4",
-        "ppg": "116.3",
-        "papg": "114.6",
-        "diff": "+1.7",
-        "home_rec": "28-13",
-        "away_rec": "25-16",
-        "streak": "W3",
-        "forma": [
-          "G",
-          "G",
-          "G",
-          "P",
-          "P"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Chet Holmgren",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Thomas Sorber",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Cason Wallace",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jalen Williams",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jaylin Williams",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [],
-      "injuries": [
-        {
-          "player": "Chet Holmgren",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Thomas Sorber",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Cason Wallace",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jalen Williams",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jaylin Williams",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Chet Holmgren Out | Thomas Sorber Out | Cason Wallace Out | Jalen Williams Out | Jaylin Williams Out",
-      "odds": {
-        "home_ml": 115,
-        "away_ml": 100,
-        "spread_home": 1.5,
-        "total_ou": 222.5,
-        "best_book": "DraftKings",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 83.6,
-        "prob_mercado": 48.2,
-        "notas": "Diferencia modelo/mercado excesiva (35%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 83.6% | Mercado: 48.2%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 33.1,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +4.7 | Línea: +1.5 | Prob cubrir local: 69.7%",
-        "ou_pick": "OVER",
-        "ou_ev": 41.1,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 228.9 vs línea 222.5 (+6.4) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0
-      }
-    },
     {
       "id": "2f5dbee524f4b57f556d1f8f755f9fb5",
       "home_team": "Minnesota Timberwolves",
@@ -556,11 +8,11 @@
       "commence_time": "2026-12-07T00:12:00Z",
       "time_et": "8:12 PM ET",
       "live": {
-        "state": "in",
-        "period": 2,
-        "clock": "5:22",
-        "home_score": "39",
-        "away_score": "32"
+        "state": "post",
+        "period": 4,
+        "clock": "0.0",
+        "home_score": "105",
+        "away_score": "104"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -670,21 +122,21 @@
       "alerta": true,
       "alerta_msg": "LaMelo Ball Out | Jaylen Clark Out | Donte DiVincenzo Out | Anthony Edwards Out | Jaden McDaniels Out",
       "odds": {
-        "home_ml": -222,
-        "away_ml": 333,
-        "spread_home": -8.5,
-        "total_ou": 205.5,
-        "best_book": "MyBookie.ag",
+        "home_ml": 215,
+        "away_ml": -142,
+        "spread_home": 1.5,
+        "total_ou": 209.5,
+        "best_book": "BetRivers",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "Los Angeles Clippers",
-        "tipo": "ML Clippers",
-        "confianza": "alta",
-        "ev": 43.4,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 66.9,
-        "prob_mercado": 74.9,
-        "notas": "Modelo: 33.1% | Mercado: 25.1% | Edge: +8.0%",
+        "prob_mercado": 35.1,
+        "notas": "Diferencia modelo/mercado excesiva (32%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 66.9% | Mercado: 35.1%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -701,14 +153,14 @@
       "id": "c7bd9abc529347daa96b4268f0fa8c77",
       "home_team": "Denver Nuggets",
       "away_team": "Sacramento Kings",
-      "commence_time": "2026-12-07T02:10:00Z",
-      "time_et": "10:10 PM ET",
+      "commence_time": "2026-12-07T02:11:00Z",
+      "time_et": "10:11 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 2,
+        "clock": "8:58",
+        "home_score": "39",
+        "away_score": "24"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -797,29 +249,29 @@
       "alerta": true,
       "alerta_msg": "Spencer Jones Out | Zach LaVine Out | Ben Simmons Out",
       "odds": {
-        "home_ml": -834,
-        "away_ml": 650,
-        "spread_home": -14.5,
-        "total_ou": 230.5,
-        "best_book": "LowVig.ag",
-        "num_books": 9
+        "home_ml": -2500,
+        "away_ml": 2800,
+        "spread_home": -22.5,
+        "total_ou": 224.5,
+        "best_book": "Bovada",
+        "num_books": 6
       },
       "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
+        "pick": "Sacramento Kings",
+        "tipo": "ML Kings",
+        "confianza": "alta",
+        "ev": 152.3,
         "prob_modelo": 91.3,
-        "prob_mercado": 87.0,
-        "notas": "Sin EV suficiente. Mejor: 2.2% (umbral 5%) | Modelo local: 91.3% | Mercado: 87.0%",
+        "prob_mercado": 96.5,
+        "notas": "Modelo: 8.7% | Mercado: 3.5% | Edge: +5.2%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 37.0,
+        "spread_ev": 70.5,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +7.6 | Línea: -14.5 | Prob cubrir visitante: 71.7%",
+        "spread_notas": "Margen proyectado: +7.6 | Línea: -22.5 | Prob cubrir visitante: 89.3%",
         "ou_pick": "OVER",
-        "ou_ev": 32.0,
+        "ou_ev": 65.0,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 235.5 vs línea 230.5 (+5.0) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 235.5 vs línea 224.5 (+11.0) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
