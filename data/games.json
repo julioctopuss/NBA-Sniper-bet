@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:07:26.283167+00:00",
+  "updated_at": "2026-12-08T12:54:18.954280+00:00",
   "games": [
     {
       "id": "d227a4aed470de9d15141e0e5fd3191e",
@@ -44,21 +44,21 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 176,
+        "home_ml": 180,
         "away_ml": -195,
         "spread_home": 5.5,
-        "total_ou": 215.5,
-        "best_book": "FanDuel",
+        "total_ou": 216.5,
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Atlanta Hawks",
         "tipo": "ML Hawks",
         "confianza": "alta",
-        "ev": 38.0,
+        "ev": 40.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 35.4,
-        "notas": "Modelo: 50.0% | Mercado: 35.4% | Edge: +14.6%",
+        "prob_mercado": 35.1,
+        "notas": "Modelo: 50.0% | Mercado: 35.1% | Edge: +14.9%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
