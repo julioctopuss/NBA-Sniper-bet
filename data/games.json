@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:52:45.098684+00:00",
+  "updated_at": "2026-12-08T11:07:26.283167+00:00",
   "games": [
     {
       "id": "d227a4aed470de9d15141e0e5fd3191e",
@@ -47,7 +47,7 @@
         "home_ml": 176,
         "away_ml": -195,
         "spread_home": 5.5,
-        "total_ou": 216.5,
+        "total_ou": 215.5,
         "best_book": "FanDuel",
         "num_books": 9
       },
@@ -118,7 +118,7 @@
         "away_ml": -336,
         "spread_home": 8.5,
         "total_ou": 219.5,
-        "best_book": "BetRivers",
+        "best_book": "FanDuel",
         "num_books": 9
       },
       "recomendacion": {
