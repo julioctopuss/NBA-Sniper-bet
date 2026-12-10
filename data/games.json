@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T09:51:16.691460+00:00",
+  "updated_at": "2026-12-10T10:49:36.414631+00:00",
   "games": [
     {
       "id": "9cfc9baa9752f981c0113b26b79b944b",
@@ -1241,7 +1241,7 @@
       "alerta": true,
       "alerta_msg": "Tarik Biberovic Out | Sergio de Larrea Out | Dereck Lively II Out | Yang Hansen Out | Jrue Holiday Out | Vit Krejci Out | Damian Lillard Out | Shaedon Sharpe Out",
       "odds": {
-        "home_ml": -110,
+        "home_ml": -115,
         "away_ml": 102,
         "spread_home": -1.5,
         "total_ou": 226.5,
@@ -1254,8 +1254,8 @@
         "confianza": "alta",
         "ev": 43.5,
         "prob_modelo": 29.0,
-        "prob_mercado": 51.4,
-        "notas": "Modelo: 71.0% | Mercado: 48.6% | Edge: +22.4%",
+        "prob_mercado": 51.9,
+        "notas": "Modelo: 71.0% | Mercado: 48.1% | Edge: +23.0%",
         "spread_lado": "VISITANTE",
         "spread_ev": 21.0,
         "spread_conf": "media",
@@ -1555,7 +1555,7 @@
         "away_ml": -150,
         "spread_home": 2.5,
         "total_ou": 221.5,
-        "best_book": "LowVig.ag",
+        "best_book": "DraftKings",
         "num_books": 9
       },
       "recomendacion": {
@@ -1710,7 +1710,7 @@
         "away_ml": -112,
         "spread_home": 1.5,
         "total_ou": 231.5,
-        "best_book": "LowVig.ag",
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
@@ -2148,21 +2148,21 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 322,
+        "home_ml": 321,
         "away_ml": -375,
         "spread_home": 9.5,
         "total_ou": 221.5,
-        "best_book": "DraftKings",
+        "best_book": "LowVig.ag",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Los Angeles Clippers",
         "tipo": "ML Clippers",
-        "confianza": "alta",
-        "ev": 15.0,
+        "confianza": "media",
+        "ev": 14.8,
         "prob_modelo": 27.3,
         "prob_mercado": 23.1,
-        "notas": "Modelo: 27.3% | Mercado: 23.1% | Edge: +4.2%",
+        "notas": "Modelo: 27.3% | Mercado: 23.1% | Edge: +4.1%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
