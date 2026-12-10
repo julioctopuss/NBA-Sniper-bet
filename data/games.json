@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:43:07.570051+00:00",
+  "updated_at": "2026-12-10T16:28:50.482493+00:00",
   "games": [
     {
       "id": "9cfc9baa9752f981c0113b26b79b944b",
@@ -119,7 +119,7 @@
         "away_ml": -185,
         "spread_home": 4.5,
         "total_ou": 208.5,
-        "best_book": "BetRivers",
+        "best_book": "DraftKings",
         "num_books": 9
       },
       "recomendacion": {
@@ -287,7 +287,7 @@
         "home_ml": -310,
         "away_ml": 272,
         "spread_home": -8.5,
-        "total_ou": 220.5,
+        "total_ou": 221.5,
         "best_book": "Bovada",
         "num_books": 9
       },
@@ -304,9 +304,9 @@
         "spread_conf": "media",
         "spread_notas": "Margen proyectado: +2.9 | Línea: -8.5 | Prob cubrir visitante: 68.0%",
         "ou_pick": "OVER",
-        "ou_ev": 74.9,
+        "ou_ev": 71.8,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 234.3 vs línea 220.5 (+13.8) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 234.3 vs línea 221.5 (+12.8) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -495,11 +495,11 @@
       "alerta": true,
       "alerta_msg": "Jaylen Brown Out | Ariel Hukporti Out | Dean Wade Out | Cade Cunningham Out | Jalen Duren Out | Javonte Green Out | Taurean Prince Out | Paul Reed Out",
       "odds": {
-        "home_ml": -180,
-        "away_ml": 161,
+        "home_ml": -186,
+        "away_ml": 170,
         "spread_home": -4.5,
         "total_ou": 214.5,
-        "best_book": "Bovada",
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
@@ -508,8 +508,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 18.5,
-        "prob_mercado": 62.7,
-        "notas": "Diferencia modelo/mercado excesiva (44%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 18.5% | Mercado: 62.7%",
+        "prob_mercado": 63.7,
+        "notas": "Diferencia modelo/mercado excesiva (45%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 18.5% | Mercado: 63.7%",
         "spread_lado": "VISITANTE",
         "spread_ev": 46.2,
         "spread_conf": "media",
@@ -603,13 +603,6 @@
       ],
       "away_injuries": [
         {
-          "player": "Johnny Furphy",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
           "player": "Quenton Jackson",
           "position": "G",
           "status": "Out",
@@ -654,13 +647,6 @@
           "weight": 3
         },
         {
-          "player": "Johnny Furphy",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
           "player": "Quenton Jackson",
           "position": "G",
           "status": "Out",
@@ -676,10 +662,10 @@
         }
       ],
       "alerta": true,
-      "alerta_msg": "Justin Champagnie Out | Tristan Vukcevic Out | Jamir Watkins Out | Johnny Furphy Out | Quenton Jackson Out | Ben Sheppard Out",
+      "alerta_msg": "Justin Champagnie Out | Tristan Vukcevic Out | Jamir Watkins Out | Quenton Jackson Out | Ben Sheppard Out",
       "odds": {
         "home_ml": 166,
-        "away_ml": -176,
+        "away_ml": -185,
         "spread_home": 4.5,
         "total_ou": 233.5,
         "best_book": "LowVig.ag",
@@ -691,8 +677,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 34.4,
-        "prob_mercado": 37.1,
-        "notas": "Sin EV suficiente. Mejor: 2.9% (umbral 5%) | Modelo local: 34.4% | Mercado: 37.1%",
+        "prob_mercado": 36.7,
+        "notas": "Sin EV suficiente. Mejor: 1.1% (umbral 5%) | Modelo local: 34.4% | Mercado: 36.7%",
         "spread_lado": "LOCAL",
         "spread_ev": 11.2,
         "spread_conf": "media",
@@ -772,6 +758,13 @@
       ],
       "away_injuries": [
         {
+          "player": "DeAndre Jordan",
+          "position": "C",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
+        },
+        {
           "player": "Bennedict Mathurin",
           "position": "G",
           "status": "Day-To-Day",
@@ -807,6 +800,13 @@
           "status": "Out",
           "pra": 0.0,
           "weight": 3
+        },
+        {
+          "player": "DeAndre Jordan",
+          "position": "C",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
         },
         {
           "player": "Bennedict Mathurin",
@@ -1019,7 +1019,7 @@
         "home_ml": -120,
         "away_ml": 107,
         "spread_home": -1.5,
-        "total_ou": 236.5,
+        "total_ou": 235.5,
         "best_book": "FanDuel",
         "num_books": 9
       },
@@ -1035,10 +1035,10 @@
         "spread_ev": 10.3,
         "spread_conf": "media",
         "spread_notas": "Margen proyectado: +-0.8 | Línea: -1.5 | Prob cubrir visitante: 57.8%",
-        "ou_pick": null,
-        "ou_ev": null,
-        "ou_confianza": "—",
-        "ou_notas": "Proyección 237.2 vs línea 236.5 (+0.7) | Penalty bajas: 0.0 pts — sin EV suficiente",
+        "ou_pick": "OVER",
+        "ou_ev": 8.3,
+        "ou_confianza": "media",
+        "ou_notas": "Proyección 237.2 vs línea 235.5 (+1.7) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0,
         "away_pra_out": 0.0
       }
@@ -1131,13 +1131,6 @@
       ],
       "away_injuries": [
         {
-          "player": "Yang Hansen",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
           "player": "Jrue Holiday",
           "position": "G",
           "status": "Out",
@@ -1203,13 +1196,6 @@
           "weight": 1
         },
         {
-          "player": "Yang Hansen",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
           "player": "Jrue Holiday",
           "position": "G",
           "status": "Out",
@@ -1239,7 +1225,7 @@
         }
       ],
       "alerta": true,
-      "alerta_msg": "Tarik Biberovic Out | Sergio de Larrea Out | Dereck Lively II Out | Yang Hansen Out | Jrue Holiday Out | Vit Krejci Out | Damian Lillard Out | Shaedon Sharpe Out",
+      "alerta_msg": "Tarik Biberovic Out | Sergio de Larrea Out | Dereck Lively II Out | Jrue Holiday Out | Vit Krejci Out | Damian Lillard Out | Shaedon Sharpe Out",
       "odds": {
         "home_ml": -118,
         "away_ml": 107,
@@ -1382,21 +1368,21 @@
       "alerta": true,
       "alerta_msg": "Myles Turner Out | RJ Barrett Out | Trayce Jackson-Davis Out | Kawhi Leonard Out",
       "odds": {
-        "home_ml": 225,
-        "away_ml": -255,
+        "home_ml": 230,
+        "away_ml": -263,
         "spread_home": 6.5,
         "total_ou": 226.5,
-        "best_book": "LowVig.ag",
+        "best_book": "Bovada",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Toronto Raptors",
         "tipo": "ML Raptors",
         "confianza": "media",
-        "ev": 14.3,
+        "ev": 13.4,
         "prob_modelo": 17.9,
-        "prob_mercado": 30.0,
-        "notas": "Modelo: 82.1% | Mercado: 70.0% | Edge: +12.1%",
+        "prob_mercado": 29.5,
+        "notas": "Modelo: 82.1% | Mercado: 70.5% | Edge: +11.6%",
         "spread_lado": "LOCAL",
         "spread_ev": 8.1,
         "spread_conf": "media",
@@ -1551,29 +1537,29 @@
       "alerta": true,
       "alerta_msg": "Mark Williams Out | Chet Holmgren Out | Thomas Sorber Out | Cason Wallace Out | Jalen Williams Out | Jaylin Williams Out",
       "odds": {
-        "home_ml": 140,
-        "away_ml": -154,
-        "spread_home": 2.5,
-        "total_ou": 221.5,
-        "best_book": "Bovada",
+        "home_ml": 145,
+        "away_ml": -160,
+        "spread_home": 3.5,
+        "total_ou": 220.5,
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Oklahoma City Thunder",
         "tipo": "ML Thunder",
         "confianza": "alta",
-        "ev": 37.8,
+        "ev": 35.7,
         "prob_modelo": 16.5,
-        "prob_mercado": 40.7,
-        "notas": "Modelo: 83.5% | Mercado: 59.3% | Edge: +24.3%",
-        "spread_lado": "VISITANTE",
-        "spread_ev": 10.0,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-4.8 | Línea: +2.5 | Prob cubrir visitante: 57.6%",
+        "prob_mercado": 39.9,
+        "notas": "Modelo: 83.5% | Mercado: 60.1% | Edge: +23.4%",
+        "spread_lado": null,
+        "spread_ev": null,
+        "spread_conf": "—",
+        "spread_notas": "Margen proyectado: +-4.8 | Línea: +3.5 | Sin EV en spread (local: -12.8%, visit: 3.7%)",
         "ou_pick": "OVER",
-        "ou_ev": 23.7,
+        "ou_ev": 30.7,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 225.3 vs línea 221.5 (+3.8) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 225.3 vs línea 220.5 (+4.8) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -1706,11 +1692,11 @@
       "alerta": true,
       "alerta_msg": "Jimmy Butler III Out | Moses Moody Out | Kristaps Porzingis Out | Spencer Jones Out",
       "odds": {
-        "home_ml": 102,
+        "home_ml": -102,
         "away_ml": -110,
         "spread_home": 1.5,
         "total_ou": 231.5,
-        "best_book": "BetRivers",
+        "best_book": "MyBookie.ag",
         "num_books": 9
       },
       "recomendacion": {
@@ -1719,8 +1705,8 @@
         "confianza": "alta",
         "ev": 43.5,
         "prob_modelo": 24.9,
-        "prob_mercado": 48.6,
-        "notas": "Modelo: 75.1% | Mercado: 51.4% | Edge: +23.7%",
+        "prob_mercado": 49.1,
+        "notas": "Modelo: 75.1% | Mercado: 50.9% | Edge: +24.2%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -2072,10 +2058,10 @@
       "alerta": true,
       "alerta_msg": "Zach LaVine Out | Ben Simmons Out | LaMelo Ball Out | Jaylen Clark Out | Donte DiVincenzo Out | Anthony Edwards Out",
       "odds": {
-        "home_ml": 332,
-        "away_ml": -370,
+        "home_ml": 329,
+        "away_ml": -375,
         "spread_home": 9.5,
-        "total_ou": 216.5,
+        "total_ou": 215.5,
         "best_book": "LowVig.ag",
         "num_books": 9
       },
@@ -2083,18 +2069,18 @@
         "pick": "Minnesota Timberwolves",
         "tipo": "ML Timberwolves",
         "confianza": "media",
-        "ev": 13.2,
+        "ev": 12.9,
         "prob_modelo": 10.9,
-        "prob_mercado": 22.7,
-        "notas": "Modelo: 89.1% | Mercado: 77.3% | Edge: +11.8%",
+        "prob_mercado": 22.8,
+        "notas": "Modelo: 89.1% | Mercado: 77.2% | Edge: +11.9%",
         "spread_lado": "LOCAL",
         "spread_ev": 13.1,
         "spread_conf": "media",
         "spread_notas": "Margen proyectado: +-6.7 | Línea: +9.5 | Prob cubrir local: 59.2%",
         "ou_pick": "OVER",
-        "ou_ev": 80.0,
+        "ou_ev": 82.0,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 232.3 vs línea 216.5 (+15.8) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 232.3 vs línea 215.5 (+16.8) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
