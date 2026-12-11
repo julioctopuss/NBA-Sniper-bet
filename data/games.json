@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:47:23.086440+00:00",
+  "updated_at": "2026-12-11T15:33:25.985769+00:00",
   "games": [
     {
       "id": "dbacd94b21acb42d8ed42a76ed0f7a73",
@@ -44,21 +44,21 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 117,
-        "away_ml": -130,
-        "spread_home": 1.5,
+        "home_ml": 115,
+        "away_ml": -126,
+        "spread_home": 2.5,
         "total_ou": 213.5,
-        "best_book": "LowVig.ag",
+        "best_book": "Bovada",
         "num_books": 8
       },
       "recomendacion": {
         "pick": "Boston Celtics",
         "tipo": "ML Celtics",
-        "confianza": "media",
-        "ev": 8.5,
+        "confianza": "baja",
+        "ev": 7.5,
         "prob_modelo": 50.0,
-        "prob_mercado": 44.9,
-        "notas": "Modelo: 50.0% | Mercado: 44.9% | Edge: +5.1%",
+        "prob_mercado": 45.5,
+        "notas": "Modelo: 50.0% | Mercado: 45.5% | Edge: +4.5%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
