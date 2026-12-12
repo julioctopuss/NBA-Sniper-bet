@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:18:13.511957+00:00",
+  "updated_at": "2026-12-12T11:59:22.399530+00:00",
   "games": [
     {
       "id": "2bc28d93b1ed10f1fe59e33cbcff8120",
@@ -114,11 +114,11 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -110,
+        "home_ml": -112,
         "away_ml": 100,
         "spread_home": 1.5,
         "total_ou": 217.5,
-        "best_book": "BetMGM",
+        "best_book": "FanDuel",
         "num_books": 9
       },
       "recomendacion": {
@@ -127,8 +127,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 50.0,
-        "prob_mercado": 51.2,
-        "notas": "Sin EV suficiente. Mejor: 0.0% (umbral 5%) | Modelo local: 50.0% | Mercado: 51.2%",
+        "prob_mercado": 51.4,
+        "notas": "Sin EV suficiente. Mejor: 0.0% (umbral 5%) | Modelo local: 50.0% | Mercado: 51.4%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -254,7 +254,7 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -138,
+        "home_ml": -142,
         "away_ml": 127,
         "spread_home": -2.5,
         "total_ou": 233.5,
@@ -267,8 +267,8 @@
         "confianza": "media",
         "ev": 13.5,
         "prob_modelo": 50.0,
-        "prob_mercado": 56.8,
-        "notas": "Modelo: 50.0% | Mercado: 43.2% | Edge: +6.8%",
+        "prob_mercado": 57.1,
+        "notas": "Modelo: 50.0% | Mercado: 42.9% | Edge: +7.1%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -394,8 +394,8 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 116,
-        "away_ml": -125,
+        "home_ml": 110,
+        "away_ml": -120,
         "spread_home": 2.5,
         "total_ou": 216.5,
         "best_book": "LowVig.ag",
@@ -404,11 +404,11 @@
       "recomendacion": {
         "pick": "Phoenix Suns",
         "tipo": "ML Suns",
-        "confianza": "media",
-        "ev": 8.0,
+        "confianza": "baja",
+        "ev": 5.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 45.5,
-        "notas": "Modelo: 50.0% | Mercado: 45.5% | Edge: +4.5%",
+        "prob_mercado": 46.6,
+        "notas": "Modelo: 50.0% | Mercado: 46.6% | Edge: +3.4%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -537,7 +537,7 @@
         "home_ml": -115,
         "away_ml": 102,
         "spread_home": -1.5,
-        "total_ou": 227.5,
+        "total_ou": 228.5,
         "best_book": "Bovada",
         "num_books": 9
       },
