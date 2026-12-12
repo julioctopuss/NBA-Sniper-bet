@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:00:39.017010+00:00",
+  "updated_at": "2026-12-12T11:18:13.511957+00:00",
   "games": [
     {
       "id": "2bc28d93b1ed10f1fe59e33cbcff8120",
@@ -114,11 +114,11 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -108,
+        "home_ml": -110,
         "away_ml": 100,
         "spread_home": 1.5,
         "total_ou": 217.5,
-        "best_book": "FanDuel",
+        "best_book": "BetMGM",
         "num_books": 9
       },
       "recomendacion": {
@@ -127,8 +127,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 50.0,
-        "prob_mercado": 50.9,
-        "notas": "Sin EV suficiente. Mejor: 0.0% (umbral 5%) | Modelo local: 50.0% | Mercado: 50.9%",
+        "prob_mercado": 51.2,
+        "notas": "Sin EV suficiente. Mejor: 0.0% (umbral 5%) | Modelo local: 50.0% | Mercado: 51.2%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -184,21 +184,21 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -145,
-        "away_ml": 132,
+        "home_ml": -144,
+        "away_ml": 130,
         "spread_home": -3.5,
         "total_ou": 215.5,
-        "best_book": "Bovada",
+        "best_book": "LowVig.ag",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Orlando Magic",
         "tipo": "ML Magic",
         "confianza": "alta",
-        "ev": 16.0,
+        "ev": 15.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 57.9,
-        "notas": "Modelo: 50.0% | Mercado: 42.1% | Edge: +7.9%",
+        "prob_mercado": 57.6,
+        "notas": "Modelo: 50.0% | Mercado: 42.4% | Edge: +7.6%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -254,7 +254,7 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -142,
+        "home_ml": -138,
         "away_ml": 127,
         "spread_home": -2.5,
         "total_ou": 233.5,
@@ -267,8 +267,8 @@
         "confianza": "media",
         "ev": 13.5,
         "prob_modelo": 50.0,
-        "prob_mercado": 57.1,
-        "notas": "Modelo: 50.0% | Mercado: 42.9% | Edge: +7.1%",
+        "prob_mercado": 56.8,
+        "notas": "Modelo: 50.0% | Mercado: 43.2% | Edge: +6.8%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -324,11 +324,11 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -133,
+        "home_ml": -130,
         "away_ml": 117,
         "spread_home": -2.5,
-        "total_ou": 224.5,
-        "best_book": "LowVig.ag",
+        "total_ou": 223.5,
+        "best_book": "Bovada",
         "num_books": 9
       },
       "recomendacion": {
@@ -337,8 +337,8 @@
         "confianza": "media",
         "ev": 8.5,
         "prob_modelo": 50.0,
-        "prob_mercado": 55.3,
-        "notas": "Modelo: 50.0% | Mercado: 44.7% | Edge: +5.3%",
+        "prob_mercado": 55.1,
+        "notas": "Modelo: 50.0% | Mercado: 44.9% | Edge: +5.1%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -465,10 +465,10 @@
       "alerta_msg": "",
       "odds": {
         "home_ml": 188,
-        "away_ml": -200,
+        "away_ml": -215,
         "spread_home": 5.5,
         "total_ou": 235.5,
-        "best_book": "LowVig.ag",
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
@@ -477,8 +477,8 @@
         "confianza": "alta",
         "ev": 44.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 34.2,
-        "notas": "Modelo: 50.0% | Mercado: 34.2% | Edge: +15.8%",
+        "prob_mercado": 33.7,
+        "notas": "Modelo: 50.0% | Mercado: 33.7% | Edge: +16.3%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
