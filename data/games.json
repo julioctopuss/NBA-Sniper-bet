@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:52:15.302076+00:00",
+  "updated_at": "2026-12-13T09:12:37.056006+00:00",
   "games": [
     {
       "id": "e7d2881a1bd0c61f732933569147c0e1",
@@ -45,7 +45,7 @@
       "alerta_msg": "",
       "odds": {
         "home_ml": 265,
-        "away_ml": -300,
+        "away_ml": -290,
         "spread_home": 8.5,
         "total_ou": 211.5,
         "best_book": "FanDuel",
@@ -57,8 +57,8 @@
         "confianza": "alta",
         "ev": 82.5,
         "prob_modelo": 50.0,
-        "prob_mercado": 26.8,
-        "notas": "Modelo: 50.0% | Mercado: 26.8% | Edge: +23.2%",
+        "prob_mercado": 26.9,
+        "notas": "Modelo: 50.0% | Mercado: 26.9% | Edge: +23.1%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -115,7 +115,7 @@
       "alerta_msg": "",
       "odds": {
         "home_ml": -178,
-        "away_ml": 160,
+        "away_ml": 170,
         "spread_home": -4.5,
         "total_ou": 223.5,
         "best_book": "FanDuel",
@@ -125,10 +125,10 @@
         "pick": "Toronto Raptors",
         "tipo": "ML Raptors",
         "confianza": "alta",
-        "ev": 30.0,
+        "ev": 35.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 62.5,
-        "notas": "Modelo: 50.0% | Mercado: 37.5% | Edge: +12.5%",
+        "prob_mercado": 63.4,
+        "notas": "Modelo: 50.0% | Mercado: 36.6% | Edge: +13.4%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
