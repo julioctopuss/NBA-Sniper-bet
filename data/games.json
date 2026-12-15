@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:14:34.012409+00:00",
+  "updated_at": "2026-12-15T19:44:49.985304+00:00",
   "games": [
     {
       "id": "e57194a2289b9f9bbc6466242a468a0b",
@@ -52,6 +52,13 @@
       },
       "home_injuries": [
         {
+          "player": "Evan Mobley",
+          "position": "C",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
+        },
+        {
           "player": "Nae'Qwan Tomlin",
           "position": "F",
           "status": "Out",
@@ -98,6 +105,13 @@
       ],
       "injuries": [
         {
+          "player": "Evan Mobley",
+          "position": "C",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
+        },
+        {
           "player": "Nae'Qwan Tomlin",
           "position": "F",
           "status": "Out",
@@ -143,11 +157,11 @@
       "alerta": true,
       "alerta_msg": "Nae'Qwan Tomlin Out | De'Aaron Fox Out | Keldon Johnson Out | Luke Kornet Out | Jayden Quaintance Out",
       "odds": {
-        "home_ml": 166,
-        "away_ml": -190,
-        "spread_home": 4.5,
-        "total_ou": 224.5,
-        "best_book": "LowVig.ag",
+        "home_ml": 200,
+        "away_ml": -219,
+        "spread_home": 5.5,
+        "total_ou": 223.5,
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
@@ -156,16 +170,16 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 33.8,
-        "prob_mercado": 36.5,
-        "notas": "Sin EV suficiente. Mejor: 1.1% (umbral 5%) | Modelo local: 33.8% | Mercado: 36.5%",
+        "prob_mercado": 32.7,
+        "notas": "Sin EV suficiente. Mejor: 1.2% (umbral 5%) | Modelo local: 33.8% | Mercado: 32.7%",
         "spread_lado": "LOCAL",
-        "spread_ev": 10.6,
+        "spread_ev": 16.8,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-2.1 | Línea: +4.5 | Prob cubrir local: 57.9%",
+        "spread_notas": "Margen proyectado: +-2.1 | Línea: +5.5 | Prob cubrir local: 61.2%",
         "ou_pick": "OVER",
-        "ou_ev": 53.7,
+        "ou_ev": 58.7,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 233.1 vs línea 224.5 (+8.6) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 233.1 vs línea 223.5 (+9.6) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
