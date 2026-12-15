@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:44:49.985304+00:00",
+  "updated_at": "2026-12-15T21:18:18.995177+00:00",
   "games": [
     {
       "id": "e57194a2289b9f9bbc6466242a468a0b",
@@ -157,11 +157,11 @@
       "alerta": true,
       "alerta_msg": "Nae'Qwan Tomlin Out | De'Aaron Fox Out | Keldon Johnson Out | Luke Kornet Out | Jayden Quaintance Out",
       "odds": {
-        "home_ml": 200,
-        "away_ml": -219,
+        "home_ml": 190,
+        "away_ml": -215,
         "spread_home": 5.5,
         "total_ou": 223.5,
-        "best_book": "BetRivers",
+        "best_book": "Bovada",
         "num_books": 9
       },
       "recomendacion": {
@@ -170,8 +170,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 33.8,
-        "prob_mercado": 32.7,
-        "notas": "Sin EV suficiente. Mejor: 1.2% (umbral 5%) | Modelo local: 33.8% | Mercado: 32.7%",
+        "prob_mercado": 33.6,
+        "notas": "Sin EV suficiente. Mejor: -2.1% (umbral 5%) | Modelo local: 33.8% | Mercado: 33.6%",
         "spread_lado": "LOCAL",
         "spread_ev": 16.8,
         "spread_conf": "media",
