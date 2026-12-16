@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:33:35.918178+00:00",
+  "updated_at": "2026-12-16T09:58:01.860289+00:00",
   "games": [
     {
       "id": "049474ab261099ef149b8dd94d7668fa",
@@ -844,7 +844,7 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -675,
+        "home_ml": -700,
         "away_ml": 550,
         "spread_home": -14.5,
         "total_ou": 226.5,
