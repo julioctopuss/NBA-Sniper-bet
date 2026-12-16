@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:58:01.860289+00:00",
+  "updated_at": "2026-12-16T11:51:49.614419+00:00",
   "games": [
     {
       "id": "049474ab261099ef149b8dd94d7668fa",
@@ -44,11 +44,11 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -585,
+        "home_ml": -590,
         "away_ml": 483,
         "spread_home": -11.5,
         "total_ou": 218.5,
-        "best_book": "Bovada",
+        "best_book": "FanDuel",
         "num_books": 9
       },
       "recomendacion": {
@@ -114,9 +114,9 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -142,
+        "home_ml": -146,
         "away_ml": 134,
-        "spread_home": -2.5,
+        "spread_home": -3.5,
         "total_ou": 213.5,
         "best_book": "FanDuel",
         "num_books": 9
@@ -127,8 +127,8 @@
         "confianza": "alta",
         "ev": 17.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 57.9,
-        "notas": "Modelo: 50.0% | Mercado: 42.1% | Edge: +7.9%",
+        "prob_mercado": 58.1,
+        "notas": "Modelo: 50.0% | Mercado: 41.9% | Edge: +8.1%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -207,11 +207,11 @@
       "alerta_msg": "Nae'Qwan Tomlin Out",
       "odds": {
         "home_ml": -155,
-        "away_ml": 140,
+        "away_ml": 141,
         "spread_home": -3.5,
-        "total_ou": 217.5,
+        "total_ou": 218.5,
         "best_book": "BetRivers",
-        "num_books": 7
+        "num_books": 8
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -219,8 +219,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 30.2,
-        "prob_mercado": 59.3,
-        "notas": "Diferencia modelo/mercado excesiva (29%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 30.2% | Mercado: 59.3%",
+        "prob_mercado": 59.4,
+        "notas": "Diferencia modelo/mercado excesiva (29%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 30.2% | Mercado: 59.4%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -276,7 +276,7 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -188,
+        "home_ml": -186,
         "away_ml": 173,
         "spread_home": -4.5,
         "total_ou": 216.5,
@@ -289,8 +289,8 @@
         "confianza": "alta",
         "ev": 36.5,
         "prob_modelo": 50.0,
-        "prob_mercado": 64.1,
-        "notas": "Modelo: 50.0% | Mercado: 35.9% | Edge: +14.1%",
+        "prob_mercado": 64.0,
+        "notas": "Modelo: 50.0% | Mercado: 36.0% | Edge: +14.0%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -564,12 +564,12 @@
       "alerta": true,
       "alerta_msg": "De'Aaron Fox Out | Dylan Harper Out | Keldon Johnson Out | Luke Kornet Out | Jayden Quaintance Out",
       "odds": {
-        "home_ml": 107,
+        "home_ml": 105,
         "away_ml": -115,
         "spread_home": 1.5,
         "total_ou": 218.5,
         "best_book": "LowVig.ag",
-        "num_books": 7
+        "num_books": 8
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -577,8 +577,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 17.8,
-        "prob_mercado": 47.5,
-        "notas": "Diferencia modelo/mercado excesiva (30%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 17.8% | Mercado: 47.5%",
+        "prob_mercado": 47.7,
+        "notas": "Diferencia modelo/mercado excesiva (30%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 17.8% | Mercado: 47.7%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
