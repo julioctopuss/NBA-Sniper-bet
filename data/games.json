@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:53:32.490735+00:00",
+  "updated_at": "2026-12-16T09:33:35.918178+00:00",
   "games": [
     {
       "id": "049474ab261099ef149b8dd94d7668fa",
@@ -207,7 +207,7 @@
       "alerta_msg": "Nae'Qwan Tomlin Out",
       "odds": {
         "home_ml": -155,
-        "away_ml": 136,
+        "away_ml": 140,
         "spread_home": -3.5,
         "total_ou": 217.5,
         "best_book": "BetRivers",
@@ -219,8 +219,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 30.2,
-        "prob_mercado": 58.9,
-        "notas": "Diferencia modelo/mercado excesiva (29%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 30.2% | Mercado: 58.9%",
+        "prob_mercado": 59.3,
+        "notas": "Diferencia modelo/mercado excesiva (29%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 30.2% | Mercado: 59.3%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -845,7 +845,7 @@
       "alerta_msg": "",
       "odds": {
         "home_ml": -675,
-        "away_ml": 600,
+        "away_ml": 550,
         "spread_home": -14.5,
         "total_ou": 226.5,
         "best_book": "Bovada",
@@ -857,8 +857,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 50.0,
-        "prob_mercado": 85.9,
-        "notas": "Diferencia modelo/mercado excesiva (36%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 85.9%",
+        "prob_mercado": 85.0,
+        "notas": "Diferencia modelo/mercado excesiva (35%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 85.0%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
