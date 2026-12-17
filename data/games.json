@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:21:32.283014+00:00",
+  "updated_at": "2026-12-17T08:08:33.651994+00:00",
   "games": [
     {
       "id": "bbac99a30df5c40cf51a325fe9bc2847",
@@ -137,10 +137,10 @@
       "alerta_msg": "Tarik Biberovic Out | Sergio de Larrea Out | Jett Howard Out | Tobi Lawal Out | Dereck Lively II Out | P.J. Washington Out",
       "odds": {
         "home_ml": -290,
-        "away_ml": 256,
+        "away_ml": 260,
         "spread_home": -7.5,
-        "total_ou": 223.5,
-        "best_book": "MyBookie.ag",
+        "total_ou": 224.5,
+        "best_book": "Bovada",
         "num_books": 9
       },
       "recomendacion": {
@@ -149,8 +149,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 72.0,
-        "prob_mercado": 72.6,
-        "notas": "Sin EV suficiente. Mejor: -0.5% (umbral 5%) | Modelo local: 72.0% | Mercado: 72.6%",
+        "prob_mercado": 72.8,
+        "notas": "Sin EV suficiente. Mejor: 0.7% (umbral 5%) | Modelo local: 72.0% | Mercado: 72.8%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -270,12 +270,12 @@
       "alerta": true,
       "alerta_msg": "Johnny Furphy Out | Quenton Jackson Out | Ben Sheppard Out",
       "odds": {
-        "home_ml": 108,
-        "away_ml": -123,
+        "home_ml": 116,
+        "away_ml": -125,
         "spread_home": 1.5,
-        "total_ou": 225.5,
+        "total_ou": 226.5,
         "best_book": "FanDuel",
-        "num_books": 7
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -283,8 +283,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 20.2,
-        "prob_mercado": 46.6,
-        "notas": "Diferencia modelo/mercado excesiva (26%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 20.2% | Mercado: 46.6%",
+        "prob_mercado": 45.5,
+        "notas": "Diferencia modelo/mercado excesiva (25%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 20.2% | Mercado: 45.5%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -340,8 +340,8 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -148,
-        "away_ml": 171,
+        "home_ml": -180,
+        "away_ml": 170,
         "spread_home": -4.5,
         "total_ou": 233.5,
         "best_book": "FanDuel",
@@ -351,10 +351,10 @@
         "pick": "Atlanta Hawks",
         "tipo": "ML Hawks",
         "confianza": "alta",
-        "ev": 35.5,
+        "ev": 35.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 61.8,
-        "notas": "Modelo: 50.0% | Mercado: 38.2% | Edge: +11.8%",
+        "prob_mercado": 63.4,
+        "notas": "Modelo: 50.0% | Mercado: 36.6% | Edge: +13.4%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
