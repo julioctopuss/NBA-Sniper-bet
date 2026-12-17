@@ -1,689 +1,6 @@
 {
-  "updated_at": "2026-12-17T01:51:54.726573+00:00",
+  "updated_at": "2026-12-17T02:50:15.777828+00:00",
   "games": [
-    {
-      "id": "acd153129308ebf0636ee9f5f501fb72",
-      "home_team": "Indiana Pacers",
-      "away_team": "Golden State Warriors",
-      "commence_time": "2026-12-17T00:10:00Z",
-      "time_et": "8:10 PM ET",
-      "live": {
-        "state": "in",
-        "period": 3,
-        "clock": "2.3",
-        "home_score": "96",
-        "away_score": "71"
-      },
-      "home_stats": {
-        "conference": "Este",
-        "record": "19-63",
-        "seed": "14",
-        "ppg": "112.4",
-        "papg": "120.4",
-        "diff": "-8.0",
-        "home_rec": "11-30",
-        "away_rec": "8-33",
-        "streak": "L2",
-        "forma": [
-          "P",
-          "P",
-          "G",
-          "P",
-          "P"
-        ]
-      },
-      "away_stats": {
-        "conference": "Oeste",
-        "record": "37-45",
-        "seed": "10",
-        "ppg": "114.6",
-        "papg": "115.2",
-        "diff": "-0.6",
-        "home_rec": "22-19",
-        "away_rec": "15-26",
-        "streak": "L3",
-        "forma": [
-          "P",
-          "P",
-          "P",
-          "G",
-          "P"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Johnny Furphy",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Tyrese Haliburton",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Quenton Jackson",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Ben Sheppard",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Jimmy Butler III",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Stephen Curry",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "De'Anthony Melton",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Moses Moody",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kristaps Porzingis",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "injuries": [
-        {
-          "player": "Johnny Furphy",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Tyrese Haliburton",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Quenton Jackson",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Ben Sheppard",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jimmy Butler III",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Stephen Curry",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "De'Anthony Melton",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Moses Moody",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kristaps Porzingis",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Johnny Furphy Out | Quenton Jackson Out | Ben Sheppard Out | Jimmy Butler III Out | Stephen Curry Out | De'Anthony Melton Out | Moses Moody Out | Kristaps Porzingis Out",
-      "odds": {
-        "home_ml": null,
-        "away_ml": null,
-        "spread_home": -23.5,
-        "total_ou": 224.5,
-        "best_book": "",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 22.3,
-        "prob_mercado": 0,
-        "notas": "Sin señal clara.",
-        "spread_lado": "VISITANTE",
-        "spread_ev": 88.7,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-3.7 | Línea: -23.5 | Prob cubrir visitante: 98.8%",
-        "ou_pick": "OVER",
-        "ou_ev": 43.5,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 231.3 vs línea 224.5 (+6.8) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0.0
-      }
-    },
-    {
-      "id": "f1c980f857dd11d640f972dc5a5f09e3",
-      "home_team": "Orlando Magic",
-      "away_team": "Cleveland Cavaliers",
-      "commence_time": "2026-12-17T00:11:00Z",
-      "time_et": "8:11 PM ET",
-      "live": {
-        "state": "in",
-        "period": 3,
-        "clock": "2:34",
-        "home_score": "66",
-        "away_score": "89"
-      },
-      "home_stats": {
-        "conference": "Este",
-        "record": "45-37",
-        "seed": "8",
-        "ppg": "115.7",
-        "papg": "115.1",
-        "diff": "+0.6",
-        "home_rec": "25-15",
-        "away_rec": "19-20",
-        "streak": "L1",
-        "forma": [
-          "P",
-          "G",
-          "G",
-          "G",
-          "G"
-        ]
-      },
-      "away_stats": {
-        "conference": "Este",
-        "record": "52-30",
-        "seed": "4",
-        "ppg": "119.5",
-        "papg": "115.4",
-        "diff": "+4.1",
-        "home_rec": "27-14",
-        "away_rec": "25-16",
-        "streak": "W1",
-        "forma": [
-          "G",
-          "P",
-          "G",
-          "G",
-          "G"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Paolo Banchero",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jonathan Isaac",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Izaiyah Nelson",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Noah Penda",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Franz Wagner",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Nae'Qwan Tomlin",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "injuries": [
-        {
-          "player": "Paolo Banchero",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jonathan Isaac",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Izaiyah Nelson",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Noah Penda",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Franz Wagner",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Nae'Qwan Tomlin",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Paolo Banchero Out | Jonathan Isaac Out | Izaiyah Nelson Out | Noah Penda Out | Franz Wagner Out | Nae'Qwan Tomlin Out",
-      "odds": {
-        "home_ml": 1075,
-        "away_ml": -3333,
-        "spread_home": 20.5,
-        "total_ou": 224.5,
-        "best_book": "MyBookie.ag",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 36.3,
-        "prob_mercado": 8.1,
-        "notas": "Diferencia modelo/mercado excesiva (28%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 36.3% | Mercado: 8.1%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 79.6,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-1.7 | Línea: +20.5 | Prob cubrir local: 94.1%",
-        "ou_pick": "OVER",
-        "ou_ev": 52.6,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 232.9 vs línea 224.5 (+8.4) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0.0
-      }
-    },
-    {
-      "id": "2d35573021ca035b35bd0414818bedd9",
-      "home_team": "Detroit Pistons",
-      "away_team": "Phoenix Suns",
-      "commence_time": "2026-12-17T00:11:00Z",
-      "time_et": "8:11 PM ET",
-      "live": {
-        "state": "in",
-        "period": 3,
-        "clock": "2:23",
-        "home_score": "72",
-        "away_score": "87"
-      },
-      "home_stats": {
-        "conference": "Este",
-        "record": "60-22",
-        "seed": "1",
-        "ppg": "117.8",
-        "papg": "109.6",
-        "diff": "+8.2",
-        "home_rec": "31-9",
-        "away_rec": "28-13",
-        "streak": "W3",
-        "forma": [
-          "G",
-          "G",
-          "G",
-          "P",
-          "G"
-        ]
-      },
-      "away_stats": {
-        "conference": "Oeste",
-        "record": "45-37",
-        "seed": "8",
-        "ppg": "112.6",
-        "papg": "111.1",
-        "diff": "+1.5",
-        "home_rec": "25-16",
-        "away_rec": "20-21",
-        "streak": "W1",
-        "forma": [
-          "G",
-          "P",
-          "G",
-          "P",
-          "G"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Cade Cunningham",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Javonte Green",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Isaiah Joe",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Taurean Prince",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Paul Reed",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Collin Gillespie",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Luke Kennard",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Koa Peat",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Mark Williams",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "injuries": [
-        {
-          "player": "Cade Cunningham",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Javonte Green",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Isaiah Joe",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Taurean Prince",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Paul Reed",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Collin Gillespie",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Luke Kennard",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Koa Peat",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Mark Williams",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Cade Cunningham Out | Javonte Green Out | Isaiah Joe Out | Taurean Prince Out | Paul Reed Out | Collin Gillespie Out | Luke Kennard Out | Koa Peat Out | Mark Williams Out",
-      "odds": {
-        "home_ml": 950,
-        "away_ml": -500,
-        "spread_home": 10.5,
-        "total_ou": 222.5,
-        "best_book": "BetMGM",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 77.7,
-        "prob_mercado": 10.3,
-        "notas": "Diferencia modelo/mercado excesiva (67%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 77.7% | Mercado: 10.3%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 67.2,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +3.3 | Línea: +10.5 | Prob cubrir local: 87.6%",
-        "ou_pick": "OVER",
-        "ou_ev": 18.0,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 225.5 vs línea 222.5 (+3.0) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0.0
-      }
-    },
-    {
-      "id": "7cf4e4adc40a4d2ac7eeaae1ef52e091",
-      "home_team": "Charlotte Hornets",
-      "away_team": "Los Angeles Clippers",
-      "commence_time": "2026-12-17T00:12:00Z",
-      "time_et": "8:12 PM ET",
-      "live": {
-        "state": "in",
-        "period": 4,
-        "clock": "10:16",
-        "home_score": "85",
-        "away_score": "63"
-      },
-      "home_stats": {
-        "conference": "Este",
-        "record": "44-38",
-        "seed": "9",
-        "ppg": "116.0",
-        "papg": "111.2",
-        "diff": "+4.8",
-        "home_rec": "21-20",
-        "away_rec": "23-18",
-        "streak": "W1",
-        "forma": [
-          "G",
-          "P",
-          "P",
-          "G",
-          "G"
-        ]
-      },
-      "away_stats": {
-        "conference": "—",
-        "record": "—",
-        "seed": "—",
-        "ppg": "—",
-        "papg": "—",
-        "diff": "—",
-        "home_rec": "—",
-        "away_rec": "—",
-        "streak": "—",
-        "forma": []
-      },
-      "home_injuries": [
-        {
-          "player": "Kon Knueppel",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [],
-      "injuries": [
-        {
-          "player": "Kon Knueppel",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Kon Knueppel Out",
-      "odds": {
-        "home_ml": null,
-        "away_ml": null,
-        "spread_home": -19.5,
-        "total_ou": 194.5,
-        "best_book": "",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 70.6,
-        "prob_mercado": 0,
-        "notas": "Sin señal clara.",
-        "spread_lado": null,
-        "spread_ev": null,
-        "spread_conf": "—",
-        "spread_notas": "Sin datos para spread.",
-        "ou_pick": null,
-        "ou_ev": null,
-        "ou_confianza": "—",
-        "ou_notas": "Sin datos.",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0
-      }
-    },
     {
       "id": "049474ab261099ef149b8dd94d7668fa",
       "home_team": "Boston Celtics",
@@ -691,11 +8,11 @@
       "commence_time": "2026-12-17T00:13:00Z",
       "time_et": "8:13 PM ET",
       "live": {
-        "state": "in",
-        "period": 3,
-        "clock": "8:58",
-        "home_score": "78",
-        "away_score": "66"
+        "state": "post",
+        "period": 4,
+        "clock": "0.0",
+        "home_score": "119",
+        "away_score": "114"
       },
       "home_stats": {
         "conference": "Este",
@@ -826,29 +143,29 @@
       "alerta": true,
       "alerta_msg": "Paul George Out | Payton Pritchard Out | Derrick White Out | Justin Champagnie Out | Tristan Vukcevic Out | Jamir Watkins Out",
       "odds": {
-        "home_ml": -1000,
-        "away_ml": 875,
-        "spread_home": -12.5,
-        "total_ou": 237.5,
-        "best_book": "MyBookie.ag",
+        "home_ml": -118,
+        "away_ml": 1500,
+        "spread_home": -4.5,
+        "total_ou": 232.5,
+        "best_book": "BetRivers",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
+        "pick": "Boston Celtics",
+        "tipo": "ML Celtics",
+        "confianza": "alta",
+        "ev": 71.1,
         "prob_modelo": 92.6,
-        "prob_mercado": 89.9,
-        "notas": "Sin EV suficiente. Mejor: 1.8% (umbral 5%) | Modelo local: 92.6% | Mercado: 89.9%",
-        "spread_lado": "VISITANTE",
-        "spread_ev": 12.1,
+        "prob_mercado": 89.6,
+        "notas": "Modelo: 92.6% | Mercado: 89.6% | Edge: +2.9%",
+        "spread_lado": "LOCAL",
+        "spread_ev": 28.3,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +9.8 | Línea: -12.5 | Prob cubrir visitante: 58.7%",
+        "spread_notas": "Margen proyectado: +9.8 | Línea: -4.5 | Prob cubrir local: 67.2%",
         "ou_pick": "UNDER",
-        "ou_ev": 47.6,
+        "ou_ev": 14.3,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 230.0 vs línea 237.5 (-7.5) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 230.0 vs línea 232.5 (-2.5) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -861,10 +178,10 @@
       "time_et": "8:41 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "0.0",
-        "home_score": "61",
-        "away_score": "58"
+        "period": 4,
+        "clock": "3:14",
+        "home_score": "100",
+        "away_score": "110"
       },
       "home_stats": {
         "conference": "Este",
@@ -1023,29 +340,29 @@
       "alerta": true,
       "alerta_msg": "Nolan Traore Out | Moritz Wagner Out | Tarik Biberovic Out | Sergio de Larrea Out | Jett Howard Out | Tobi Lawal Out | Dereck Lively II Out | P.J. Washington Out",
       "odds": {
-        "home_ml": 120,
-        "away_ml": -120,
-        "spread_home": -1.5,
-        "total_ou": 226.5,
-        "best_book": "BetRivers",
+        "home_ml": 3700,
+        "away_ml": -10000,
+        "spread_home": 10.5,
+        "total_ou": 225.5,
+        "best_book": "DraftKings",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "Dallas Mavericks",
-        "tipo": "ML Mavericks",
-        "confianza": "alta",
-        "ev": 23.0,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 32.9,
-        "prob_mercado": 45.5,
-        "notas": "Modelo: 67.1% | Mercado: 54.5% | Edge: +12.5%",
-        "spread_lado": "VISITANTE",
-        "spread_ev": 18.9,
+        "prob_mercado": 2.6,
+        "notas": "Diferencia modelo/mercado excesiva (30%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 32.9% | Mercado: 2.6%",
+        "spread_lado": "LOCAL",
+        "spread_ev": 44.0,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-2.2 | Línea: -1.5 | Prob cubrir visitante: 62.3%",
+        "spread_notas": "Margen proyectado: +-2.2 | Línea: +10.5 | Prob cubrir local: 75.4%",
         "ou_pick": "OVER",
-        "ou_ev": 5.3,
-        "ou_confianza": "baja",
-        "ou_notas": "Proyección 227.8 vs línea 226.5 (+1.3) | Penalty bajas: 0.0 pts",
+        "ou_ev": 12.8,
+        "ou_confianza": "media",
+        "ou_notas": "Proyección 227.8 vs línea 225.5 (+2.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -1058,10 +375,10 @@
       "time_et": "8:43 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "0.0",
-        "home_score": "50",
-        "away_score": "56"
+        "period": 4,
+        "clock": "3:18",
+        "home_score": "86",
+        "away_score": "102"
       },
       "home_stats": {
         "conference": "Este",
@@ -1234,11 +551,11 @@
       "alerta": true,
       "alerta_msg": "Jamison Battle Out | Trayce Jackson-Davis Out | Kawhi Leonard Out | Collin Murray-Boyles Out | De'Aaron Fox Out | Tobias Harris Out | Keldon Johnson Out | Luke Kornet Out | Jayden Quaintance Out",
       "odds": {
-        "home_ml": 250,
-        "away_ml": -295,
-        "spread_home": 6.5,
-        "total_ou": 210.5,
-        "best_book": "Bovada",
+        "home_ml": null,
+        "away_ml": null,
+        "spread_home": 15.5,
+        "total_ou": 203.5,
+        "best_book": "",
         "num_books": 6
       },
       "recomendacion": {
@@ -1247,16 +564,16 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 27.9,
-        "prob_mercado": 27.7,
-        "notas": "Sin EV suficiente. Mejor: -2.3% (umbral 5%) | Modelo local: 27.9% | Mercado: 27.7%",
+        "prob_mercado": 0,
+        "notas": "Sin señal clara.",
         "spread_lado": "LOCAL",
-        "spread_ev": 18.9,
+        "spread_ev": 63.4,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-2.8 | Línea: +6.5 | Prob cubrir local: 62.3%",
+        "spread_notas": "Margen proyectado: +-2.8 | Línea: +15.5 | Prob cubrir local: 85.6%",
         "ou_pick": "OVER",
-        "ou_ev": 84.5,
+        "ou_ev": 89.8,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 228.8 vs línea 210.5 (+18.3) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 228.8 vs línea 203.5 (+25.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -1269,10 +586,10 @@
       "time_et": "9:10 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "5:30",
-        "home_score": "36",
-        "away_score": "38"
+        "period": 3,
+        "clock": "2:55",
+        "home_score": "79",
+        "away_score": "64"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -1311,6 +628,13 @@
         ]
       },
       "home_injuries": [
+        {
+          "player": "Alex Caruso",
+          "position": "G",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
+        },
         {
           "player": "Isaiah Hartenstein",
           "position": "C",
@@ -1358,6 +682,13 @@
       ],
       "injuries": [
         {
+          "player": "Alex Caruso",
+          "position": "G",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
+        },
+        {
           "player": "Isaiah Hartenstein",
           "position": "C",
           "status": "Out",
@@ -1403,29 +734,29 @@
       "alerta": true,
       "alerta_msg": "Isaiah Hartenstein Out | Chet Holmgren Out | Thomas Sorber Out | Cason Wallace Out | Jalen Williams Out | Ben Simmons Out",
       "odds": {
-        "home_ml": -378,
-        "away_ml": 500,
-        "spread_home": -8.5,
-        "total_ou": 210.5,
+        "home_ml": -7800,
+        "away_ml": 3300,
+        "spread_home": -17.5,
+        "total_ou": 209.5,
         "best_book": "DraftKings",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "Oklahoma City Thunder",
-        "tipo": "ML Thunder",
+        "pick": "Sacramento Kings",
+        "tipo": "ML Kings",
         "confianza": "alta",
-        "ev": 16.9,
+        "ev": 157.0,
         "prob_modelo": 92.4,
-        "prob_mercado": 82.6,
-        "notas": "Modelo: 92.4% | Mercado: 82.6% | Edge: +9.8%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 8.4,
+        "prob_mercado": 97.1,
+        "notas": "Modelo: 7.6% | Mercado: 2.9% | Edge: +4.7%",
+        "spread_lado": "VISITANTE",
+        "spread_ev": 37.2,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +10.5 | Línea: -8.5 | Prob cubrir local: 56.8%",
+        "spread_notas": "Margen proyectado: +10.5 | Línea: -17.5 | Prob cubrir visitante: 71.9%",
         "ou_pick": "OVER",
-        "ou_ev": 85.3,
+        "ou_ev": 86.5,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 229.4 vs línea 210.5 (+18.9) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 229.4 vs línea 209.5 (+19.9) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -1438,10 +769,10 @@
       "time_et": "9:11 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "7:19",
-        "home_score": "51",
-        "away_score": "37"
+        "period": 3,
+        "clock": "2:41",
+        "home_score": "96",
+        "away_score": "67"
       },
       "home_stats": {
         "conference": "Este",
@@ -1530,29 +861,29 @@
       "alerta": true,
       "alerta_msg": "Caleb Wilson Out | Josh Green Out | Darryn Peterson Out",
       "odds": {
-        "home_ml": -286,
-        "away_ml": 333,
-        "spread_home": -9.5,
-        "total_ou": 244.5,
-        "best_book": "MyBookie.ag",
+        "home_ml": null,
+        "away_ml": null,
+        "spread_home": -23.5,
+        "total_ou": 235.5,
+        "best_book": "",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "Utah Jazz",
-        "tipo": "ML Jazz",
-        "confianza": "alta",
-        "ev": 47.6,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 65.9,
-        "prob_mercado": 76.2,
-        "notas": "Modelo: 34.1% | Mercado: 23.8% | Edge: +10.3%",
+        "prob_mercado": 0,
+        "notas": "Sin señal clara.",
         "spread_lado": "VISITANTE",
-        "spread_ev": 42.2,
+        "spread_ev": 84.4,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +1.6 | Línea: -9.5 | Prob cubrir visitante: 74.5%",
-        "ou_pick": "UNDER",
-        "ou_ev": 23.7,
+        "spread_notas": "Margen proyectado: +1.6 | Línea: -23.5 | Prob cubrir visitante: 96.6%",
+        "ou_pick": "OVER",
+        "ou_ev": 33.3,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 240.7 vs línea 244.5 (-3.8) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 240.7 vs línea 235.5 (+5.2) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -1565,10 +896,10 @@
       "time_et": "9:11 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "7:31",
-        "home_score": "37",
-        "away_score": "44"
+        "period": 3,
+        "clock": "31.7",
+        "home_score": "80",
+        "away_score": "73"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -1712,29 +1043,29 @@
       "alerta": true,
       "alerta_msg": "Cameron Boozer Out | GG Jackson Out | Ty Jerome Out | Karim Lopez Out | Quinten Post Out | Richie Saunders Out",
       "odds": {
-        "home_ml": 230,
-        "away_ml": -250,
-        "spread_home": 6.5,
-        "total_ou": 228.5,
+        "home_ml": -220,
+        "away_ml": 230,
+        "spread_home": -4.5,
+        "total_ou": 209.5,
         "best_book": "Bovada",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "Miami Heat",
-        "tipo": "ML Heat",
-        "confianza": "media",
-        "ev": 14.4,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 18.3,
-        "prob_mercado": 29.8,
-        "notas": "Modelo: 81.7% | Mercado: 70.2% | Edge: +11.5%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 10.0,
+        "prob_mercado": 69.4,
+        "notas": "Diferencia modelo/mercado excesiva (51%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 18.3% | Mercado: 69.4%",
+        "spread_lado": "VISITANTE",
+        "spread_ev": 46.2,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-4.2 | Línea: +6.5 | Prob cubrir local: 57.6%",
+        "spread_notas": "Margen proyectado: +-4.2 | Línea: -4.5 | Prob cubrir visitante: 76.6%",
         "ou_pick": "OVER",
-        "ou_ev": 55.3,
+        "ou_ev": 90.4,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 237.4 vs línea 228.5 (+8.9) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 237.4 vs línea 209.5 (+27.9) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0
       }
@@ -1747,10 +1078,10 @@
       "time_et": "9:11 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "5:31",
-        "home_score": "37",
-        "away_score": "42"
+        "period": 3,
+        "clock": "2:49",
+        "home_score": "83",
+        "away_score": "79"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -1881,29 +1212,29 @@
       "alerta": true,
       "alerta_msg": "Bennedict Mathurin Out | Karlo Matkovic Out | Jordan Clarkson Out | Mohamed Diawara Out | Miles McBride Out",
       "odds": {
-        "home_ml": 340,
-        "away_ml": -321,
-        "spread_home": 7.5,
-        "total_ou": 218.5,
-        "best_book": "FanDuel",
+        "home_ml": 133,
+        "away_ml": -135,
+        "spread_home": 2.5,
+        "total_ou": 230.5,
+        "best_book": "BetRivers",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "New York Knicks",
-        "tipo": "ML Knicks",
-        "confianza": "media",
-        "ev": 14.3,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 12.8,
-        "prob_mercado": 23.0,
-        "notas": "Modelo: 87.2% | Mercado: 77.0% | Edge: +10.1%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 8.4,
+        "prob_mercado": 42.8,
+        "notas": "Diferencia modelo/mercado excesiva (30%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 12.8% | Mercado: 42.8%",
+        "spread_lado": "VISITANTE",
+        "spread_ev": 14.0,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-5.5 | Línea: +7.5 | Prob cubrir local: 56.8%",
-        "ou_pick": "OVER",
-        "ou_ev": 71.1,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 231.1 vs línea 218.5 (+12.6) | Penalty bajas: 0.0 pts",
+        "spread_notas": "Margen proyectado: +-5.5 | Línea: +2.5 | Prob cubrir visitante: 59.7%",
+        "ou_pick": null,
+        "ou_ev": null,
+        "ou_confianza": "—",
+        "ou_notas": "Proyección 231.1 vs línea 230.5 (+0.6) | Penalty bajas: 0.0 pts — sin EV suficiente",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -1916,10 +1247,10 @@
       "time_et": "9:41 PM ET",
       "live": {
         "state": "in",
-        "period": 1,
-        "clock": "6:36",
-        "home_score": "14",
-        "away_score": "4"
+        "period": 2,
+        "clock": "0.0",
+        "home_score": "69",
+        "away_score": "43"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -2035,29 +1366,29 @@
       "alerta": true,
       "alerta_msg": "Nate Ament Out | Kasparas Jakucionis Out | Jaime Jaquez Jr. Out | Kyle Kuzma Out | Myles Turner Out",
       "odds": {
-        "home_ml": -979,
-        "away_ml": 1500,
-        "spread_home": -20.5,
-        "total_ou": 223.5,
-        "best_book": "LowVig.ag",
-        "num_books": 9
+        "home_ml": null,
+        "away_ml": null,
+        "spread_home": -30.5,
+        "total_ou": 230.5,
+        "best_book": "",
+        "num_books": 6
       },
       "recomendacion": {
-        "pick": "Milwaukee Bucks",
-        "tipo": "ML Bucks",
-        "confianza": "alta",
-        "ev": 74.7,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 89.1,
-        "prob_mercado": 93.6,
-        "notas": "Modelo: 10.9% | Mercado: 6.4% | Edge: +4.5%",
+        "prob_mercado": 0,
+        "notas": "Sin señal clara.",
         "spread_lado": "VISITANTE",
-        "spread_ev": 70.2,
+        "spread_ev": 87.2,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +5.7 | Línea: -20.5 | Prob cubrir visitante: 89.1%",
-        "ou_pick": "OVER",
-        "ou_ev": 16.5,
+        "spread_notas": "Margen proyectado: +5.7 | Línea: -30.5 | Prob cubrir visitante: 98.1%",
+        "ou_pick": "UNDER",
+        "ou_ev": 26.5,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 226.3 vs línea 223.5 (+2.8) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 226.3 vs línea 230.5 (-4.2) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0,
         "away_pra_out": 0.0
       }
@@ -2066,14 +1397,14 @@
       "id": "16f867fb5d297f5c60361395cdce6950",
       "home_team": "Minnesota Timberwolves",
       "away_team": "Los Angeles Lakers",
-      "commence_time": "2026-12-17T02:41:00Z",
-      "time_et": "10:41 PM ET",
+      "commence_time": "2026-12-17T02:47:00Z",
+      "time_et": "10:47 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
+        "state": "in",
+        "period": 1,
+        "clock": "10:44",
         "home_score": "0",
-        "away_score": "0"
+        "away_score": "7"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -2218,29 +1549,29 @@
       "alerta": true,
       "alerta_msg": "Joan Beringer Out | Donte DiVincenzo Out | Anthony Edwards Out | Bones Hyland Out | Terrence Shannon Jr. Out | Cameron Carr Out | Bronny James Out",
       "odds": {
-        "home_ml": -102,
-        "away_ml": -109,
-        "spread_home": 1.5,
-        "total_ou": 223.5,
-        "best_book": "BetMGM",
+        "home_ml": 155,
+        "away_ml": -113,
+        "spread_home": 3.5,
+        "total_ou": 222.5,
+        "best_book": "Bovada",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Minnesota Timberwolves",
         "tipo": "ML Timberwolves",
-        "confianza": "media",
-        "ev": 13.1,
+        "confianza": "alta",
+        "ev": 45.7,
         "prob_modelo": 57.1,
-        "prob_mercado": 49.2,
-        "notas": "Modelo: 57.1% | Mercado: 49.2% | Edge: +7.9%",
+        "prob_mercado": 42.5,
+        "notas": "Modelo: 57.1% | Mercado: 42.5% | Edge: +14.6%",
         "spread_lado": "LOCAL",
-        "spread_ev": 10.3,
+        "spread_ev": 22.5,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +0.9 | Línea: +1.5 | Prob cubrir local: 57.8%",
+        "spread_notas": "Margen proyectado: +0.9 | Línea: +3.5 | Prob cubrir local: 64.2%",
         "ou_pick": "OVER",
-        "ou_ev": 52.1,
+        "ou_ev": 57.3,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 231.8 vs línea 223.5 (+8.3) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 231.8 vs línea 222.5 (+9.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
