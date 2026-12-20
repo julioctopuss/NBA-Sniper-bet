@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:57:08.786384+00:00",
+  "updated_at": "2026-12-20T01:27:14.424696+00:00",
   "games": [
     {
       "id": "6fd275fee7cbf5509870e05b57267375",
@@ -9,10 +9,10 @@
       "time_et": "7:10 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "3:58",
-        "home_score": "44",
-        "away_score": "41"
+        "period": 4,
+        "clock": "0.1",
+        "home_score": "106",
+        "away_score": "106"
       },
       "home_stats": {
         "conference": "Este",
@@ -115,29 +115,29 @@
       "alerta": true,
       "alerta_msg": "Kon Knueppel Out | Vit Krejci Out | Damian Lillard Out | Shaedon Sharpe Out",
       "odds": {
-        "home_ml": -105,
-        "away_ml": -108,
-        "spread_home": -1.5,
-        "total_ou": 205.5,
-        "best_book": "Bovada",
+        "home_ml": 213,
+        "away_ml": -120,
+        "spread_home": 3.5,
+        "total_ou": 235.5,
+        "best_book": "DraftKings",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "Charlotte Hornets",
-        "tipo": "ML Hornets",
-        "confianza": "alta",
-        "ev": 37.2,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 70.3,
-        "prob_mercado": 49.7,
-        "notas": "Modelo: 70.3% | Mercado: 49.7% | Edge: +20.6%",
-        "spread_lado": null,
-        "spread_ev": null,
-        "spread_conf": "—",
-        "spread_notas": "Margen proyectado: +2.6 | Línea: -1.5 | Sin EV en spread (local: 2.1%, visit: -11.2%)",
-        "ou_pick": "OVER",
-        "ou_ev": 89.2,
+        "prob_mercado": 36.9,
+        "notas": "Diferencia modelo/mercado excesiva (33%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 70.3% | Mercado: 36.9%",
+        "spread_lado": "LOCAL",
+        "spread_ev": 32.3,
+        "spread_conf": "media",
+        "spread_notas": "Margen proyectado: +2.6 | Línea: +3.5 | Prob cubrir local: 69.3%",
+        "ou_pick": "UNDER",
+        "ou_ev": 40.4,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 229.2 vs línea 205.5 (+23.7) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 229.2 vs línea 235.5 (-6.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -146,14 +146,14 @@
       "id": "eb144fd68b70fe42e639abfb73c195cd",
       "home_team": "Atlanta Hawks",
       "away_team": "Orlando Magic",
-      "commence_time": "2026-12-20T00:10:00Z",
-      "time_et": "8:10 PM ET",
+      "commence_time": "2026-12-20T00:11:00Z",
+      "time_et": "8:11 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 3,
+        "clock": "10:03",
+        "home_score": "62",
+        "away_score": "52"
       },
       "home_stats": {
         "conference": "Este",
@@ -354,29 +354,29 @@
       "alerta": true,
       "alerta_msg": "Mouhamed Gueye Out | Jalen Johnson Out | CJ McCollum Out | Asa Newell Out | Henri Veesaar Out | Aaron Wiggins Out | Paolo Banchero Out | Jonathan Isaac Out | Izaiyah Nelson Out | Noah Penda Out | Franz Wagner Out",
       "odds": {
-        "home_ml": -149,
-        "away_ml": 135,
-        "spread_home": -3.5,
-        "total_ou": 217.5,
-        "best_book": "LowVig.ag",
-        "num_books": 9
+        "home_ml": -311,
+        "away_ml": 375,
+        "spread_home": -8.5,
+        "total_ou": 211.5,
+        "best_book": "DraftKings",
+        "num_books": 6
       },
       "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
+        "pick": "Orlando Magic",
+        "tipo": "ML Magic",
+        "confianza": "alta",
+        "ev": 103.0,
         "prob_modelo": 57.3,
-        "prob_mercado": 58.4,
-        "notas": "Sin EV suficiente. Mejor: 0.4% (umbral 5%) | Modelo local: 57.3% | Mercado: 58.4%",
+        "prob_mercado": 78.2,
+        "notas": "Modelo: 42.7% | Mercado: 21.8% | Edge: +21.0%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 11.5,
+        "spread_ev": 40.4,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +1.0 | Línea: -3.5 | Prob cubrir visitante: 58.4%",
+        "spread_notas": "Margen proyectado: +1.0 | Línea: -8.5 | Prob cubrir visitante: 73.5%",
         "ou_pick": "OVER",
-        "ou_ev": 78.4,
+        "ou_ev": 87.6,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 232.6 vs línea 217.5 (+15.1) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 232.6 vs línea 211.5 (+21.1) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -388,11 +388,11 @@
       "commence_time": "2026-12-20T01:10:00Z",
       "time_et": "9:10 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 1,
+        "clock": "3:30",
+        "home_score": "25",
+        "away_score": "9"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -483,25 +483,11 @@
           "weight": 3
         },
         {
-          "player": "Josh Giddey",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "Jalen Smith",
           "position": "F",
           "status": "Out",
           "pra": 0.0,
           "weight": 3
-        },
-        {
-          "player": "Patrick Williams",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
         },
         {
           "player": "Caleb Wilson",
@@ -562,25 +548,11 @@
           "weight": 3
         },
         {
-          "player": "Josh Giddey",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "Jalen Smith",
           "position": "F",
           "status": "Out",
           "pra": 0.0,
           "weight": 3
-        },
-        {
-          "player": "Patrick Williams",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
         },
         {
           "player": "Caleb Wilson",
@@ -593,29 +565,29 @@
       "alerta": true,
       "alerta_msg": "Tarik Biberovic Out | Sergio de Larrea Out | Jett Howard Out | Kyrie Irving Out | Dereck Lively II Out | P.J. Washington Out | Noa Essengue Out | Jalen Smith Out | Caleb Wilson Out",
       "odds": {
-        "home_ml": -200,
-        "away_ml": 179,
-        "spread_home": -5.5,
-        "total_ou": 227.5,
-        "best_book": "FanDuel",
-        "num_books": 9
+        "home_ml": -225,
+        "away_ml": 500,
+        "spread_home": -13.5,
+        "total_ou": 222.5,
+        "best_book": "BetUS",
+        "num_books": 7
       },
       "recomendacion": {
-        "pick": "Chicago Bulls",
-        "tipo": "ML Bulls",
-        "confianza": "alta",
-        "ev": 40.6,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 49.6,
-        "prob_mercado": 65.0,
-        "notas": "Modelo: 50.4% | Mercado: 35.0% | Edge: +15.4%",
+        "prob_mercado": 80.6,
+        "notas": "Diferencia modelo/mercado excesiva (31%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 49.6% | Mercado: 80.6%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 30.0,
+        "spread_ev": 66.5,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-0.1 | Línea: -5.5 | Prob cubrir visitante: 68.1%",
+        "spread_notas": "Margen proyectado: +-0.1 | Línea: -13.5 | Prob cubrir visitante: 87.2%",
         "ou_pick": "OVER",
-        "ou_ev": 52.1,
+        "ou_ev": 73.4,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 235.8 vs línea 227.5 (+8.3) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 235.8 vs línea 222.5 (+13.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -696,16 +668,16 @@
         {
           "player": "Adou Thiero",
           "position": "F",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         },
         {
           "player": "Matisse Thybulle",
           "position": "G",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         }
       ],
       "injuries": [
@@ -733,23 +705,23 @@
         {
           "player": "Adou Thiero",
           "position": "F",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         },
         {
           "player": "Matisse Thybulle",
           "position": "G",
-          "status": "Day-To-Day",
+          "status": "Out",
           "pra": 0.0,
-          "weight": 1
+          "weight": 3
         }
       ],
       "alerta": true,
-      "alerta_msg": "Trevon Brazile Out | Luka Doncic Out | Bronny James Out",
+      "alerta_msg": "Trevon Brazile Out | Luka Doncic Out | Bronny James Out | Adou Thiero Out | Matisse Thybulle Out",
       "odds": {
-        "home_ml": -250,
-        "away_ml": 223,
+        "home_ml": -245,
+        "away_ml": 222,
         "spread_home": -7.5,
         "total_ou": 232.5,
         "best_book": "FanDuel",
@@ -759,10 +731,10 @@
         "pick": "Los Angeles Lakers",
         "tipo": "ML Lakers",
         "confianza": "media",
-        "ev": 10.0,
+        "ev": 9.6,
         "prob_modelo": 66.0,
-        "prob_mercado": 69.8,
-        "notas": "Modelo: 34.0% | Mercado: 30.2% | Edge: +3.8%",
+        "prob_mercado": 69.6,
+        "notas": "Modelo: 34.0% | Mercado: 30.4% | Edge: +3.6%",
         "spread_lado": "VISITANTE",
         "spread_ev": 30.6,
         "spread_conf": "media",
