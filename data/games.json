@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:01:19.530940+00:00",
+  "updated_at": "2026-12-21T08:30:31.058483+00:00",
   "games": [
     {
       "id": "dd9fa39a6ba8816678764ec93ef67b8b",
@@ -44,21 +44,21 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 112,
-        "away_ml": -120,
-        "spread_home": 1.5,
-        "total_ou": 212.5,
+        "home_ml": 122,
+        "away_ml": -126,
+        "spread_home": 2.5,
+        "total_ou": 213.5,
         "best_book": "LowVig.ag",
-        "num_books": 7
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Charlotte Hornets",
         "tipo": "ML Hornets",
-        "confianza": "baja",
-        "ev": 6.0,
+        "confianza": "media",
+        "ev": 11.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 46.4,
-        "notas": "Modelo: 50.0% | Mercado: 46.4% | Edge: +3.6%",
+        "prob_mercado": 44.7,
+        "notas": "Modelo: 50.0% | Mercado: 44.7% | Edge: +5.3%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -136,21 +136,21 @@
       "alerta": true,
       "alerta_msg": "Nae'Qwan Tomlin Out",
       "odds": {
-        "home_ml": -130,
-        "away_ml": 117,
+        "home_ml": -133,
+        "away_ml": 120,
         "spread_home": -2.5,
         "total_ou": 219.5,
-        "best_book": "DraftKings",
-        "num_books": 7
+        "best_book": "LowVig.ag",
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Cleveland Cavaliers",
         "tipo": "ML Cavaliers",
         "confianza": "alta",
-        "ev": 24.2,
+        "ev": 23.0,
         "prob_modelo": 70.2,
-        "prob_mercado": 55.1,
-        "notas": "Modelo: 70.2% | Mercado: 55.1% | Edge: +15.1%",
+        "prob_mercado": 55.7,
+        "notas": "Modelo: 70.2% | Mercado: 55.7% | Edge: +14.6%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -242,12 +242,12 @@
       "alerta": true,
       "alerta_msg": "Keegan Murray Out | Ben Simmons Out",
       "odds": {
-        "home_ml": -500,
+        "home_ml": -503,
         "away_ml": 410,
         "spread_home": -10.5,
         "total_ou": 218.5,
-        "best_book": "FanDuel",
-        "num_books": 7
+        "best_book": "LowVig.ag",
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -256,7 +256,7 @@
         "ev": null,
         "prob_modelo": 84.7,
         "prob_mercado": 81.0,
-        "notas": "Sin EV suficiente. Mejor: 1.7% (umbral 5%) | Modelo local: 84.7% | Mercado: 81.0%",
+        "notas": "Sin EV suficiente. Mejor: 1.6% (umbral 5%) | Modelo local: 84.7% | Mercado: 81.0%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -334,21 +334,21 @@
       "alerta": true,
       "alerta_msg": "Nolan Traore Out",
       "odds": {
-        "home_ml": 230,
-        "away_ml": -245,
+        "home_ml": 225,
+        "away_ml": -240,
         "spread_home": 6.5,
         "total_ou": 221.5,
-        "best_book": "Bovada",
-        "num_books": 7
+        "best_book": "LowVig.ag",
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Portland Trail Blazers",
         "tipo": "ML Blazers",
         "confianza": "alta",
-        "ev": 18.3,
+        "ev": 19.0,
         "prob_modelo": 16.0,
-        "prob_mercado": 29.9,
-        "notas": "Modelo: 84.0% | Mercado: 70.1% | Edge: +13.9%",
+        "prob_mercado": 30.4,
+        "notas": "Modelo: 84.0% | Mercado: 69.6% | Edge: +14.4%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -431,7 +431,7 @@
         "spread_home": -8.5,
         "total_ou": 234.5,
         "best_book": "Bovada",
-        "num_books": 7
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Chicago Bulls",
@@ -668,9 +668,9 @@
         "home_ml": 158,
         "away_ml": -168,
         "spread_home": 3.5,
-        "total_ou": 229.5,
+        "total_ou": 228.5,
         "best_book": "LowVig.ag",
-        "num_books": 7
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "New Orleans Pelicans",
@@ -685,9 +685,9 @@
         "spread_conf": "media",
         "spread_notas": "Margen proyectado: +0.8 | Línea: +3.5 | Prob cubrir local: 63.8%",
         "ou_pick": "OVER",
-        "ou_ev": 37.9,
+        "ou_ev": 44.1,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 235.4 vs línea 229.5 (+5.9) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 235.4 vs línea 228.5 (+6.9) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -862,12 +862,12 @@
       "alerta": true,
       "alerta_msg": "De'Aaron Fox Out | Keldon Johnson Out | Jayden Quaintance Out | Nate Ament Out | Tyler Herro Out | Jaime Jaquez Jr. Out | Caris LeVert Out | Myles Turner Out",
       "odds": {
-        "home_ml": -847,
-        "away_ml": 850,
+        "home_ml": -820,
+        "away_ml": 725,
         "spread_home": -14.5,
-        "total_ou": 226.5,
-        "best_book": "MyBookie.ag",
-        "num_books": 8
+        "total_ou": 224.5,
+        "best_book": "FanDuel",
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -875,16 +875,16 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 90.5,
-        "prob_mercado": 89.5,
-        "notas": "Sin EV suficiente. Mejor: 1.2% (umbral 5%) | Modelo local: 90.5% | Mercado: 89.5%",
+        "prob_mercado": 88.0,
+        "notas": "Sin EV suficiente. Mejor: 1.6% (umbral 5%) | Modelo local: 90.5% | Mercado: 88.0%",
         "spread_lado": "VISITANTE",
         "spread_ev": 38.8,
         "spread_conf": "media",
         "spread_notas": "Margen proyectado: +7.2 | Línea: -14.5 | Prob cubrir visitante: 72.7%",
         "ou_pick": "OVER",
-        "ou_ev": 16.5,
+        "ou_ev": 30.7,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 229.3 vs línea 226.5 (+2.8) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 229.3 vs línea 224.5 (+4.8) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -996,12 +996,12 @@
       "alerta": true,
       "alerta_msg": "Dillon Brooks Out | Collin Gillespie Out | Koa Peat Out | Mark Williams Out",
       "odds": {
-        "home_ml": -336,
-        "away_ml": 280,
+        "home_ml": -322,
+        "away_ml": 275,
         "spread_home": -9.5,
         "total_ou": 222.5,
         "best_book": "LowVig.ag",
-        "num_books": 7
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -1009,8 +1009,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 41.9,
-        "prob_mercado": 74.5,
-        "notas": "Diferencia modelo/mercado excesiva (33%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 41.9% | Mercado: 74.5%",
+        "prob_mercado": 74.1,
+        "notas": "Diferencia modelo/mercado excesiva (32%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 41.9% | Mercado: 74.1%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -1135,7 +1135,7 @@
         "spread_home": -9.5,
         "total_ou": 227.5,
         "best_book": "LowVig.ag",
-        "num_books": 7
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -1200,12 +1200,12 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 300,
+        "home_ml": 310,
         "away_ml": -317,
-        "spread_home": 9.5,
+        "spread_home": 8.5,
         "total_ou": 229.5,
-        "best_book": "FanDuel",
-        "num_books": 7
+        "best_book": "BetRivers",
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -1213,8 +1213,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 50.0,
-        "prob_mercado": 24.7,
-        "notas": "Diferencia modelo/mercado excesiva (25%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 24.7%",
+        "prob_mercado": 24.3,
+        "notas": "Diferencia modelo/mercado excesiva (26%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 24.3%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
