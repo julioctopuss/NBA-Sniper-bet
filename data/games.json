@@ -1,18 +1,18 @@
 {
-  "updated_at": "2026-12-22T23:40:34.766231+00:00",
+  "updated_at": "2026-12-23T01:32:06.661369+00:00",
   "games": [
     {
       "id": "d21907eacb8c50d2d52ce084bc76c9e6",
       "home_team": "Washington Wizards",
       "away_team": "Toronto Raptors",
-      "commence_time": "2026-12-23T00:10:00Z",
-      "time_et": "8:10 PM ET",
+      "commence_time": "2026-12-23T00:12:06Z",
+      "time_et": "8:12 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
+        "state": "in",
+        "period": 2,
         "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "home_score": "54",
+        "away_score": "56"
       },
       "home_stats": {
         "conference": "Este",
@@ -171,12 +171,12 @@
       "alerta": true,
       "alerta_msg": "Justin Champagnie Out | Tristan Vukcevic Out | Jamir Watkins Out | Scottie Barnes Out | Trayce Jackson-Davis Out | Kawhi Leonard Out | Jakob Poeltl Out",
       "odds": {
-        "home_ml": 105,
-        "away_ml": -108,
-        "spread_home": 1.5,
-        "total_ou": 221.5,
-        "best_book": "LowVig.ag",
-        "num_books": 9
+        "home_ml": 128,
+        "away_ml": -150,
+        "spread_home": 2.5,
+        "total_ou": 224.5,
+        "best_book": "BetRivers",
+        "num_books": 6
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -184,16 +184,16 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 9.7,
-        "prob_mercado": 48.4,
-        "notas": "Diferencia modelo/mercado excesiva (39%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 9.7% | Mercado: 48.4%",
+        "prob_mercado": 42.2,
+        "notas": "Diferencia modelo/mercado excesiva (33%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 9.7% | Mercado: 42.2%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 31.4,
+        "spread_ev": 25.7,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-7.4 | Línea: +1.5 | Prob cubrir visitante: 68.9%",
+        "spread_notas": "Margen proyectado: +-7.4 | Línea: +2.5 | Prob cubrir visitante: 65.8%",
         "ou_pick": "OVER",
-        "ou_ev": 63.3,
+        "ou_ev": 48.2,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 232.1 vs línea 221.5 (+10.6) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 232.1 vs línea 224.5 (+7.6) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -202,14 +202,14 @@
       "id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
       "home_team": "Oklahoma City Thunder",
       "away_team": "Detroit Pistons",
-      "commence_time": "2026-12-23T01:10:00Z",
-      "time_et": "9:10 PM ET",
+      "commence_time": "2026-12-23T01:11:00Z",
+      "time_et": "9:11 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 1,
+        "clock": "2:44",
+        "home_score": "27",
+        "away_score": "24"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -300,13 +300,6 @@
       ],
       "away_injuries": [
         {
-          "player": "John Collins",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "Cade Cunningham",
           "position": "G",
           "status": "Out",
@@ -379,13 +372,6 @@
           "weight": 3
         },
         {
-          "player": "John Collins",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "Cade Cunningham",
           "position": "G",
           "status": "Out",
@@ -410,29 +396,29 @@
       "alerta": true,
       "alerta_msg": "Alex Caruso Out | Chet Holmgren Out | Ajay Mitchell Out | Thomas Sorber Out | Cason Wallace Out | Jalen Williams Out | Jaylin Williams Out | Cade Cunningham Out | Jalen Duren Out | Taurean Prince Out",
       "odds": {
-        "home_ml": -110,
-        "away_ml": -101,
-        "spread_home": -1.5,
-        "total_ou": 218.5,
-        "best_book": "FanDuel",
-        "num_books": 9
+        "home_ml": 100,
+        "away_ml": 106,
+        "spread_home": -2.5,
+        "total_ou": 227.5,
+        "best_book": "MyBookie.ag",
+        "num_books": 6
       },
       "recomendacion": {
         "pick": "Oklahoma City Thunder",
         "tipo": "ML Thunder",
         "confianza": "alta",
-        "ev": 19.1,
+        "ev": 24.8,
         "prob_modelo": 62.4,
-        "prob_mercado": 51.0,
-        "notas": "Modelo: 62.4% | Mercado: 51.0% | Edge: +11.4%",
+        "prob_mercado": 50.7,
+        "notas": "Modelo: 62.4% | Mercado: 50.7% | Edge: +11.7%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
-        "spread_notas": "Margen proyectado: +1.5 | Línea: -1.5 | Sin EV en spread (local: -4.9%, visit: -4.2%)",
-        "ou_pick": "OVER",
-        "ou_ev": 53.7,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 227.1 vs línea 218.5 (+8.6) | Penalty bajas: 0.0 pts",
+        "spread_notas": "Margen proyectado: +1.5 | Línea: -2.5 | Sin EV en spread (local: -11.2%, visit: 2.1%)",
+        "ou_pick": null,
+        "ou_ev": null,
+        "ou_confianza": "—",
+        "ou_notas": "Proyección 227.1 vs línea 227.5 (-0.4) | Penalty bajas: 0.0 pts — sin EV suficiente",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -719,11 +705,11 @@
       "alerta": true,
       "alerta_msg": "Jimmy Butler III Out | Stephen Curry Out | Draymond Green Out | Al Horford Out | De'Anthony Melton Out | Moses Moody Out | Kristaps Porzingis Out | Tarik Biberovic Out | Sergio de Larrea Out | Jett Howard Out | Kyrie Irving Out | Dereck Lively II Out | P.J. Washington Out",
       "odds": {
-        "home_ml": 135,
+        "home_ml": 137,
         "away_ml": -146,
-        "spread_home": 2.5,
+        "spread_home": 3.5,
         "total_ou": 221.5,
-        "best_book": "Bovada",
+        "best_book": "LowVig.ag",
         "num_books": 9
       },
       "recomendacion": {
@@ -732,12 +718,12 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 71.0,
-        "prob_mercado": 41.8,
-        "notas": "Diferencia modelo/mercado excesiva (29%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 71.0% | Mercado: 41.8%",
+        "prob_mercado": 41.6,
+        "notas": "Diferencia modelo/mercado excesiva (29%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 71.0% | Mercado: 41.6%",
         "spread_lado": "LOCAL",
-        "spread_ev": 26.0,
+        "spread_ev": 31.7,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +2.4 | Línea: +2.5 | Prob cubrir local: 66.0%",
+        "spread_notas": "Margen proyectado: +2.4 | Línea: +3.5 | Prob cubrir local: 69.0%",
         "ou_pick": "OVER",
         "ou_ev": 62.0,
         "ou_confianza": "media",
