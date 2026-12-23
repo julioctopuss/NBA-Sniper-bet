@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:23:57.899886+00:00",
+  "updated_at": "2026-12-23T08:25:37.234116+00:00",
   "games": [
     {
       "id": "27f9cdb61e3a6efa81053e42f017fbf4",
@@ -94,12 +94,12 @@
       "alerta": true,
       "alerta_msg": "Cade Cunningham Out | Jalen Duren Out | Taurean Prince Out",
       "odds": {
-        "home_ml": -116,
-        "away_ml": 105,
+        "home_ml": -118,
+        "away_ml": 104,
         "spread_home": -1.5,
         "total_ou": 218.5,
         "best_book": "FanDuel",
-        "num_books": 8
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -107,8 +107,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 17.7,
-        "prob_mercado": 52.4,
-        "notas": "Diferencia modelo/mercado excesiva (35%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 17.7% | Mercado: 52.4%",
+        "prob_mercado": 52.5,
+        "notas": "Diferencia modelo/mercado excesiva (35%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 17.7% | Mercado: 52.5%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -165,9 +165,9 @@
       "alerta_msg": "",
       "odds": {
         "home_ml": -145,
-        "away_ml": 130,
+        "away_ml": 132,
         "spread_home": -3.5,
-        "total_ou": 206.5,
+        "total_ou": 207.5,
         "best_book": "BetUS",
         "num_books": 9
       },
@@ -175,10 +175,10 @@
         "pick": "Charlotte Hornets",
         "tipo": "ML Hornets",
         "confianza": "alta",
-        "ev": 15.0,
+        "ev": 16.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 57.6,
-        "notas": "Modelo: 50.0% | Mercado: 42.4% | Edge: +7.6%",
+        "prob_mercado": 57.9,
+        "notas": "Modelo: 50.0% | Mercado: 42.1% | Edge: +7.9%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -289,7 +289,7 @@
         "spread_home": 7.5,
         "total_ou": 227.5,
         "best_book": "Bovada",
-        "num_books": 8
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Cleveland Cavaliers",
@@ -424,8 +424,8 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 420,
-        "away_ml": -500,
+        "home_ml": 440,
+        "away_ml": -508,
         "spread_home": 11.5,
         "total_ou": 217.5,
         "best_book": "BetRivers",
@@ -437,8 +437,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 50.0,
-        "prob_mercado": 18.8,
-        "notas": "Diferencia modelo/mercado excesiva (31%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 18.8%",
+        "prob_mercado": 18.1,
+        "notas": "Diferencia modelo/mercado excesiva (32%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 18.1%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -494,11 +494,11 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -310,
+        "home_ml": -325,
         "away_ml": 278,
         "spread_home": -8.5,
         "total_ou": 236.5,
-        "best_book": "BetUS",
+        "best_book": "BetMGM",
         "num_books": 9
       },
       "recomendacion": {
@@ -507,8 +507,8 @@
         "confianza": "alta",
         "ev": 89.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 74.1,
-        "notas": "Modelo: 50.0% | Mercado: 25.9% | Edge: +24.1%",
+        "prob_mercado": 74.3,
+        "notas": "Modelo: 50.0% | Mercado: 25.7% | Edge: +24.3%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -564,21 +564,21 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 210,
+        "home_ml": 206,
         "away_ml": -235,
         "spread_home": 6.5,
         "total_ou": 224.5,
-        "best_book": "Bovada",
+        "best_book": "DraftKings",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Philadelphia 76ers",
         "tipo": "ML 76ers",
         "confianza": "alta",
-        "ev": 55.0,
+        "ev": 53.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 31.5,
-        "notas": "Modelo: 50.0% | Mercado: 31.5% | Edge: +18.5%",
+        "prob_mercado": 31.8,
+        "notas": "Modelo: 50.0% | Mercado: 31.8% | Edge: +18.2%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -635,7 +635,7 @@
       "alerta_msg": "",
       "odds": {
         "home_ml": -290,
-        "away_ml": 270,
+        "away_ml": 260,
         "spread_home": -8.5,
         "total_ou": 223.5,
         "best_book": "Bovada",
@@ -645,10 +645,10 @@
         "pick": "Utah Jazz",
         "tipo": "ML Jazz",
         "confianza": "alta",
-        "ev": 85.0,
+        "ev": 80.0,
         "prob_modelo": 50.0,
-        "prob_mercado": 73.3,
-        "notas": "Modelo: 50.0% | Mercado: 26.7% | Edge: +23.3%",
+        "prob_mercado": 72.8,
+        "notas": "Modelo: 50.0% | Mercado: 27.2% | Edge: +22.8%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -787,7 +787,7 @@
         "spread_home": -6.5,
         "total_ou": 216.5,
         "best_book": "LowVig.ag",
-        "num_books": 8
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -857,7 +857,7 @@
         "spread_home": 10.5,
         "total_ou": 228.5,
         "best_book": "FanDuel",
-        "num_books": 8
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -1033,7 +1033,7 @@
         "spread_home": -1.5,
         "total_ou": 226.5,
         "best_book": "FanDuel",
-        "num_books": 8
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -1247,11 +1247,11 @@
       "alerta_msg": "Tarik Biberovic Out | Jett Howard Out | Kyrie Irving Out | Dereck Lively II Out | P.J. Washington Out",
       "odds": {
         "home_ml": 186,
-        "away_ml": -209,
+        "away_ml": -195,
         "spread_home": 5.5,
         "total_ou": 225.5,
         "best_book": "DraftKings",
-        "num_books": 7
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -1259,8 +1259,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 72.0,
-        "prob_mercado": 34.1,
-        "notas": "Diferencia modelo/mercado excesiva (38%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 72.0% | Mercado: 34.1%",
+        "prob_mercado": 34.6,
+        "notas": "Diferencia modelo/mercado excesiva (37%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 72.0% | Mercado: 34.6%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -1492,21 +1492,21 @@
       "alerta": true,
       "alerta_msg": "Jimmy Butler III Out | Stephen Curry Out | Draymond Green Out | Al Horford Out | De'Anthony Melton Out | Moses Moody Out | Kristaps Porzingis Out",
       "odds": {
-        "home_ml": 150,
+        "home_ml": 160,
         "away_ml": -162,
         "spread_home": 4.5,
         "total_ou": 225.5,
-        "best_book": "LowVig.ag",
-        "num_books": 7
+        "best_book": "Bovada",
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Los Angeles Clippers",
         "tipo": "ML Clippers",
         "confianza": "alta",
-        "ev": 33.0,
+        "ev": 38.3,
         "prob_modelo": 53.2,
-        "prob_mercado": 39.3,
-        "notas": "Modelo: 53.2% | Mercado: 39.3% | Edge: +13.9%",
+        "prob_mercado": 38.3,
+        "notas": "Modelo: 53.2% | Mercado: 38.3% | Edge: +14.8%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
