@@ -1,203 +1,6 @@
 {
-  "updated_at": "2026-12-23T01:32:06.661369+00:00",
+  "updated_at": "2026-12-23T02:56:38.241254+00:00",
   "games": [
-    {
-      "id": "d21907eacb8c50d2d52ce084bc76c9e6",
-      "home_team": "Washington Wizards",
-      "away_team": "Toronto Raptors",
-      "commence_time": "2026-12-23T00:12:06Z",
-      "time_et": "8:12 PM ET",
-      "live": {
-        "state": "in",
-        "period": 2,
-        "clock": "0.0",
-        "home_score": "54",
-        "away_score": "56"
-      },
-      "home_stats": {
-        "conference": "Este",
-        "record": "17-65",
-        "seed": "15",
-        "ppg": "112.9",
-        "papg": "124.9",
-        "diff": "-12.0",
-        "home_rec": "11-30",
-        "away_rec": "6-35",
-        "streak": "L10",
-        "forma": [
-          "P",
-          "P",
-          "P",
-          "P",
-          "P"
-        ]
-      },
-      "away_stats": {
-        "conference": "Este",
-        "record": "46-36",
-        "seed": "5",
-        "ppg": "114.6",
-        "papg": "111.8",
-        "diff": "+2.8",
-        "home_rec": "24-17",
-        "away_rec": "22-19",
-        "streak": "W1",
-        "forma": [
-          "G",
-          "P",
-          "G",
-          "G",
-          "P"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Justin Champagnie",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Tristan Vukcevic",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jamir Watkins",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Scottie Barnes",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Trayce Jackson-Davis",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kawhi Leonard",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kevin McCullar Jr.",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Jakob Poeltl",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "injuries": [
-        {
-          "player": "Justin Champagnie",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Tristan Vukcevic",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jamir Watkins",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Scottie Barnes",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Trayce Jackson-Davis",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kawhi Leonard",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kevin McCullar Jr.",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Jakob Poeltl",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Justin Champagnie Out | Tristan Vukcevic Out | Jamir Watkins Out | Scottie Barnes Out | Trayce Jackson-Davis Out | Kawhi Leonard Out | Jakob Poeltl Out",
-      "odds": {
-        "home_ml": 128,
-        "away_ml": -150,
-        "spread_home": 2.5,
-        "total_ou": 224.5,
-        "best_book": "BetRivers",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 9.7,
-        "prob_mercado": 42.2,
-        "notas": "Diferencia modelo/mercado excesiva (33%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 9.7% | Mercado: 42.2%",
-        "spread_lado": "VISITANTE",
-        "spread_ev": 25.7,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-7.4 | Línea: +2.5 | Prob cubrir visitante: 65.8%",
-        "ou_pick": "OVER",
-        "ou_ev": 48.2,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 232.1 vs línea 224.5 (+7.6) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0.0
-      }
-    },
     {
       "id": "e7cb4b3b5396a6dc9d3a7a3507fde0c9",
       "home_team": "Oklahoma City Thunder",
@@ -206,10 +9,10 @@
       "time_et": "9:11 PM ET",
       "live": {
         "state": "in",
-        "period": 1,
-        "clock": "2:44",
-        "home_score": "27",
-        "away_score": "24"
+        "period": 3,
+        "clock": "1:02",
+        "home_score": "93",
+        "away_score": "102"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -396,29 +199,29 @@
       "alerta": true,
       "alerta_msg": "Alex Caruso Out | Chet Holmgren Out | Ajay Mitchell Out | Thomas Sorber Out | Cason Wallace Out | Jalen Williams Out | Jaylin Williams Out | Cade Cunningham Out | Jalen Duren Out | Taurean Prince Out",
       "odds": {
-        "home_ml": 100,
-        "away_ml": 106,
-        "spread_home": -2.5,
-        "total_ou": 227.5,
+        "home_ml": 750,
+        "away_ml": -600,
+        "spread_home": 9.5,
+        "total_ou": 249.5,
         "best_book": "MyBookie.ag",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "Oklahoma City Thunder",
-        "tipo": "ML Thunder",
-        "confianza": "alta",
-        "ev": 24.8,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 62.4,
-        "prob_mercado": 50.7,
-        "notas": "Modelo: 62.4% | Mercado: 50.7% | Edge: +11.7%",
-        "spread_lado": null,
-        "spread_ev": null,
-        "spread_conf": "—",
-        "spread_notas": "Margen proyectado: +1.5 | Línea: -2.5 | Sin EV en spread (local: -11.2%, visit: 2.1%)",
-        "ou_pick": null,
-        "ou_ev": null,
-        "ou_confianza": "—",
-        "ou_notas": "Proyección 227.1 vs línea 227.5 (-0.4) | Penalty bajas: 0.0 pts — sin EV suficiente",
+        "prob_mercado": 12.1,
+        "notas": "Diferencia modelo/mercado excesiva (50%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 62.4% | Mercado: 12.1%",
+        "spread_lado": "LOCAL",
+        "spread_ev": 56.4,
+        "spread_conf": "media",
+        "spread_notas": "Margen proyectado: +1.5 | Línea: +9.5 | Prob cubrir local: 81.9%",
+        "ou_pick": "UNDER",
+        "ou_ev": 88.5,
+        "ou_confianza": "media",
+        "ou_notas": "Proyección 227.1 vs línea 249.5 (-22.4) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -474,13 +277,6 @@
       },
       "home_injuries": [
         {
-          "player": "Charles Bassey",
-          "position": "C",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "Jimmy Butler III",
           "position": "F",
           "status": "Out",
@@ -521,13 +317,6 @@
           "status": "Out",
           "pra": 0.0,
           "weight": 3
-        },
-        {
-          "player": "Gary Payton II",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
         },
         {
           "player": "Kristaps Porzingis",
@@ -546,13 +335,6 @@
           "weight": 3
         },
         {
-          "player": "Sergio de Larrea",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
           "player": "Jett Howard",
           "position": "G",
           "status": "Out",
@@ -574,13 +356,6 @@
           "weight": 3
         },
         {
-          "player": "Naji Marshall",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "P.J. Washington",
           "position": "F",
           "status": "Out",
@@ -589,13 +364,6 @@
         }
       ],
       "injuries": [
-        {
-          "player": "Charles Bassey",
-          "position": "C",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
         {
           "player": "Jimmy Butler III",
           "position": "F",
@@ -639,13 +407,6 @@
           "weight": 3
         },
         {
-          "player": "Gary Payton II",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "Kristaps Porzingis",
           "position": "C",
           "status": "Out",
@@ -654,13 +415,6 @@
         },
         {
           "player": "Tarik Biberovic",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Sergio de Larrea",
           "position": "F",
           "status": "Out",
           "pra": 0.0,
@@ -688,13 +442,6 @@
           "weight": 3
         },
         {
-          "player": "Naji Marshall",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "P.J. Washington",
           "position": "F",
           "status": "Out",
@@ -703,13 +450,13 @@
         }
       ],
       "alerta": true,
-      "alerta_msg": "Jimmy Butler III Out | Stephen Curry Out | Draymond Green Out | Al Horford Out | De'Anthony Melton Out | Moses Moody Out | Kristaps Porzingis Out | Tarik Biberovic Out | Sergio de Larrea Out | Jett Howard Out | Kyrie Irving Out | Dereck Lively II Out | P.J. Washington Out",
+      "alerta_msg": "Jimmy Butler III Out | Stephen Curry Out | Draymond Green Out | Al Horford Out | De'Anthony Melton Out | Moses Moody Out | Kristaps Porzingis Out | Tarik Biberovic Out | Jett Howard Out | Kyrie Irving Out | Dereck Lively II Out | P.J. Washington Out",
       "odds": {
-        "home_ml": 137,
-        "away_ml": -146,
+        "home_ml": 140,
+        "away_ml": -150,
         "spread_home": 3.5,
         "total_ou": 221.5,
-        "best_book": "LowVig.ag",
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
@@ -718,8 +465,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 71.0,
-        "prob_mercado": 41.6,
-        "notas": "Diferencia modelo/mercado excesiva (29%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 71.0% | Mercado: 41.6%",
+        "prob_mercado": 41.0,
+        "notas": "Diferencia modelo/mercado excesiva (30%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 71.0% | Mercado: 41.0%",
         "spread_lado": "LOCAL",
         "spread_ev": 31.7,
         "spread_conf": "media",
