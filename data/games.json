@@ -1,145 +1,18 @@
 {
-  "updated_at": "2026-12-25T23:17:50.590316+00:00",
+  "updated_at": "2026-12-26T01:28:02.348894+00:00",
   "games": [
-    {
-      "id": "dfd908bad3a3bfcae9e08bf128273b18",
-      "home_team": "Los Angeles Lakers",
-      "away_team": "Philadelphia 76ers",
-      "commence_time": "2026-12-25T22:14:00Z",
-      "time_et": "6:14 PM ET",
-      "live": {
-        "state": "in",
-        "period": 2,
-        "clock": "2:20",
-        "home_score": "54",
-        "away_score": "58"
-      },
-      "home_stats": {
-        "conference": "Oeste",
-        "record": "53-29",
-        "seed": "4",
-        "ppg": "116.3",
-        "papg": "114.6",
-        "diff": "+1.7",
-        "home_rec": "28-13",
-        "away_rec": "25-16",
-        "streak": "W3",
-        "forma": [
-          "G",
-          "G",
-          "G",
-          "P",
-          "P"
-        ]
-      },
-      "away_stats": {
-        "conference": "Este",
-        "record": "45-37",
-        "seed": "7",
-        "ppg": "115.9",
-        "papg": "116.1",
-        "diff": "-0.2",
-        "home_rec": "23-18",
-        "away_rec": "22-19",
-        "streak": "W2",
-        "forma": [
-          "G",
-          "G",
-          "P",
-          "P",
-          "P"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Luka Doncic",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Joel Embiid",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Ariel Hukporti",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "injuries": [
-        {
-          "player": "Luka Doncic",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Joel Embiid",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Ariel Hukporti",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Luka Doncic Out | Joel Embiid Out | Ariel Hukporti Out",
-      "odds": {
-        "home_ml": 135,
-        "away_ml": -125,
-        "spread_home": 2.5,
-        "total_ou": 229.5,
-        "best_book": "BetRivers",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Los Angeles Lakers",
-        "tipo": "ML Lakers",
-        "confianza": "alta",
-        "ev": 40.9,
-        "prob_modelo": 60.0,
-        "prob_mercado": 43.4,
-        "notas": "Modelo: 60.0% | Mercado: 43.4% | Edge: +16.6%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 17.1,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +0.9 | Línea: +2.5 | Prob cubrir local: 61.3%",
-        "ou_pick": "OVER",
-        "ou_ev": 9.8,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 231.4 vs línea 229.5 (+1.9) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0.0
-      }
-    },
     {
       "id": "2b7218aa25cf98318a40e6f2469a5c5d",
       "home_team": "Minnesota Timberwolves",
       "away_team": "Oklahoma City Thunder",
-      "commence_time": "2026-12-26T01:10:00Z",
-      "time_et": "9:10 PM ET",
+      "commence_time": "2026-12-26T01:13:00Z",
+      "time_et": "9:13 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 1,
+        "clock": "4:14",
+        "home_score": "20",
+        "away_score": "20"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -186,13 +59,6 @@
           "weight": 3
         },
         {
-          "player": "Donte DiVincenzo",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
           "player": "Anthony Edwards",
           "position": "G",
           "status": "Out",
@@ -274,13 +140,6 @@
           "weight": 3
         },
         {
-          "player": "Donte DiVincenzo",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
           "player": "Anthony Edwards",
           "position": "G",
           "status": "Out",
@@ -352,14 +211,14 @@
         }
       ],
       "alerta": true,
-      "alerta_msg": "Joan Beringer Out | Donte DiVincenzo Out | Anthony Edwards Out | Bones Hyland Out | Jonathan Kuminga Out | Terrence Shannon Jr. Out | Chet Holmgren Out | Ajay Mitchell Out | Thomas Sorber Out | Cason Wallace Out | Jalen Williams Out | Jaylin Williams Out",
+      "alerta_msg": "Joan Beringer Out | Anthony Edwards Out | Bones Hyland Out | Jonathan Kuminga Out | Terrence Shannon Jr. Out | Chet Holmgren Out | Ajay Mitchell Out | Thomas Sorber Out | Cason Wallace Out | Jalen Williams Out | Jaylin Williams Out",
       "odds": {
-        "home_ml": -170,
-        "away_ml": 156,
+        "home_ml": -140,
+        "away_ml": 139,
         "spread_home": -4.5,
-        "total_ou": 222.5,
-        "best_book": "Bovada",
-        "num_books": 9
+        "total_ou": 226.5,
+        "best_book": "BetMGM",
+        "num_books": 8
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -367,16 +226,16 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 21.4,
-        "prob_mercado": 61.7,
-        "notas": "Diferencia modelo/mercado excesiva (40%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 21.4% | Mercado: 61.7%",
+        "prob_mercado": 58.2,
+        "notas": "Diferencia modelo/mercado excesiva (37%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 21.4% | Mercado: 58.2%",
         "spread_lado": "VISITANTE",
         "spread_ev": 44.5,
         "spread_conf": "media",
         "spread_notas": "Margen proyectado: +-3.8 | Línea: -4.5 | Prob cubrir visitante: 75.7%",
         "ou_pick": "OVER",
-        "ou_ev": 46.5,
+        "ou_ev": 20.1,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 229.8 vs línea 222.5 (+7.3) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 229.8 vs línea 226.5 (+3.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -579,18 +438,18 @@
       "alerta": true,
       "alerta_msg": "Jimmy Butler III Out | Draymond Green Out | De'Anthony Melton Out | Moses Moody Out | Kristaps Porzingis Out | Trevon Brazile Out | DeMar DeRozan Out | Rui Hachimura Out | Spencer Jones Out",
       "odds": {
-        "home_ml": 163,
-        "away_ml": -175,
+        "home_ml": 160,
+        "away_ml": -180,
         "spread_home": 4.5,
         "total_ou": 235.5,
-        "best_book": "LowVig.ag",
+        "best_book": "FanDuel",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Denver Nuggets",
         "tipo": "ML Nuggets",
         "confianza": "alta",
-        "ev": 18.1,
+        "ev": 16.9,
         "prob_modelo": 24.9,
         "prob_mercado": 37.4,
         "notas": "Modelo: 75.1% | Mercado: 62.6% | Edge: +12.6%",
