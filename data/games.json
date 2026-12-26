@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T01:28:02.348894+00:00",
+  "updated_at": "2026-12-26T02:39:05.927177+00:00",
   "games": [
     {
       "id": "2b7218aa25cf98318a40e6f2469a5c5d",
@@ -9,10 +9,10 @@
       "time_et": "9:13 PM ET",
       "live": {
         "state": "in",
-        "period": 1,
-        "clock": "4:14",
-        "home_score": "20",
-        "away_score": "20"
+        "period": 3,
+        "clock": "6:54",
+        "home_score": "65",
+        "away_score": "65"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -213,12 +213,12 @@
       "alerta": true,
       "alerta_msg": "Joan Beringer Out | Anthony Edwards Out | Bones Hyland Out | Jonathan Kuminga Out | Terrence Shannon Jr. Out | Chet Holmgren Out | Ajay Mitchell Out | Thomas Sorber Out | Cason Wallace Out | Jalen Williams Out | Jaylin Williams Out",
       "odds": {
-        "home_ml": -140,
-        "away_ml": 139,
-        "spread_home": -4.5,
-        "total_ou": 226.5,
-        "best_book": "BetMGM",
-        "num_books": 8
+        "home_ml": -134,
+        "away_ml": 135,
+        "spread_home": -3.5,
+        "total_ou": 221.5,
+        "best_book": "BetRivers",
+        "num_books": 6
       },
       "recomendacion": {
         "pick": "Sin pick",
@@ -226,16 +226,16 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 21.4,
-        "prob_mercado": 58.2,
-        "notas": "Diferencia modelo/mercado excesiva (37%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 21.4% | Mercado: 58.2%",
+        "prob_mercado": 57.4,
+        "notas": "Diferencia modelo/mercado excesiva (36%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 21.4% | Mercado: 57.4%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 44.5,
+        "spread_ev": 39.3,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-3.8 | Línea: -4.5 | Prob cubrir visitante: 75.7%",
+        "spread_notas": "Margen proyectado: +-3.8 | Línea: -3.5 | Prob cubrir visitante: 73.0%",
         "ou_pick": "OVER",
-        "ou_ev": 20.1,
+        "ou_ev": 52.1,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 229.8 vs línea 226.5 (+3.3) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 229.8 vs línea 221.5 (+8.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -292,20 +292,6 @@
       "home_injuries": [
         {
           "player": "Jimmy Butler III",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Stephen Curry",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Draymond Green",
           "position": "F",
           "status": "Out",
           "pra": 0.0,
@@ -372,20 +358,6 @@
           "weight": 3
         },
         {
-          "player": "Stephen Curry",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Draymond Green",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
           "player": "De'Anthony Melton",
           "position": "G",
           "status": "Out",
@@ -436,31 +408,31 @@
         }
       ],
       "alerta": true,
-      "alerta_msg": "Jimmy Butler III Out | Draymond Green Out | De'Anthony Melton Out | Moses Moody Out | Kristaps Porzingis Out | Trevon Brazile Out | DeMar DeRozan Out | Rui Hachimura Out | Spencer Jones Out",
+      "alerta_msg": "Jimmy Butler III Out | De'Anthony Melton Out | Moses Moody Out | Kristaps Porzingis Out | Trevon Brazile Out | DeMar DeRozan Out | Rui Hachimura Out | Spencer Jones Out",
       "odds": {
-        "home_ml": 160,
-        "away_ml": -180,
-        "spread_home": 4.5,
-        "total_ou": 235.5,
-        "best_book": "FanDuel",
+        "home_ml": 138,
+        "away_ml": -149,
+        "spread_home": 3.5,
+        "total_ou": 236.5,
+        "best_book": "BetMGM",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Denver Nuggets",
         "tipo": "ML Nuggets",
         "confianza": "alta",
-        "ev": 16.9,
+        "ev": 25.6,
         "prob_modelo": 24.9,
-        "prob_mercado": 37.4,
-        "notas": "Modelo: 75.1% | Mercado: 62.6% | Edge: +12.6%",
-        "spread_lado": "LOCAL",
-        "spread_ev": 5.6,
-        "spread_conf": "baja",
-        "spread_notas": "Margen proyectado: +-2.9 | Línea: +4.5 | Prob cubrir local: 55.3%",
-        "ou_pick": null,
-        "ou_ev": null,
-        "ou_confianza": "—",
-        "ou_notas": "Proyección 234.4 vs línea 235.5 (-1.1) | Penalty bajas: 0.0 pts — sin EV suficiente",
+        "prob_mercado": 41.3,
+        "notas": "Modelo: 75.1% | Mercado: 58.7% | Edge: +16.4%",
+        "spread_lado": null,
+        "spread_ev": null,
+        "spread_conf": "—",
+        "spread_notas": "Margen proyectado: +-2.9 | Línea: +3.5 | Sin EV en spread (local: -0.7%, visit: -8.3%)",
+        "ou_pick": "UNDER",
+        "ou_ev": 11.3,
+        "ou_confianza": "media",
+        "ou_notas": "Proyección 234.4 vs línea 236.5 (-2.1) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
