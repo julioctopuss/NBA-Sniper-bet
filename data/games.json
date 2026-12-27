@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:17:00.951580+00:00",
+  "updated_at": "2026-12-27T08:20:53.906285+00:00",
   "games": [
     {
       "id": "1d08c42d1c7e9e05aa7999caa59e843d",
@@ -44,8 +44,8 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": -897,
-        "away_ml": 750,
+        "home_ml": -979,
+        "away_ml": 875,
         "spread_home": -15.5,
         "total_ou": 217.5,
         "best_book": "LowVig.ag",
@@ -57,8 +57,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 50.0,
-        "prob_mercado": 88.4,
-        "notas": "Diferencia modelo/mercado excesiva (38%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 88.4%",
+        "prob_mercado": 89.8,
+        "notas": "Diferencia modelo/mercado excesiva (40%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 50.0% | Mercado: 89.8%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -136,11 +136,11 @@
       "alerta": true,
       "alerta_msg": "Nolan Traore Out",
       "odds": {
-        "home_ml": -493,
+        "home_ml": -500,
         "away_ml": 430,
         "spread_home": -11.5,
         "total_ou": 213.5,
-        "best_book": "LowVig.ag",
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
@@ -150,7 +150,7 @@
         "ev": null,
         "prob_modelo": 84.6,
         "prob_mercado": 81.5,
-        "notas": "Sin EV suficiente. Mejor: 1.7% (umbral 5%) | Modelo local: 84.6% | Mercado: 81.5%",
+        "notas": "Sin EV suficiente. Mejor: 1.5% (umbral 5%) | Modelo local: 84.6% | Mercado: 81.5%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -418,7 +418,7 @@
       "alerta": true,
       "alerta_msg": "Justin Champagnie Out | Tristan Vukcevic Out | Jamir Watkins Out",
       "odds": {
-        "home_ml": -493,
+        "home_ml": -503,
         "away_ml": 420,
         "spread_home": -11.5,
         "total_ou": 228.5,
@@ -429,10 +429,10 @@
         "pick": "Cleveland Cavaliers",
         "tipo": "ML Cavaliers",
         "confianza": "baja",
-        "ev": 7.3,
+        "ev": 6.9,
         "prob_modelo": 89.2,
-        "prob_mercado": 81.2,
-        "notas": "Modelo: 89.2% | Mercado: 81.2% | Edge: +8.0%",
+        "prob_mercado": 81.3,
+        "notas": "Modelo: 89.2% | Mercado: 81.3% | Edge: +7.9%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -608,11 +608,11 @@
       "alerta": true,
       "alerta_msg": "Paolo Banchero Out | Goga Bitadze Out | Jonathan Isaac Out | Izaiyah Nelson Out | Noah Penda Out | Franz Wagner Out",
       "odds": {
-        "home_ml": -290,
+        "home_ml": -287,
         "away_ml": 250,
         "spread_home": -7.5,
         "total_ou": 220.5,
-        "best_book": "Bovada",
+        "best_book": "LowVig.ag",
         "num_books": 9
       },
       "recomendacion": {
@@ -728,11 +728,11 @@
       "alerta": true,
       "alerta_msg": "Josh Green Out | Jusuf Nurkic Out | Darryn Peterson Out",
       "odds": {
-        "home_ml": 125,
-        "away_ml": -138,
+        "home_ml": 123,
+        "away_ml": -133,
         "spread_home": 2.5,
         "total_ou": 233.5,
-        "best_book": "Bovada",
+        "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
@@ -741,8 +741,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 81.3,
-        "prob_mercado": 43.4,
-        "notas": "Diferencia modelo/mercado excesiva (38%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 81.3% | Mercado: 43.4%",
+        "prob_mercado": 44.0,
+        "notas": "Diferencia modelo/mercado excesiva (37%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 81.3% | Mercado: 44.0%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -890,11 +890,11 @@
       "alerta": true,
       "alerta_msg": "Mouhamed Gueye Out | Jalen Johnson Out | CJ McCollum Out | Asa Newell Out | Henri Veesaar Out | Aaron Wiggins Out",
       "odds": {
-        "home_ml": -225,
-        "away_ml": 206,
+        "home_ml": -223,
+        "away_ml": 200,
         "spread_home": -6.5,
         "total_ou": 219.5,
-        "best_book": "Bovada",
+        "best_book": "LowVig.ag",
         "num_books": 9
       },
       "recomendacion": {
@@ -903,8 +903,8 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 38.2,
-        "prob_mercado": 67.9,
-        "notas": "Diferencia modelo/mercado excesiva (30%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 38.2% | Mercado: 67.9%",
+        "prob_mercado": 67.4,
+        "notas": "Diferencia modelo/mercado excesiva (29%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 38.2% | Mercado: 67.4%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -1263,21 +1263,21 @@
       "alerta": false,
       "alerta_msg": "",
       "odds": {
-        "home_ml": 116,
-        "away_ml": -121,
+        "home_ml": 106,
+        "away_ml": -120,
         "spread_home": 1.5,
         "total_ou": 225.5,
-        "best_book": "BetRivers",
+        "best_book": "FanDuel",
         "num_books": 9
       },
       "recomendacion": {
-        "pick": "Golden State Warriors",
-        "tipo": "ML Warriors",
-        "confianza": "media",
-        "ev": 8.0,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 50.0,
-        "prob_mercado": 45.8,
-        "notas": "Modelo: 50.0% | Mercado: 45.8% | Edge: +4.2%",
+        "prob_mercado": 47.1,
+        "notas": "Sin EV suficiente. Mejor: 3.0% (umbral 5%) | Modelo local: 50.0% | Mercado: 47.1%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -1500,7 +1500,7 @@
         "spread_home": -2.5,
         "total_ou": 220.5,
         "best_book": "FanDuel",
-        "num_books": 8
+        "num_books": 9
       },
       "recomendacion": {
         "pick": "Los Angeles Lakers",
