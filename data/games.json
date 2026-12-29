@@ -1,146 +1,6 @@
 {
-  "updated_at": "2026-12-29T02:09:55.201971+00:00",
+  "updated_at": "2026-12-29T03:51:01.671509+00:00",
   "games": [
-    {
-      "id": "ceaad85f17bd8cb38c3d891b53f18dc7",
-      "home_team": "Toronto Raptors",
-      "away_team": "New Orleans Pelicans",
-      "commence_time": "2026-12-29T00:42:00Z",
-      "time_et": "8:42 PM ET",
-      "live": {
-        "state": "in",
-        "period": 3,
-        "clock": "7:55",
-        "home_score": "74",
-        "away_score": "54"
-      },
-      "home_stats": {
-        "conference": "Este",
-        "record": "46-36",
-        "seed": "5",
-        "ppg": "114.6",
-        "papg": "111.8",
-        "diff": "+2.8",
-        "home_rec": "24-17",
-        "away_rec": "22-19",
-        "streak": "W1",
-        "forma": [
-          "G",
-          "P",
-          "G",
-          "G",
-          "P"
-        ]
-      },
-      "away_stats": {
-        "conference": "Oeste",
-        "record": "26-56",
-        "seed": "11",
-        "ppg": "115.5",
-        "papg": "120.0",
-        "diff": "-4.5",
-        "home_rec": "17-24",
-        "away_rec": "9-32",
-        "streak": "L2",
-        "forma": [
-          "P",
-          "P",
-          "G",
-          "P",
-          "P"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Scottie Barnes",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Trayce Jackson-Davis",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kawhi Leonard",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kevin McCullar Jr.",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        }
-      ],
-      "away_injuries": [],
-      "injuries": [
-        {
-          "player": "Scottie Barnes",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Trayce Jackson-Davis",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kawhi Leonard",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kevin McCullar Jr.",
-          "position": "G",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Scottie Barnes Out | Trayce Jackson-Davis Out | Kawhi Leonard Out",
-      "odds": {
-        "home_ml": -1667,
-        "away_ml": 2200,
-        "spread_home": -17.5,
-        "total_ou": 217.5,
-        "best_book": "MyBookie.ag",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "New Orleans Pelicans",
-        "tipo": "ML Pelicans",
-        "confianza": "alta",
-        "ev": 351.0,
-        "prob_modelo": 80.4,
-        "prob_mercado": 95.6,
-        "notas": "Modelo: 19.6% | Mercado: 4.4% | Edge: +15.2%",
-        "spread_lado": "VISITANTE",
-        "spread_ev": 67.2,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +3.6 | Línea: -17.5 | Prob cubrir visitante: 87.6%",
-        "ou_pick": "OVER",
-        "ou_ev": 73.7,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 230.9 vs línea 217.5 (+13.4) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0
-      }
-    },
     {
       "id": "c8af0d9a043ca46ba977a5446546b950",
       "home_team": "Boston Celtics",
@@ -148,11 +8,11 @@
       "commence_time": "2026-12-29T01:13:00Z",
       "time_et": "9:13 PM ET",
       "live": {
-        "state": "in",
-        "period": 2,
-        "clock": "1:59",
-        "home_score": "55",
-        "away_score": "49"
+        "state": "post",
+        "period": 4,
+        "clock": "0.0",
+        "home_score": "134",
+        "away_score": "120"
       },
       "home_stats": {
         "conference": "Este",
@@ -226,29 +86,29 @@
       "alerta": true,
       "alerta_msg": "Nae'Qwan Tomlin Out | Jaylon Tyson Out",
       "odds": {
-        "home_ml": -499,
-        "away_ml": 500,
-        "spread_home": -11.5,
-        "total_ou": 227.5,
-        "best_book": "DraftKings",
-        "num_books": 6
+        "home_ml": null,
+        "away_ml": null,
+        "spread_home": -13.5,
+        "total_ou": 254.5,
+        "best_book": "",
+        "num_books": 5
       },
       "recomendacion": {
-        "pick": "Cleveland Cavaliers",
-        "tipo": "ML Cavaliers",
-        "confianza": "alta",
-        "ev": 107.2,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 65.5,
-        "prob_mercado": 83.3,
-        "notas": "Modelo: 34.5% | Mercado: 16.7% | Edge: +17.9%",
+        "prob_mercado": 0,
+        "notas": "Sin señal clara.",
         "spread_lado": "VISITANTE",
-        "spread_ev": 50.9,
+        "spread_ev": 59.5,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +1.8 | Línea: -11.5 | Prob cubrir visitante: 79.1%",
-        "ou_pick": null,
-        "ou_ev": null,
-        "ou_confianza": "—",
-        "ou_notas": "Proyección 228.5 vs línea 227.5 (+1.0) | Penalty bajas: 0.0 pts — sin EV suficiente",
+        "spread_notas": "Margen proyectado: +1.8 | Línea: -13.5 | Prob cubrir visitante: 83.5%",
+        "ou_pick": "UNDER",
+        "ou_ev": 90.0,
+        "ou_confianza": "media",
+        "ou_notas": "Proyección 228.5 vs línea 254.5 (-26.0) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0,
         "away_pra_out": 0.0
       }
@@ -257,14 +117,14 @@
       "id": "df23cf6e2b3e81783be2f4e3a763b484",
       "home_team": "Phoenix Suns",
       "away_team": "Golden State Warriors",
-      "commence_time": "2026-12-29T02:10:00Z",
-      "time_et": "10:10 PM ET",
+      "commence_time": "2026-12-29T02:11:00Z",
+      "time_et": "10:11 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
+        "state": "in",
+        "period": 3,
         "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "home_score": "91",
+        "away_score": "80"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -451,29 +311,29 @@
       "alerta": true,
       "alerta_msg": "Dillon Brooks Out | Koa Peat Out | Mark Williams Out | Jimmy Butler III Out | Stephen Curry Out | Draymond Green Out | Al Horford Out | De'Anthony Melton Out | Moses Moody Out | Kristaps Porzingis Out",
       "odds": {
-        "home_ml": -310,
-        "away_ml": 295,
-        "spread_home": -8.5,
-        "total_ou": 219.5,
-        "best_book": "MyBookie.ag",
-        "num_books": 9
+        "home_ml": -1600,
+        "away_ml": 1080,
+        "spread_home": -11.5,
+        "total_ou": 225.5,
+        "best_book": "Bovada",
+        "num_books": 6
       },
       "recomendacion": {
-        "pick": "Golden State Warriors",
-        "tipo": "ML Warriors",
-        "confianza": "alta",
-        "ev": 48.1,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 62.5,
-        "prob_mercado": 74.9,
-        "notas": "Modelo: 37.5% | Mercado: 25.1% | Edge: +12.4%",
+        "prob_mercado": 91.7,
+        "notas": "Diferencia modelo/mercado excesiva (29%) — mercado probablemente incorporó bajas u otra info reciente. | Modelo local: 62.5% | Mercado: 91.7%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 39.9,
+        "spread_ev": 54.3,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +1.1 | Línea: -8.5 | Prob cubrir visitante: 73.3%",
+        "spread_notas": "Margen proyectado: +1.1 | Línea: -11.5 | Prob cubrir visitante: 80.8%",
         "ou_pick": "OVER",
-        "ou_ev": 46.5,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 226.8 vs línea 219.5 (+7.3) | Penalty bajas: 0.0 pts",
+        "ou_ev": 5.3,
+        "ou_confianza": "baja",
+        "ou_notas": "Proyección 226.8 vs línea 225.5 (+1.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -482,14 +342,14 @@
       "id": "0089ab0a60332be8537d525b8b1f2d65",
       "home_team": "Denver Nuggets",
       "away_team": "Minnesota Timberwolves",
-      "commence_time": "2026-12-29T03:40:00Z",
-      "time_et": "11:40 PM ET",
+      "commence_time": "2026-12-29T03:46:00Z",
+      "time_et": "11:46 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 1,
+        "clock": "9:14",
+        "home_score": "6",
+        "away_score": "4"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -662,29 +522,29 @@
       "alerta": true,
       "alerta_msg": "Trevon Brazile Out | Rui Hachimura Out | Spencer Jones Out | Joan Beringer Out | Jaylen Clark Out | Anthony Edwards Out | Bones Hyland Out | Jonathan Kuminga Out | Terrence Shannon Jr. Out",
       "odds": {
-        "home_ml": -240,
-        "away_ml": 218,
-        "spread_home": -6.5,
-        "total_ou": 229.5,
-        "best_book": "BetRivers",
-        "num_books": 9
+        "home_ml": -235,
+        "away_ml": 230,
+        "spread_home": -7.5,
+        "total_ou": 226.5,
+        "best_book": "BetUS",
+        "num_books": 8
       },
       "recomendacion": {
         "pick": "Minnesota Timberwolves",
         "tipo": "ML Timberwolves",
         "confianza": "alta",
-        "ev": 27.0,
+        "ev": 31.8,
         "prob_modelo": 60.1,
-        "prob_mercado": 69.2,
-        "notas": "Modelo: 40.0% | Mercado: 30.8% | Edge: +9.1%",
+        "prob_mercado": 69.8,
+        "notas": "Modelo: 40.0% | Mercado: 30.2% | Edge: +9.8%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 29.8,
+        "spread_ev": 35.3,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +0.9 | Línea: -6.5 | Prob cubrir visitante: 68.0%",
+        "spread_notas": "Margen proyectado: +0.9 | Línea: -7.5 | Prob cubrir visitante: 70.9%",
         "ou_pick": "OVER",
-        "ou_ev": 40.4,
+        "ou_ev": 57.3,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 235.8 vs línea 229.5 (+6.3) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 235.8 vs línea 226.5 (+9.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
