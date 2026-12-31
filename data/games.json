@@ -1,175 +1,6 @@
 {
-  "updated_at": "2026-12-31T01:49:02.924557+00:00",
+  "updated_at": "2026-12-31T03:05:21.853580+00:00",
   "games": [
-    {
-      "id": "9a72878e17a23550f37b45ef493181a6",
-      "home_team": "Detroit Pistons",
-      "away_team": "New Orleans Pelicans",
-      "commence_time": "2026-12-31T00:10:00Z",
-      "time_et": "8:10 PM ET",
-      "live": {
-        "state": "in",
-        "period": 3,
-        "clock": "4:55",
-        "home_score": "72",
-        "away_score": "62"
-      },
-      "home_stats": {
-        "conference": "Este",
-        "record": "60-22",
-        "seed": "1",
-        "ppg": "117.8",
-        "papg": "109.6",
-        "diff": "+8.2",
-        "home_rec": "31-9",
-        "away_rec": "28-13",
-        "streak": "W3",
-        "forma": [
-          "G",
-          "G",
-          "G",
-          "P",
-          "G"
-        ]
-      },
-      "away_stats": {
-        "conference": "Oeste",
-        "record": "26-56",
-        "seed": "11",
-        "ppg": "115.5",
-        "papg": "120.0",
-        "diff": "-4.5",
-        "home_rec": "17-24",
-        "away_rec": "9-32",
-        "streak": "L2",
-        "forma": [
-          "P",
-          "P",
-          "G",
-          "P",
-          "P"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "John Collins",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Cade Cunningham",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Ugonna Onyenso",
-          "position": "C",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Taurean Prince",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Saddiq Bey",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Michael Porter Jr.",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "injuries": [
-        {
-          "player": "John Collins",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Cade Cunningham",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Ugonna Onyenso",
-          "position": "C",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Taurean Prince",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Saddiq Bey",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Michael Porter Jr.",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "John Collins Out | Cade Cunningham Out | Taurean Prince Out | Saddiq Bey Out | Michael Porter Jr. Out",
-      "odds": {
-        "home_ml": -714,
-        "away_ml": 770,
-        "spread_home": -9.5,
-        "total_ou": 210.5,
-        "best_book": "MyBookie.ag",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 91.0,
-        "prob_mercado": 88.4,
-        "notas": "Sin EV suficiente. Mejor: 3.7% (umbral 5%) | Modelo local: 91.0% | Mercado: 88.4%",
-        "spread_lado": "VISITANTE",
-        "spread_ev": 15.2,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +6.4 | Línea: -9.5 | Prob cubrir visitante: 60.4%",
-        "ou_pick": "OVER",
-        "ou_ev": 87.4,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 231.4 vs línea 210.5 (+20.9) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0.0
-      }
-    },
     {
       "id": "4e10de9a396f152d6bb6b718c7a30d2f",
       "home_team": "Toronto Raptors",
@@ -178,10 +9,10 @@
       "time_et": "8:41 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "0.0",
-        "home_score": "64",
-        "away_score": "58"
+        "period": 4,
+        "clock": "1:09",
+        "home_score": "111",
+        "away_score": "97"
       },
       "home_stats": {
         "conference": "Este",
@@ -424,29 +255,29 @@
       "alerta": true,
       "alerta_msg": "Scottie Barnes Out | Trayce Jackson-Davis Out | Kawhi Leonard Out | Immanuel Quickley Out | Justin Champagnie Out | Kyshawn George Out | Draymond Green Out | Moses Moody Out | Kristaps Porzingis Out | Will Riley Out | Tristan Vukcevic Out | Jamir Watkins Out",
       "odds": {
-        "home_ml": -500,
-        "away_ml": 450,
-        "spread_home": -9.5,
-        "total_ou": 228.5,
-        "best_book": "BetMGM",
+        "home_ml": null,
+        "away_ml": null,
+        "spread_home": -12.5,
+        "total_ou": 212.5,
+        "best_book": "",
         "num_books": 6
       },
       "recomendacion": {
-        "pick": "Toronto Raptors",
-        "tipo": "ML Raptors",
-        "confianza": "media",
-        "ev": 9.1,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 91.0,
-        "prob_mercado": 82.1,
-        "notas": "Modelo: 91.0% | Mercado: 82.1% | Edge: +8.9%",
+        "prob_mercado": 0,
+        "notas": "Sin señal clara.",
         "spread_lado": "VISITANTE",
-        "spread_ev": 8.7,
+        "spread_ev": 26.9,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +7.4 | Línea: -9.5 | Prob cubrir visitante: 56.9%",
+        "spread_notas": "Margen proyectado: +7.4 | Línea: -12.5 | Prob cubrir visitante: 66.5%",
         "ou_pick": "OVER",
-        "ou_ev": 22.3,
+        "ou_ev": 86.1,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 232.1 vs línea 228.5 (+3.6) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 232.1 vs línea 212.5 (+19.6) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -459,10 +290,10 @@
       "time_et": "9:11 PM ET",
       "live": {
         "state": "in",
-        "period": 2,
-        "clock": "8:01",
-        "home_score": "33",
-        "away_score": "41"
+        "period": 4,
+        "clock": "8:48",
+        "home_score": "90",
+        "away_score": "97"
       },
       "home_stats": {
         "conference": "Este",
@@ -537,11 +368,11 @@
       "alerta": true,
       "alerta_msg": "Jalen Smith Out | Devin Carter Out",
       "odds": {
-        "home_ml": 750,
-        "away_ml": -714,
-        "spread_home": 14.5,
-        "total_ou": 223.5,
-        "best_book": "FanDuel",
+        "home_ml": 875,
+        "away_ml": -1200,
+        "spread_home": 9.5,
+        "total_ou": 229.5,
+        "best_book": "MyBookie.ag",
         "num_books": 6
       },
       "recomendacion": {
@@ -550,16 +381,185 @@
         "confianza": "—",
         "ev": null,
         "prob_modelo": 10.7,
-        "prob_mercado": 11.8,
-        "notas": "Sin EV suficiente. Mejor: 1.8% (umbral 5%) | Modelo local: 10.7% | Mercado: 11.8%",
+        "prob_mercado": 10.0,
+        "notas": "Sin EV suficiente. Mejor: 4.4% (umbral 5%) | Modelo local: 10.7% | Mercado: 10.0%",
         "spread_lado": "LOCAL",
-        "spread_ev": 43.0,
+        "spread_ev": 14.6,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-6.5 | Línea: +14.5 | Prob cubrir local: 74.9%",
+        "spread_notas": "Margen proyectado: +-6.5 | Línea: +9.5 | Prob cubrir local: 60.0%",
+        "ou_pick": null,
+        "ou_ev": null,
+        "ou_confianza": "—",
+        "ou_notas": "Proyección 229.9 vs línea 229.5 (+0.4) | Penalty bajas: 0.0 pts — sin EV suficiente",
+        "home_pra_out": 0.0,
+        "away_pra_out": 0.0
+      }
+    },
+    {
+      "id": "2067f17f6f4960ab53cebd83111bac60",
+      "home_team": "Phoenix Suns",
+      "away_team": "Philadelphia 76ers",
+      "commence_time": "2026-12-31T02:11:00Z",
+      "time_et": "10:11 PM ET",
+      "live": {
+        "state": "in",
+        "period": 2,
+        "clock": "1:15",
+        "home_score": "53",
+        "away_score": "53"
+      },
+      "home_stats": {
+        "conference": "Oeste",
+        "record": "45-37",
+        "seed": "8",
+        "ppg": "112.6",
+        "papg": "111.1",
+        "diff": "+1.5",
+        "home_rec": "25-16",
+        "away_rec": "20-21",
+        "streak": "W1",
+        "forma": [
+          "G",
+          "P",
+          "G",
+          "P",
+          "G"
+        ]
+      },
+      "away_stats": {
+        "conference": "Este",
+        "record": "45-37",
+        "seed": "7",
+        "ppg": "115.9",
+        "papg": "116.1",
+        "diff": "-0.2",
+        "home_rec": "23-18",
+        "away_rec": "22-19",
+        "streak": "W2",
+        "forma": [
+          "G",
+          "G",
+          "P",
+          "P",
+          "P"
+        ]
+      },
+      "home_injuries": [
+        {
+          "player": "Dillon Brooks",
+          "position": "F",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        },
+        {
+          "player": "Koa Peat",
+          "position": "F",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        },
+        {
+          "player": "Mark Williams",
+          "position": "C",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        }
+      ],
+      "away_injuries": [
+        {
+          "player": "Joel Embiid",
+          "position": "C",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        },
+        {
+          "player": "Ariel Hukporti",
+          "position": "C",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        },
+        {
+          "player": "LeBron James",
+          "position": "F",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        }
+      ],
+      "injuries": [
+        {
+          "player": "Dillon Brooks",
+          "position": "F",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        },
+        {
+          "player": "Koa Peat",
+          "position": "F",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        },
+        {
+          "player": "Mark Williams",
+          "position": "C",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        },
+        {
+          "player": "Joel Embiid",
+          "position": "C",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        },
+        {
+          "player": "Ariel Hukporti",
+          "position": "C",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        },
+        {
+          "player": "LeBron James",
+          "position": "F",
+          "status": "Out",
+          "pra": 0.0,
+          "weight": 3
+        }
+      ],
+      "alerta": true,
+      "alerta_msg": "Dillon Brooks Out | Koa Peat Out | Mark Williams Out | Joel Embiid Out | Ariel Hukporti Out | LeBron James Out",
+      "odds": {
+        "home_ml": 100,
+        "away_ml": 100,
+        "spread_home": 1.5,
+        "total_ou": 219.5,
+        "best_book": "Bovada",
+        "num_books": 6
+      },
+      "recomendacion": {
+        "pick": "Phoenix Suns",
+        "tipo": "ML Suns",
+        "confianza": "alta",
+        "ev": 16.8,
+        "prob_modelo": 58.4,
+        "prob_mercado": 50.0,
+        "notas": "Modelo: 58.4% | Mercado: 50.0% | Edge: +8.4%",
+        "spread_lado": "LOCAL",
+        "spread_ev": 10.3,
+        "spread_conf": "media",
+        "spread_notas": "Margen proyectado: +0.8 | Línea: +1.5 | Prob cubrir local: 57.8%",
         "ou_pick": "OVER",
-        "ou_ev": 41.1,
+        "ou_ev": 52.1,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 229.9 vs línea 223.5 (+6.4) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 227.8 vs línea 219.5 (+8.3) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -568,14 +568,14 @@
       "id": "3a1916abebfd93832e2e4509c09135a8",
       "home_team": "Utah Jazz",
       "away_team": "New York Knicks",
-      "commence_time": "2026-12-31T02:10:00Z",
-      "time_et": "10:10 PM ET",
+      "commence_time": "2026-12-31T02:12:00Z",
+      "time_et": "10:12 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 2,
+        "clock": "5:08",
+        "home_score": "40",
+        "away_score": "57"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -720,198 +720,29 @@
       "alerta": true,
       "alerta_msg": "Josh Green Out | Jaxson Hayes Out | Jusuf Nurkic Out | Darryn Peterson Out | Mohamed Diawara Out | Miles McBride Out",
       "odds": {
-        "home_ml": 200,
-        "away_ml": -215,
-        "spread_home": 5.5,
-        "total_ou": 224.5,
-        "best_book": "BetUS",
-        "num_books": 9
+        "home_ml": 1200,
+        "away_ml": -1667,
+        "spread_home": 15.5,
+        "total_ou": 231.5,
+        "best_book": "BetMGM",
+        "num_books": 6
       },
       "recomendacion": {
-        "pick": "New York Knicks",
-        "tipo": "ML Knicks",
+        "pick": "Utah Jazz",
+        "tipo": "ML Jazz",
         "confianza": "alta",
-        "ev": 31.9,
+        "ev": 29.9,
         "prob_modelo": 10.0,
-        "prob_mercado": 32.8,
-        "notas": "Modelo: 90.0% | Mercado: 67.2% | Edge: +22.8%",
-        "spread_lado": "VISITANTE",
-        "spread_ev": 7.5,
-        "spread_conf": "baja",
-        "spread_notas": "Margen proyectado: +-7.4 | Línea: +5.5 | Prob cubrir visitante: 56.3%",
-        "ou_pick": "OVER",
-        "ou_ev": 63.3,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 235.1 vs línea 224.5 (+10.6) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0.0
-      }
-    },
-    {
-      "id": "2067f17f6f4960ab53cebd83111bac60",
-      "home_team": "Phoenix Suns",
-      "away_team": "Philadelphia 76ers",
-      "commence_time": "2026-12-31T02:10:00Z",
-      "time_et": "10:10 PM ET",
-      "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
-      },
-      "home_stats": {
-        "conference": "Oeste",
-        "record": "45-37",
-        "seed": "8",
-        "ppg": "112.6",
-        "papg": "111.1",
-        "diff": "+1.5",
-        "home_rec": "25-16",
-        "away_rec": "20-21",
-        "streak": "W1",
-        "forma": [
-          "G",
-          "P",
-          "G",
-          "P",
-          "G"
-        ]
-      },
-      "away_stats": {
-        "conference": "Este",
-        "record": "45-37",
-        "seed": "7",
-        "ppg": "115.9",
-        "papg": "116.1",
-        "diff": "-0.2",
-        "home_rec": "23-18",
-        "away_rec": "22-19",
-        "streak": "W2",
-        "forma": [
-          "G",
-          "G",
-          "P",
-          "P",
-          "P"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Dillon Brooks",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Koa Peat",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Mark Williams",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Joel Embiid",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Ariel Hukporti",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "LeBron James",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "injuries": [
-        {
-          "player": "Dillon Brooks",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Koa Peat",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Mark Williams",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Joel Embiid",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Ariel Hukporti",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "LeBron James",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Dillon Brooks Out | Koa Peat Out | Mark Williams Out | Joel Embiid Out | Ariel Hukporti Out | LeBron James Out",
-      "odds": {
-        "home_ml": -154,
-        "away_ml": 145,
-        "spread_home": -3.5,
-        "total_ou": 221.5,
-        "best_book": "FanDuel",
-        "num_books": 9
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 58.4,
-        "prob_mercado": 59.8,
-        "notas": "Sin EV suficiente. Mejor: 1.9% (umbral 5%) | Modelo local: 58.4% | Mercado: 59.8%",
-        "spread_lado": "VISITANTE",
-        "spread_ev": 12.1,
+        "prob_mercado": 7.5,
+        "notas": "Modelo: 10.0% | Mercado: 7.5% | Edge: +2.5%",
+        "spread_lado": "LOCAL",
+        "spread_ev": 43.2,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +0.8 | Línea: -3.5 | Prob cubrir visitante: 58.7%",
+        "spread_notas": "Margen proyectado: +-7.4 | Línea: +15.5 | Prob cubrir local: 75.0%",
         "ou_pick": "OVER",
-        "ou_ev": 40.4,
+        "ou_ev": 22.3,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 227.8 vs línea 221.5 (+6.3) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 235.1 vs línea 231.5 (+3.6) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -1025,13 +856,6 @@
           "weight": 1
         },
         {
-          "player": "Alperen Sengun",
-          "position": "C",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "Fred VanVleet",
           "position": "G",
           "status": "Out",
@@ -1097,13 +921,6 @@
           "weight": 1
         },
         {
-          "player": "Alperen Sengun",
-          "position": "C",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
           "player": "Fred VanVleet",
           "position": "G",
           "status": "Out",
@@ -1114,29 +931,29 @@
       "alerta": true,
       "alerta_msg": "Jimmy Butler III Out | Stephen Curry Out | Anthony Davis Out | De'Anthony Melton Out | Gary Payton II Out | Kevin Durant Out | Tari Eason Out | Fred VanVleet Out",
       "odds": {
-        "home_ml": 165,
-        "away_ml": -168,
-        "spread_home": 4.5,
-        "total_ou": 219.5,
+        "home_ml": 185,
+        "away_ml": -200,
+        "spread_home": 5.5,
+        "total_ou": 221.5,
         "best_book": "BetRivers",
         "num_books": 9
       },
       "recomendacion": {
         "pick": "Houston Rockets",
         "tipo": "ML Rockets",
-        "confianza": "alta",
-        "ev": 17.6,
+        "confianza": "media",
+        "ev": 10.6,
         "prob_modelo": 26.3,
-        "prob_mercado": 37.6,
-        "notas": "Modelo: 73.7% | Mercado: 62.4% | Edge: +11.3%",
+        "prob_mercado": 34.5,
+        "notas": "Modelo: 73.7% | Mercado: 65.5% | Edge: +8.2%",
         "spread_lado": "LOCAL",
-        "spread_ev": 5.6,
-        "spread_conf": "baja",
-        "spread_notas": "Margen proyectado: +-2.9 | Línea: +4.5 | Prob cubrir local: 55.3%",
+        "spread_ev": 11.8,
+        "spread_conf": "media",
+        "spread_notas": "Margen proyectado: +-2.9 | Línea: +5.5 | Prob cubrir local: 58.6%",
         "ou_pick": "OVER",
-        "ou_ev": 50.5,
+        "ou_ev": 38.6,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 227.5 vs línea 219.5 (+8.0) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 227.5 vs línea 221.5 (+6.0) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
