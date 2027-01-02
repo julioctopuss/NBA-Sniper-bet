@@ -1,299 +1,18 @@
 {
-  "updated_at": "2027-01-02T00:29:03.514091+00:00",
+  "updated_at": "2027-01-02T02:06:17.766005+00:00",
   "games": [
-    {
-      "id": "6aaf2faa33b42f9639075b084d480ddb",
-      "home_team": "Washington Wizards",
-      "away_team": "San Antonio Spurs",
-      "commence_time": "2027-01-01T22:12:00Z",
-      "time_et": "6:12 PM ET",
-      "live": {
-        "state": "post",
-        "period": 4,
-        "clock": "0.0",
-        "home_score": "101",
-        "away_score": "120"
-      },
-      "home_stats": {
-        "conference": "Este",
-        "record": "17-65",
-        "seed": "15",
-        "ppg": "112.9",
-        "papg": "124.9",
-        "diff": "-12.0",
-        "home_rec": "11-30",
-        "away_rec": "6-35",
-        "streak": "L10",
-        "forma": [
-          "P",
-          "P",
-          "P",
-          "P",
-          "P"
-        ]
-      },
-      "away_stats": {
-        "conference": "Oeste",
-        "record": "62-20",
-        "seed": "2",
-        "ppg": "119.8",
-        "papg": "111.5",
-        "diff": "+8.3",
-        "home_rec": "32-8",
-        "away_rec": "29-12",
-        "streak": "L1",
-        "forma": [
-          "P",
-          "G",
-          "G",
-          "G",
-          "P"
-        ]
-      },
-      "home_injuries": [
-        {
-          "player": "Justin Champagnie",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kyshawn George",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Draymond Green",
-          "position": "PF",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Moses Moody",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kristaps Porzingis",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Will Riley",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Tristan Vukcevic",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jamir Watkins",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "away_injuries": [
-        {
-          "player": "Maliq Brown",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Stephon Castle",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Julian Champagnie",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "De'Aaron Fox",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Keldon Johnson",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jayden Quaintance",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "injuries": [
-        {
-          "player": "Justin Champagnie",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kyshawn George",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Draymond Green",
-          "position": "PF",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Moses Moody",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Kristaps Porzingis",
-          "position": "C",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Will Riley",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Tristan Vukcevic",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jamir Watkins",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Maliq Brown",
-          "position": "F",
-          "status": "Day-To-Day",
-          "pra": 0.0,
-          "weight": 1
-        },
-        {
-          "player": "Stephon Castle",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Julian Champagnie",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "De'Aaron Fox",
-          "position": "G",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Keldon Johnson",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        },
-        {
-          "player": "Jayden Quaintance",
-          "position": "F",
-          "status": "Out",
-          "pra": 0.0,
-          "weight": 3
-        }
-      ],
-      "alerta": true,
-      "alerta_msg": "Justin Champagnie Out | Kyshawn George Out | Draymond Green Out | Moses Moody Out | Kristaps Porzingis Out | Will Riley Out | Tristan Vukcevic Out | Jamir Watkins Out | Stephon Castle Out | Julian Champagnie Out | De'Aaron Fox Out | Keldon Johnson Out | Jayden Quaintance Out",
-      "odds": {
-        "home_ml": null,
-        "away_ml": null,
-        "spread_home": 19.5,
-        "total_ou": 224.5,
-        "best_book": "",
-        "num_books": 6
-      },
-      "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
-        "prob_modelo": 8.0,
-        "prob_mercado": 0,
-        "notas": "Sin señal clara.",
-        "spread_lado": "LOCAL",
-        "spread_ev": 49.3,
-        "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-10.1 | Línea: +19.5 | Prob cubrir local: 78.2%",
-        "ou_pick": "OVER",
-        "ou_ev": 61.1,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 234.6 vs línea 224.5 (+10.1) | Penalty bajas: 0.0 pts",
-        "home_pra_out": 0.0,
-        "away_pra_out": 0.0
-      }
-    },
     {
       "id": "fd7f1e2627194d4c3aac56e52b2313f2",
       "home_team": "Detroit Pistons",
       "away_team": "Orlando Magic",
-      "commence_time": "2027-01-02T00:40:00Z",
-      "time_et": "8:40 PM ET",
+      "commence_time": "2027-01-02T00:41:00Z",
+      "time_et": "8:41 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 3,
+        "clock": "7:48",
+        "home_score": "80",
+        "away_score": "64"
       },
       "home_stats": {
         "conference": "Este",
@@ -359,6 +78,13 @@
           "status": "Out",
           "pra": 0.0,
           "weight": 3
+        },
+        {
+          "player": "Paul Reed",
+          "position": "F",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
         }
       ],
       "away_injuries": [
@@ -435,6 +161,13 @@
           "weight": 3
         },
         {
+          "player": "Paul Reed",
+          "position": "F",
+          "status": "Day-To-Day",
+          "pra": 0.0,
+          "weight": 1
+        },
+        {
           "player": "Paolo Banchero",
           "position": "F",
           "status": "Out",
@@ -480,29 +213,29 @@
       "alerta": true,
       "alerta_msg": "John Collins Out | Cade Cunningham Out | Taurean Prince Out | Paolo Banchero Out | Goga Bitadze Out | Jonathan Isaac Out | Izaiyah Nelson Out | Noah Penda Out | Franz Wagner Out",
       "odds": {
-        "home_ml": -250,
-        "away_ml": 225,
-        "spread_home": -6.5,
-        "total_ou": 213.5,
-        "best_book": "BetMGM",
-        "num_books": 9
+        "home_ml": -1860,
+        "away_ml": 1300,
+        "spread_home": -15.5,
+        "total_ou": 230.5,
+        "best_book": "DraftKings",
+        "num_books": 6
       },
       "recomendacion": {
-        "pick": "Detroit Pistons",
-        "tipo": "ML Pistons",
-        "confianza": "media",
-        "ev": 11.5,
+        "pick": "Orlando Magic",
+        "tipo": "ML Magic",
+        "confianza": "alta",
+        "ev": 184.9,
         "prob_modelo": 79.7,
-        "prob_mercado": 69.9,
-        "notas": "Modelo: 79.7% | Mercado: 69.9% | Edge: +9.8%",
+        "prob_mercado": 93.0,
+        "notas": "Modelo: 20.3% | Mercado: 7.0% | Edge: +13.4%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 12.4,
+        "spread_ev": 59.5,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +3.8 | Línea: -6.5 | Prob cubrir visitante: 58.9%",
-        "ou_pick": "OVER",
-        "ou_ev": 79.6,
-        "ou_confianza": "media",
-        "ou_notas": "Proyección 229.1 vs línea 213.5 (+15.6) | Penalty bajas: 0.0 pts",
+        "spread_notas": "Margen proyectado: +3.8 | Línea: -15.5 | Prob cubrir visitante: 83.5%",
+        "ou_pick": "UNDER",
+        "ou_ev": 6.1,
+        "ou_confianza": "baja",
+        "ou_notas": "Proyección 229.1 vs línea 230.5 (-1.4) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -511,14 +244,14 @@
       "id": "4bf3ad85e25b0ca7e0a5a6931312fc6c",
       "home_team": "Toronto Raptors",
       "away_team": "Los Angeles Clippers",
-      "commence_time": "2027-01-02T00:40:00Z",
-      "time_et": "8:40 PM ET",
+      "commence_time": "2027-01-02T00:42:00Z",
+      "time_et": "8:42 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 3,
+        "clock": "5:42",
+        "home_score": "82",
+        "away_score": "58"
       },
       "home_stats": {
         "conference": "Este",
@@ -628,21 +361,21 @@
       "alerta": true,
       "alerta_msg": "Scottie Barnes Out | Trayce Jackson-Davis Out | Kawhi Leonard Out | Jakob Poeltl Out",
       "odds": {
-        "home_ml": -370,
-        "away_ml": 327,
-        "spread_home": -9.5,
-        "total_ou": 219.5,
-        "best_book": "FanDuel",
-        "num_books": 9
+        "home_ml": null,
+        "away_ml": null,
+        "spread_home": -22.5,
+        "total_ou": 222.5,
+        "best_book": "",
+        "num_books": 6
       },
       "recomendacion": {
-        "pick": "Los Angeles Clippers",
-        "tipo": "ML Clippers",
-        "confianza": "alta",
-        "ev": 52.9,
+        "pick": "Sin pick",
+        "tipo": "NO BET",
+        "confianza": "—",
+        "ev": null,
         "prob_modelo": 64.2,
-        "prob_mercado": 77.1,
-        "notas": "Modelo: 35.8% | Mercado: 22.9% | Edge: +12.9%",
+        "prob_mercado": 0,
+        "notas": "Sin señal clara.",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
@@ -659,14 +392,14 @@
       "id": "8e77ce35933c6111ecd32e5cfd7bf93f",
       "home_team": "Milwaukee Bucks",
       "away_team": "Philadelphia 76ers",
-      "commence_time": "2027-01-02T01:10:00Z",
-      "time_et": "9:10 PM ET",
+      "commence_time": "2027-01-02T01:11:00Z",
+      "time_et": "9:11 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 2,
+        "clock": "44.8",
+        "home_score": "48",
+        "away_score": "50"
       },
       "home_stats": {
         "conference": "Este",
@@ -811,29 +544,29 @@
       "alerta": true,
       "alerta_msg": "Jaime Jaquez Jr. Out | Kyle Kuzma Out | Ryan Rollins Out | Myles Turner Out | Kentavious Caldwell-Pope Out | VJ Edgecombe Out | Ariel Hukporti Out",
       "odds": {
-        "home_ml": 420,
-        "away_ml": -518,
-        "spread_home": 11.5,
-        "total_ou": 229.5,
-        "best_book": "FanDuel",
-        "num_books": 9
+        "home_ml": 525,
+        "away_ml": -560,
+        "spread_home": 10.5,
+        "total_ou": 214.5,
+        "best_book": "MyBookie.ag",
+        "num_books": 6
       },
       "recomendacion": {
         "pick": "Milwaukee Bucks",
         "tipo": "ML Bucks",
         "confianza": "alta",
-        "ev": 39.1,
+        "ev": 67.1,
         "prob_modelo": 26.7,
-        "prob_mercado": 18.7,
-        "notas": "Modelo: 26.7% | Mercado: 18.7% | Edge: +8.1%",
+        "prob_mercado": 15.9,
+        "notas": "Modelo: 26.7% | Mercado: 15.9% | Edge: +10.9%",
         "spread_lado": "LOCAL",
-        "spread_ev": 45.2,
+        "spread_ev": 40.1,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +-3.0 | Línea: +11.5 | Prob cubrir local: 76.1%",
-        "ou_pick": null,
-        "ou_ev": null,
-        "ou_confianza": "—",
-        "ou_notas": "Proyección 229.7 vs línea 229.5 (+0.2) | Penalty bajas: 0.0 pts — sin EV suficiente",
+        "spread_notas": "Margen proyectado: +-3.0 | Línea: +10.5 | Prob cubrir local: 73.4%",
+        "ou_pick": "OVER",
+        "ou_ev": 78.6,
+        "ou_confianza": "media",
+        "ou_notas": "Proyección 229.7 vs línea 214.5 (+15.2) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -842,14 +575,14 @@
       "id": "73848306120bddb1683f27c1ce84357a",
       "home_team": "Houston Rockets",
       "away_team": "Dallas Mavericks",
-      "commence_time": "2027-01-02T01:40:00Z",
-      "time_et": "9:40 PM ET",
+      "commence_time": "2027-01-02T01:41:00Z",
+      "time_et": "9:41 PM ET",
       "live": {
-        "state": "pre",
-        "period": 0,
-        "clock": "0.0",
-        "home_score": "0",
-        "away_score": "0"
+        "state": "in",
+        "period": 1,
+        "clock": "1:02",
+        "home_score": "18",
+        "away_score": "24"
       },
       "home_stats": {
         "conference": "Oeste",
@@ -1036,29 +769,29 @@
       "alerta": true,
       "alerta_msg": "Marcus Smart Out | Cooper Flagg Out | Daniel Gafford Out | Jett Howard Out | Kyrie Irving Out | Tobi Lawal Out | Dereck Lively II Out | Caleb Martin Out | P.J. Washington Out",
       "odds": {
-        "home_ml": -670,
-        "away_ml": 550,
-        "spread_home": -13.5,
-        "total_ou": 219.5,
-        "best_book": "FanDuel",
-        "num_books": 9
+        "home_ml": -360,
+        "away_ml": 340,
+        "spread_home": -8.5,
+        "total_ou": 210.5,
+        "best_book": "BetRivers",
+        "num_books": 6
       },
       "recomendacion": {
-        "pick": "Sin pick",
-        "tipo": "NO BET",
-        "confianza": "—",
-        "ev": null,
+        "pick": "Houston Rockets",
+        "tipo": "ML Rockets",
+        "confianza": "media",
+        "ev": 12.8,
         "prob_modelo": 88.2,
-        "prob_mercado": 85.0,
-        "notas": "Sin EV suficiente. Mejor: 1.4% (umbral 5%) | Modelo local: 88.2% | Mercado: 85.0%",
+        "prob_mercado": 77.5,
+        "notas": "Modelo: 88.2% | Mercado: 77.5% | Edge: +10.7%",
         "spread_lado": "VISITANTE",
-        "spread_ev": 43.5,
+        "spread_ev": 15.2,
         "spread_conf": "media",
-        "spread_notas": "Margen proyectado: +5.4 | Línea: -13.5 | Prob cubrir visitante: 75.1%",
+        "spread_notas": "Margen proyectado: +5.4 | Línea: -8.5 | Prob cubrir visitante: 60.4%",
         "ou_pick": "OVER",
-        "ou_ev": 60.2,
+        "ou_ev": 85.3,
         "ou_confianza": "media",
-        "ou_notas": "Proyección 229.4 vs línea 219.5 (+9.9) | Penalty bajas: 0.0 pts",
+        "ou_notas": "Proyección 229.4 vs línea 210.5 (+18.9) | Penalty bajas: 0.0 pts",
         "home_pra_out": 0.0,
         "away_pra_out": 0.0
       }
@@ -1261,8 +994,8 @@
       "alerta": true,
       "alerta_msg": "Ace Bailey Out | Josh Green Out | Jaxson Hayes Out | Jusuf Nurkic Out | Darryn Peterson Out | Devin Carter Out | Mitchell Robinson Out | Jayson Tatum Out",
       "odds": {
-        "home_ml": 295,
-        "away_ml": -310,
+        "home_ml": 300,
+        "away_ml": -320,
         "spread_home": 8.5,
         "total_ou": 223.5,
         "best_book": "FanDuel",
@@ -1272,10 +1005,10 @@
         "pick": "Boston Celtics",
         "tipo": "ML Celtics",
         "confianza": "alta",
-        "ev": 19.9,
+        "ev": 19.0,
         "prob_modelo": 9.3,
-        "prob_mercado": 25.1,
-        "notas": "Modelo: 90.7% | Mercado: 74.9% | Edge: +15.8%",
+        "prob_mercado": 24.7,
+        "notas": "Modelo: 90.7% | Mercado: 75.3% | Edge: +15.4%",
         "spread_lado": null,
         "spread_ev": null,
         "spread_conf": "—",
